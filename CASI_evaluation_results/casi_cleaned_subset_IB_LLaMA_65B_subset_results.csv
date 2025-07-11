@@ -1,0 +1,17 @@
+sf,input_text,generated_output,ground_truth,judgement
+IB,"She has 2 sisters (15 and 13), the older with whom she gets along although described the younger as ""annoying."" This patient currently in the eleventh grade at Central High School in _%#CITY#%_ _%#CITY#%_. She is in the IB program and tends to receive As and Bs. She is involved in swimming, student council and national honor society. In this sentence, IB means:","
+A. International Baccalaureate
+B. Inflammatory Bowel Disease
+C. Intravenous Byp",international baccalaureate,Correct
+IB,"She also stated that when she was going to Warroad, she did not find this be a rigorous program. She is now currently in the IB program at _%#CITY#%_ _%#CITY#%_ _%#CITY#%_ where she tends to receive B grades. During her leisure time she used to play roller hockey and now works at the Mall of America. In this sentence, IB means:","International Baccalaureate.
+She also stated that when she was going to Warroad, she did not find this be a rigorous program.",international baccalaureate,Correct
+IB,"This patient also has had a history of kicking her father and ""stabbing her mother with a pen to get her out of her room, she was frustrated. Evidently she has not had any problems with her interactions with her peers at school. She is involved in the IB honors program and seems to have few problems with her grades. She would like to go to college but does not know where at this point. In this sentence, IB means:","
+A. International Baccalaureate
+B. Internal Bleeding
+C. Internal Body
+D. Internal Bleeding
+This",international baccalaureate,Correct
+IB,"As a result, she is concerned about her interaction with her family. This patient is currently in the 11th grade at Patrick Henry High School. She is in the IB program and finds it to be challenging. Right now she tends to get A's and B's and believes that her ranking is somewhere in the top 5-10% of her class. In this sentence, IB means:","International Baccalaureate.
+She is currently taking the following classes: IB English, IB Math, IB Biology, IB Spanish, IB History",international baccalaureate,Correct
+IB,"She does not see him very much and she also recalled that she does not confide in very many people. This patient is now in 10th grade at Robbinsdale Cooper High School. She is in the IB program and tends to receive all A's. She would eventually like to become a French language interpreter or photographer. In this sentence, IB means:","International Baccalaureate.
+She is a very good student and she is very smart. She is very good at math and she is very good",international baccalaureate,Correct

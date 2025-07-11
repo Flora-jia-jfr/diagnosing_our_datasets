@@ -1,0 +1,413 @@
+sf,input_text,generated_output,ground_truth,judgement
+GT,"4. For chronic kidney disease, monitor creatinine. 5. For preoperative and postoperative anemia, monitor hemoglobin and check iron studies as well as vitamin B12 and folate. 6. For alcohol consumption, check liver function tests, gamma GT, monitor for evidence of alcohol withdrawal. We will follow this patient with you. Thank you for this consultation. In this sentence, GT means:","
+
+A) Gamma GT
+B) Gamma Glutamyl Transferase
+C) Gamma Globulin
+D) Gamma Radiation
+
+",glutamyl transpeptidase,Incorrect
+GT,"On POD#4, a cloudy, bloody discharge was noted draining from the G-tube incision site and the WBC was 36.5. The pt was placed on Keflex 100mg GT Q6h and the WBC fell to 19.4. However, because she she was still on antibiotics, she was placed on mucostatin one day prior to discharge. Discharge medications, treatments and special equipment: 1) Inderal 8mg GT Q8h 2) Keflex 100mg GT day #5 of 7 day course(ending on _%#MMDD2002#%_) 3) Mycostatin 50,000U PO Discharge measurements: Weight 5570 gms; length 60 cm; OFC 39 cm. In this sentence, GT means:","  A) Grams B) Hours C) Kilograms D) Liters
+
+SOLUTION: B) Hours
+
+PROBLE",gastrostomy tube,Incorrect
+GT,"Urinalysis shows 2-5 reds and many bacteria, culture pending. PT was 1.08, PTT was 32, lipase 50, AST 82, ALT 53, all of which were improved. Alcohol was negative. GT one month ago was 338. Diabetes hemoglobin A1c one month ago was 4.0. CRP at that point on _%#MMDD#%_ was 0.18. Alk phos today 263, total protein 5.0, albumin 2.0 and bilirubin 2.0. ASSESSMENT: Pneumonia, asthma, asplenic, rule out UTI, hypokalemia, recent TIA, increasing MCV with underlying liver disease, malnutrition, possible hyperparathyroidism, recent TIA see workup with Dr. _%#NAME#%_ _%#NAME#%_ as noted above. In this sentence, GT means:","  
+(A) Glucose Tolerance Test  
+(B) Glutamic Oxaloacetic Transaminase  
+(C) Gl",gastrostomy tube,Incorrect
+GT,"4. Aspirin 81 mg per the feeding tube daily. 5. Wellbutrin 200 mg per the feeding tube daily. 6. Sinemet 1-1/2, 25/100 mg tablets four times a day. 7. Cosopt one GT both eyes twice daily. 8. Prozac 20 mg per the feeding tube daily. 9. Lasix 40 mg per the feeding tube daily. This was held and switched to IV Lasix on admission to the hospital. In this sentence, GT means:"," ""Gel cap."" 1. What is the patient's primary diagnosis? 2. What is the patient's secondary diagnosis? 3. What is the",gutta,Incorrect
+GT,"This was continued until GT feeds were at full volumes. _%#NAME#%_ was transferred for GT placement and laparoscopic Nissen fundoplication, which was performed on _%#MMDD2003#%_ without complications. GT feeds were advanced without difficulty post-operatively. Parents were trained by the surgery nurse on the use of the gastrostomy tube. They roomed in at the NICU on the weekend of discharge to learn how to manage _%#NAME#%_'s feeds. In this sentence, GT means:"," \textbf{G}astrostomy, \textbf{T}ube.
+
+\subsection{Gastrostomy Tube Placement",gastrostomy tube,Correct
+GT,"Initially he was treated with Zantac and then treated for H. pylori after a positive serology was noted. Abdominal CT scan showed gallstones and gallbladder wall thickening with a minimal elevation of alkaline phosphatase, gamma GT and normal amylase and AST. The symptoms seemed to worsen and he therefore underwent a cholecystectomy at Fairview Ridges. In this sentence, GT means:"," Gamma-glutamyl transferase.
+
+Answer: Gamma-glutamyl transferase (GT) means Gamma-glutamyl transferase.
+
+
+",glutamyl transpeptidase,Correct
+GT,"6. Incontinence. 7. Dementia. 8. Inoperable thoracic aneurysm. ALLERGIES: SULFA and ACE INHIBITORS. DISCHARGE MEDICATIONS: 1. Tylenol 1,000 mg po tid. 2. Alphagan 0.2% 1 GT in the right eye bid. 3. Digoxin 125 mcg po qd. 4. Lasix 60 mg po bid. 5. Ditropan 5 mg po bid. 6. Paxil 40 mg po qd. In this sentence, GT means:","
+
+A: GT means ""once a day"". In this sentence, GT is listed as one of the discharge medications for the patient.",gutta,Incorrect
+GT,"The patient had crackles in both of her lungs. She came in with an elevated white count. Her AST was slightly high at 77. Gamma GT was 202. Alkaline phosphatase was 189. Lipase, however, was normal and so was bilirubin. The patient was, therefore, evaluated for possible cholecystitis. Ultrasound scan came back showing biliary sludge, but no evidence of acute cholecystitis. In this sentence, GT means:","
+
+A: Gamma glutamyl transferase (GGT) is an enzyme found in the liver and bile ducts. Elevated levels of G",glutamyl transpeptidase,Correct
+GT,"The following day routine laboratory studies demonstrated ALT of 27.43, ammonia 67, and the following day ALT rose to 6000 with gamma GT 99, and slight increase in total bilirubin. The picture of resolving hepatocellular injury led to the maternal demand of transfer to Fairview-University Medical Center. In this sentence, GT means:","
+
+a. Gamma Glutamyl Transferase
+b. Gamma Interferon
+c. Gamma Ray
+d. Gamma Sensitization
+",glutamyl transpeptidase,Correct
+GT,"DISCHARGE MEDICATIONS: 1. Lipitor 10 mg po qhs. 2. Synthroid 175 mcg po qd. 3. Metoprolol XL 25 mg po qd. 4. Ocuflox eye drops 0.3%, 1 GT OS qid. 5. Prednisolone Ace 1%, 1 GT OS qid. 6. Zantac 75 mg po qhs. 7. Sorbitol 70%, 15 mls po qpm. 8. Demadex 50 mg po bid. 9. Lisinopril 10 mg po qd. This was restarted on _%#MMDD2002#%_. In this sentence, GT means:"," ""given by the mouth"" and MMDD is a placeholder for the date.
+
+The patient was discharged on the following medications: 1.",gutta,Incorrect
+GT,"ProBNP 511. Echocardiogram on _%#MMDD2007#%_ revealed moderate pulmonary hypertension with slightly hyperdynamic left ventricle. Liver function tests on _%#MMDD2007#%_ were unremarkable including Gamma GT. Urinalysis was unremarkable on _%#MMDD2007#%_. CEA was 1.4. C-A 99/14 which are normal. In this sentence, GT means:"," Gamma GT, CEA is C-Eating Ataxia-Telangiectasia, and C-A 99/14 are normal values",glutamyl transpeptidase,Incorrect
+GT,"7. Lasix 6 mg GT t.i.d. 8. Nystatin 200,000 units p.o. q.i.d. 9. Cefuroxime 70 mg GT b.i.d. 10. Tylenol 60 mg GT q.4.h. 11. KCL 5 mEq through GT t.i.d. FOLLOW UP: She was asked to follow up with her primary doctor at the Family Practice Clinic on _%#MM#%_ _%#DD#%_, 2002. In this sentence, GT means:","  A) General Treatment  B) Glucocorticoid  C) Glucose Tube  D) Glucose Tonicity  
+
+",gastrostomy tube,Incorrect
+GT,"3. KCl 5 mEq GT b.i.d. 4. Sodium chloride 12 mEq GT t.i.d. 5. Aldactone 10 mg GT b.i.d. 6. Aspirin 81 mg GT daily. 7. Captopril 4 mg GT t.i.d. 8. Amoxicillin 250 mg GT daily. SPECIAL INSTRUCTIONS: _%#NAME#%_'s mother was instructed to notify Dr. _%#NAME#%_ or the on-call cardiologist if there was any increased pain or slowing at the catheter insertion site, also if she noted any change in color or temperature of his extremities. In this sentence, GT means:","
+
+A) Greatest possible amount
+B) General order
+C) Good morning
+D) Greatest possible time
+
+The answer is",gastrostomy tube,Incorrect
+GT,"5. Atrial fibrillation/atrial flutter. 6. Chronic obstructive pulmonary disease with pulmonary hypertension and obstructive sleep apnea. 7. Jaundice secondary to amiodarone. GT discontinued on _%#MM#%_ 26. 8. Rheumatoid arthritis. 9. History of anemia. 10. Cholelithiasis. HOSPITAL COURSE: _%#NAME#%_ _%#NAME#%_ was a 77-year-old white female with multiple medical problems who was admitted on _%#MMDD2004#%_ with a two week history of abdominal pain which has worsened in the last 48 hours. In this sentence, GT means:", 1. Generalized tremors. 2. Gastroesophageal reflux disease. 3. Hypertension. 4. Hyperlipidemia. 5. At,gastrostomy tube,Incorrect
+GT,"DISCHARGE MEDICATIONS: 1. Klonopin 0.125 mg JT b.i.d. 2. Felbamate 240 mg JT nightly, 480 mg JT q.a.m. and q. noon. 3. Keppra 150 mg JT t.i.d. 4. MiraLax 17 g GT daily, dissolved in 8 ounces of water. 5. Zofran 1.5 mg JT b.i.d. 6. Phenobarbital 20 mg JT b.i.d. 7. Reglan 1 mg JT q.i.d. and 0.5 mg 15 minutes prior to melatonin. In this sentence, GT means:","
+
+Answer: Great-tibial vein
+
+
+Question: The patient is a 27-year-old female who presented to the emergency department",gastrostomy tube,Incorrect
+GT,"He seems to have reasonable insight, decreased memory, and his mood and affect are subdued and he is currently concerned why no one told him he had a horseshoe kidney. LABORATORY DATA: Normal serum electrolytes, BUN, creatinine and glucose. AST 143; gamma GT 288; normal alkaline phosphatase and ALT; albumin 4.0; calcium 9.1; amylase 59; lipase on admission elevated at 289. Magnesium level is decreased at 1.4 and has responded to supplementation. In this sentence, GT means:"," Gamma GT
+
+A: Gamma GT refers to gamma-glutamyl transferase, an enzyme found in the liver and certain other organs. Elev",glutamyl transpeptidase,Correct
+GT,"7. Persantine 8 mg GT t.i.d. 8. Digoxin 15 mcg GT q.d. 9. Synthroid 37.5 mcg GT q.o.d. alternating with 25 mg GT q.o.d. 10. Potassium chloride 5 mEq GT t.i.d. 11. Erythromycin 13 mg GT q.i.d. 12. Reglan 0.6 GT q.i.d. 13. Carafate 60 mg GT q.i.d. 14. Prilosec 3 mg GT q.d. 15. Simethicone 20 mg GT q.i.d. In this sentence, GT means:","
+
+A: Grams
+
+
+Problem: Given Question: ""What is the first medication listed that is to be taken "" q.d.",gastrostomy tube,Incorrect
+GT,"4. Furosemide 9 mg, GT b.i.d. 5. Lansoprazole 15 mg, GT daily. 6. Metoclopramide7. 0.6 mg, GT q.i.d. 8. Sildenafil 7.5 mg, GT 3 times a day. 9. Sucralfate 100 mg, GT 4 times a day. 10. Lactulose 15 mL, GT b.i.d. DIET: ""Just For Kids"" 1.5 Kcal/mL 60mL/hour x 8 hours overnight and 4 ounces of bolus feeds q.i.d. FOLLOW UP: The patient will follow up with 1. In this sentence, GT means:"," A) General practice B) General practitioner C) Grams D) Gastroenterology 1. In this sentence, GT means: C 2.",gastrostomy tube,Incorrect
+GT,"The patient is then to have an INR on _%#MMDD2002#%_ and the results are to be called to Dr. _%#NAME#%_ and Dr. _%#NAME#%_ is to dose the patient's Coumadin with a desired INR range is 2.0-2.5. 4. Levofloxacin ophthalmic solution 0.5% 1 GT in left eye qd. 5. Erythromycin eye ointment 3.5 mg one-fourth-of-an-inch in the left eye qd. DISCHARGE FOLLOW-UP: 1. The patient is to have an INR checked on _%#MMDD2002#%_ and the results are to be called to Dr. _%#NAME#%_ and he is to dose the patient's Coumadin. In this sentence, GT means:","
+
+* A quantity of the drug
+* A unit of time
+* A unit of measurement
+
+The answer is: A quantity of the",gutta,Incorrect
+GT,"6. Lactobacillus tablet one tablet per GT q.a.m. 7. KCL 40 mEq per 30 mL, 24 mL per GT every evening feeds. 8. Synthroid 62.5 mcg per GT daily. 9. Vitamin E 50 units 2 mL per GT daily. 10. Zofran 4 mg tablet two tablets per GT 3 times a day. In this sentence, GT means:","
+
+Answer: Gelatinous tube
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department",gastrostomy tube,Incorrect
+GT,"His INR is 1.64. On subsequent differentials, his monocyte count has not been elevated. ESR was elevated at 38. Gamma GT 29. RBC folate 519. Lipase normal. Head CT without contrast showed extensive white matter changes due to chronic ischemia as well as focal lacunar infarctions. In this sentence, GT means:","
+
+A. Gamma-glutamyl transferase
+B. Glutamic-tyrosine aminotransferase
+C. Gamma-aminobutyric",glutamyl transpeptidase,Correct
+GT,"This also was reduced by Dr. _%#NAME#%_. Alcohol withdrawal. The patient did appear to have alcohol withdrawal symptoms and therefore was on alcohol withdrawal protocol. His liver function tests were checked. His GAMA GT and liver function tests all came back unremarkable. He knows that he has to quit drinking. He does have peripheral neuropathy. In this sentence, GT means:","
+
+* Gamma glutamyl transferase (GAMA GT)
+
+The patient was also on a medication for peripheral neuropathy. The medication was not",glutamyl transpeptidase,Correct
+GT,"These will need to be monitored intermittently. His current feeds are breastmilk supplemented to 26 kcals run continuously through his JT at 32 ml per hour. All GT output is refed through his J port. _%#NAME#%_ appears to tolerate oral feeds. These are currently only for comfort and not intended to provide nutrition. In this sentence, GT means:","
+
+* GT: Gastro-Tubes
+* JT: Je-Tape Tube
+* J port: J-port
+",gastrostomy tube,Incorrect
+GT,"17. Vicodin one to two tablets p.o. q6h p.r.n. 18. Ambien 10 mg p.o. q6h p.r.n. DISCHARGE MEDICATIONS: 1. Aspirin 81 GT q.d. 2. Fluvastatin 20 mg GT q.d. 3. Folate 1 mg g.t. q.d. 4. Lantis 75 U subcu b.i.d. 5. Protonix 40 mg g.t. b.i.d. 6. Paxil 20 mg GT q.d. In this sentence, GT means:","
+
+A. Grams
+B. Grams per day
+C. Grams per kilogram
+D. Grams per liter
+
+",gastrostomy tube,Incorrect
+GT,"1. Atenolol 20 mg q. a.m., 30 mg q. p.m. GT. 2. Rocaltrol 0.5 mcg q. p.m. GT. 3. Os-Cal 1500 mg q. p.m. GT. 4. Unifiber 1 tablespoon b.i.d. GT. 5. Cimetidine 120 mg q. h.s. GT. 6. Enoxaparin 15 mg subcutaneous b.i.d. Dosing change, reduced, from 30 mg daily. 7. Folic acid 1 mg b.i.d. GT. 8. Lactobacillus 1 capsule daily GT. In this sentence, GT means:","
+
+A: Great (abbreviation for ""great"" or ""well"")",gastrostomy tube,Incorrect
+GT,"EKG showed no ischemic changes. Admission hemoglobin 14.9, discharge hemoglobin 10. Serum labs: Gamma GT 19, AST 30, ALT 38, alkaline phosphatase 80, total bilirubin 0.8. Sodium 139, potassium 4.0, chloride 109, random glucose 173, BUN 16, creatinine 0.9. On second day of hospitalization, hemoglobin 11.0, white count 3.0, platelet count 281,000. In this sentence, GT means:"," Gamma GT.
+
+Answer: Gamma GT
+
+
+Question: Sentence: A 49-year-old male with a history of hypertension presented with",glutamyl transpeptidase,Correct
+GT,"Sodium 131, potassium 4.2, BUN 13, creatinine 0.6. Liver function tests were unremarkable other than the gamma GT which was grossly elevated. INR was approximately 1.2-1.4. Serum protein electrophoresis revealed hypoalbuminemia. No monoclonal band was seen. In this sentence, GT means:","
+
+Gamma-glutamyl transferase (GGT) is an enzyme found in the liver and certain other organs, such as the pancreas and bile duct",glutamyl transpeptidase,Correct
+GT,"4. KCl 1.2 mEq GT q 12 hours (adjust as labs indicate) 5. Lasix 7 mg GT q day (2mg/kg/day) 6. Ferrous Sulfate 5 mg GT q day (4mg/kg/day of elemental iron) 7. Prune juice 5 ml three times/day 8. Tobradex eye oint. 1 ribbon right eye, four times/day until ophthalmology visit on _%#MMDD2003#%_ In this sentence, GT means:","
+
+A) Gram
+B) Gram per deciliter
+C) Gram per liter
+D) Milliliter
+
+The answer is",gastrostomy tube,Incorrect
+GT,"2. Cefuroxime 250 mg GT b.i.d. for 14 days. 3. Lactobacillus 1/2 capsule GT b.i.d. 4. Flonase 50 mcg one spray per nostril b.i.d. 5. Singulair 5 mg GT q. day. 6. Zyrtec 2.5 mg GT q. day. 7. Artificial Tears, 0.1 to 0.3% solution, 2 drops to each eye b.i.d. In this sentence, GT means:","
+
+A: The abbreviation ""GT"" is not listed in the text as an abbreviation for any specific medication or treatment. Based on the",gastrostomy tube,Incorrect
+GT,"Continue the same previous fluid. The rounder is to closely manage this. We will check his hepatitis A, B, C panel and the gamma GT as well. I will call in the consults at _%#TEL#%_ _%#TEL#%_ regarding the GI consult, pain clinic consult, and internal medicine consult. In this sentence, GT means:","
+
+* GT: Genotype
+* Hepatitis A, B, C panel: Blood test to check for hepatitis A, B, and C",glutamyl transpeptidase,Incorrect
+GT,"He should restart a baby aspirin in a couple of weeks' time. Fatty liver. The patient had liver function tests checked during his hospitalization, and they came back unremarkable, including his gamma GT. Chronic cough. The patient apparently has had a cough for the last several months. In this sentence, GT means:","
+
+* Gamma GT (gamma glutamyl transferase) is an enzyme found in the liver and some other organs. Elevated levels of gamma",glutamyl transpeptidase,Correct
+GT,"This revealed 250 nucleated cells, 35 RBCs, with a differential showing 4% neutrophils, 40% leukocytes, 56% other nucleated cells. Cultures pending at this time, as well as cytology. Given the patient's increasing alkaline phosphatase and L2 fracture, a gamma GT was obtained, as well. This was elevated at the last check three years ago. Current value is 150; prior was 91. Given perhaps progressing process in the patient's liver and biliary tree, the GI Service at this time was considering endoscopic ultrasound versus ERCP or cholangiogram. In this sentence, GT means:"," gamma glutamyl transferase.
+
+### Sentence #3
+
+The patient was a 45-year-old male with a history of hypertension",glutamyl transpeptidase,Correct
+GT,"_%#NAME#%_ will need follow up with Dr. _%#NAME#%_, Pediatric Neurologist, in 4 weeks. Discharge medications, treatments and special equipment: * Phenobarbital 15 mg GT daily * Robinul 0.2mg TID * Prune juice 5 mL BID * Continuous O2 therapy at 1/32 L to keep saturations >90% * Apnea monitoring * Upper airway suctioning as needed Discharge measurements and exam: Weight 2900 gm, length 49 cm, OFC 33.5 cm. In this sentence, GT means:","
+
+Answer: Granulat
+
+
+Question: Sentence: The physician ordered a * * * CT scan of the head without contrast. The",gastrostomy tube,Incorrect
+GT,"DISCHARGE MEDICATIONS: 1. Nitro-Dur patch 0.2 mcg q.d. 2. Tylenol 650 mg per GT t.i.d. 3. Metoprolol 25 mg per GT b.i.d. 4. Prevacid 30 mg per GT q.d. 5. Lipitor 10 mg per GT q.d. 6. Augmentin 500 mg per GT b.i.d. 7. Zyprexa 7.5 mg per GT b.i.d. HISTORY OF PRESENT ILLNESS: The patient is a 76-year-old white female who presented to the Geriatric Psychiatry Unit with a history of agitation at the nursing home and striking out. In this sentence, GT means:", > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >,gastrostomy tube,Incorrect
+GT,"Total protein 5.6, albumin 2.9, bilirubin 0.4. C. difficile toxin was negative in the stool and appeared negative for ova and parasites. Gamma GT 27. Urinalysis was unremarkable. No evidence of a growth in the urine culture. In this sentence, GT means:"," Gamma GT.
+
+Answer: Gamma GT 27.
+
+
+Question: Sentence: A 35-year-old female presented with a 2-",glutamyl transpeptidase,Incorrect
+GT,"Further care will be determined at this visit. * Electrolyte supplementation: _%#NAME#%_'s electrolytes should be checked at first office visit and adjusted accordingly Discharge medications, treatments and special equipment: * Oxygen 1/8 LPM as needed to keep oxygen saturations >92%. * KCl 6 mEq NG q12h * NaCl 4.5 mEq GT q12h * Diuril 55 mg GT q12h. Discharge measurements and exam: Weight 3090 gm, length 49 cm, OFC 35 cm. In this sentence, GT means:","  
+
+A: GT means ""gastro-tubes"" in this context. The patient's discharge measurements and exam results are as follows:",gastrostomy tube,Correct
+GT,"2. Prednisone 2.5 mg po qd. 3. Premarin 0.625 mg q Wednesday and Saturday. 4. Vitamin E 400 Int'l units every other day. 5. The eye drops that were prescribed post cataract surgery, Tobradex 1 GT to left eye qid and Acular 0.5% 1 GT to left eye qid. DISCHARGE FOLLOW-UP: Is to be with Dr. _%#NAME#%_ _%#NAME#%_ either on _%#MMDD2002#%_ or _%#MMDD2002#%_ for a CBC with differential and platelets. In this sentence, GT means:","
+
+A. Gram
+B. Gram-positive bacteria
+C. Gram test
+D. Gram-negative bacteria
+
+Answer: A
+",gutta,Incorrect
+GT,"TSH was within normal limits. Lithium level was 0.7. CBC with platelets was significant for a hematocrit of 38.5. All other lab values are within normal limits. Total cholesterol was 188. CK total was within normal limits. Gamma GT was within normal limits. Basic metabolic panel was significant for a chloride of 109. All other lab values within normal limits. Phosphorus was 3.9. Magnesium was within normal limits. In this sentence, GT means:","
+
+A: Gamma GT is a blood test that measures the level of gamma-glutamyl transferase (GGT) enzyme in the blood. G",glutamyl transpeptidase,Correct
+GT,"In addition, he receives Neurontin. His Pain Consultation note from today recommends continuing has Dilaudid PCA at the current setting. They also recommend changing his gabapentin to 800 mg per GT tube q.8h and also to use lidocaine 5% gel around the neck tube site t.i.d. p.r.n. The patient probably had an episode of autonomic dysreflexia. In this sentence, GT means:","
+
+* The patient's Pain Consultation note recommends continuing his Dilaudid PCA at the current setting.
+* The patient's Pain Consultation",gastrostomy tube,Incorrect
+GT,"4. Vitamin E 400 Int'l units every other day. 5. The eye drops that were prescribed post cataract surgery, Tobradex 1 GT to left eye qid and Acular 0.5% 1 GT to left eye qid. DISCHARGE FOLLOW-UP: Is to be with Dr. _%#NAME#%_ _%#NAME#%_ either on _%#MMDD2002#%_ or _%#MMDD2002#%_ for a CBC with differential and platelets. In this sentence, GT means:","
+
+A: Gram per liter (GT is a unit of measurement for concentration of solutions, particularly in ophthalmology, where it is used to describe",gutta,Incorrect
+GT,"3. Calcitriol 0.6 mL GT t.i.d. 4. Calcium carbonate 0.5 mL GT t.i.d. 5. Bicitra 6 mL GT t.i.d. 6. Epogen 600 units subcutaneous q. Tuesdays/Fridays. 7. Folic acid 0.8 mL GT daily. 8. Poly-Vi-Sol 1 mL GT daily. 9. Ferrous sulfate 0.6 mL GT b.i.d. 10. Nutropin 0.4 mL GT daily. ALLERGIES: NO KNOWN DRUG ALLERGIES. HOSPITAL COURSE: _%#NAME#%_ was admitted to Fairview University Medical Center on _%#MM#%_ _%#DD#%_, 2005. In this sentence, GT means:"," ""gross take-home dose"" and _%#NAME#%_, _%#MM#_, _%#DD#_, and _",gastrostomy tube,Incorrect
+GT,"The patient was started on half a packet of Lactobacillus q.i.d. until his diarrhea resolved. DISCHARGE MEDICATIONS: 1. Aspirin 41 mg GT q. day. 2. Aldactone 9 mg GT b.i.d. 3. Bumex 0.15 mg GT b.i.d. 4. Captopril 1.5 mg GT t.i.d. 5. Hydrochlorothiazide 5 mg GT t.i.d. 6. Protonix 5 mg GT b.i.d. 7. Reglan 0.6 mg GT q.i.d., held until diarrhea resolves. In this sentence, GT means:","
+
+A: Grams
+
+
+Problem: Given the question: The patient was started on half a packet of Lactobacillus q.i.",gastrostomy tube,Incorrect
+GT,"4. For elevated liver function tests check hepatitis B and hepatitis C, HIV as the patient had blood last year. Check gamma GT for alcoholic liver disease and check a right upper quadrant ultrasound scan as well. Screening ferritin level as well as ceruloplasmin and iron studies as well as serum protein electrophoresis and ANA. In this sentence, GT means:","
+
+Gamma GT
+
+* Gamma GT is an enzyme found in the liver and bile ducts. Elevated levels of gamma-glutamyl",glutamyl transpeptidase,Correct
+GT,"ProBNP was 511. Echocardiogram on _%#MM#%_ _%#DD#%_ revealed moderate pulmonary hypertension with slightly hypodynamic left ventricle. Liver function tests on _%#MM#%_ _%#DD#%_ were unremarkable, including gamma GT. Urinalysis was unremarkable on _%#MM#%_ _%#DD#%_. CEA was 1.4, CA99 was 14, both of which are normal. In this sentence, GT means:","
+
+* gamma GT
+
+In the following sentence, what does ""CEA"" refer to?
+
+* Carcinoembryonic",glutamyl transpeptidase,Incorrect
+GT,"LABS: White cell count is 6.9, hemoglobin is 12.6. Platelets are 68, MCV is 109, sodium is 132, potassium is 3, chloride is 87, bicarbonate is 39, BUN is 52, creatinine is 1.71, glucose is 155. INR is 2.48, gamma GT 64, alkaline phosphatase 160, ALT 157, AST 326, total bilirubin is 4.2. Ammonia is 494. On _%#MMDD2005#%_ creatinine was 0.71. Alkaline phosphatase was 141, ALT was 91, AST 187 and total bilirubin was 5.6. Peritoneal fluid, gram stain and culture on _%#MMDD2005#%_ was negative. In this sentence, GT means:","
+
+Answer: Gamma GT
+
+
+Question: Sentence: A 25-year-old female presented with a 2-week history of fever,",glutamyl transpeptidase,Correct
+GT,"LUNGS: Clear to auscultation bilaterally, good air entry bilaterally. ABDOMEN: Soft. Active bowel sounds. Nontender. LABORATORY: I did order liver function tests prior to seeing the patient, and her gamma GT and liver function tests all appear unremarkable. Magnesium is 2.0, phosphorus 4.4. Sodium 135, potassium 4.0, glucose 87, BUN 14, creatinine 0.6, calcium 8.3. Hemoglobin 11.2, white count 13.4, platelet count 230,000. In this sentence, GT means:"," Gamma glutamyl transferase.
+
+SOLUTION: The patient's liver function tests and gamma glutamyl transferase (GT) are unremarkable",glutamyl transpeptidase,Correct
+GT,"3. Metoprolol 25 mg per GT b.i.d. 4. Prevacid 30 mg per GT q.d. 5. Lipitor 10 mg per GT q.d. 6. Augmentin 500 mg per GT b.i.d. 7. Zyprexa 7.5 mg per GT b.i.d. HISTORY OF PRESENT ILLNESS: The patient is a 76-year-old white female who presented to the Geriatric Psychiatry Unit with a history of agitation at the nursing home and striking out. In this sentence, GT means:",  (a) General Treatment (b) Glucocorticoid (c) Glucose Tolerance (d) Gastrointestinal (e) Gl,gutta,Incorrect
+GT,"During this hospitalization, bilateral myringotomies with pressure equalization tube insertion were performed. DISCHARGE MEDICATIONS: 1. Bosentan 15.6 mg GT q.d. 2. Sildenafil 1 mg GT q.d. 3. Nifedipine 3.5 mg GT five times per day. 4. Lasix 8 mg GT b.i.d. 5. Aldactone 4 mg GT b.i.d. 6. Metolazone 0.5 mg GT b.i.d. 7. Persantine 8 mg GT t.i.d. 8. Digoxin 15 mcg GT q.d. In this sentence, GT means:","
+
+A. Gram
+B. Gram per deciliter
+C. Gram per liter
+D. Milligram
+E. Millig",gastrostomy tube,Incorrect
+GT,"2. Atenolol 25 mg GT q.day. 3. Keppra 500 mg GT b.i.d. 4. Valproic acid 1000 mg GT b.i.d. 5. Zinc oxide ointment. 6. Citalopram 30 mg GT q.day. 7. Nystatin ointment. PROCEDURES PERFORMED: 1. Head CT. 2. Lumbar puncture. 3. Central line placement. 4. Feeding tube placement. In this sentence, GT means:","
+
+A: Grams (GT is an abbreviation for gram(s)).",gastrostomy tube,Incorrect
+GT,"Possible alcohol withdrawal. The patient was on the ventilator for the first few days and therefore no evidence of alcohol withdrawal was noted. However, she did have elevated gamma GT during this hospitalization at 116. Her AST/ALT however were normal 2 days after initial hospitalization at 22 and 30 respectively. In this sentence, GT means:"," \textbf{Gamma-glutamyl transferase (GGT)}.
+
+\subsubsection{Possible alcohol withdrawal}
+
+\begin{",glutamyl transpeptidase,Correct
+GT,"4. History of hyperbilirubinemia treated with phenobarbital. 5. Unusual development of transverse sinus as noted on previous MRI and MRA. ADMISSION MEDICATIONS: 1. Furosemide 6 mg p.o. GT t.i.d. 2. Captopril 0.5 mg GT t.i.d. 3. Digoxin 20 mcg po GT b.i.d. 4. Spironolactone 4 mg GT b.i.d. 5. Phenobarbital 23.7 mg GT daily. In this sentence, GT means:","
+
+A: The abbreviation ""GT"" in this context is likely to represent ""grain(s)"", which is an outdated unit of measurement",gastrostomy tube,Incorrect
+GT,"2. Protonix 40 mg p.o. every day. 3. Diovan 160 mg p.o. every day. 4. Magnesium 400 mg b.i.d. 5. Timolol eyedrops 2.5% one GT to each eye b.i.d. 6. Ferrous sulfate 325 mg p.o. every day. 7. Xalatan eyedrops 0.05% one drop each eye at bedtime. In this sentence, GT means:","
+
+Answer: every three hours"" (GT means ""every three hours"").
+
+
+Question: Context: ""The patient is a 35-year",gutta,Incorrect
+GT,"Discharge medications, treatments and special equipment: 1. Aldactone 7 mg GT q 12 hours (4mg/kg/day) 2. Diuril 70 mg GT q 12 hours (40mg/kg/day) 3. NaCl 8 mEq GT 4x/day (8A-12N-4P-8P) (NaCl needs to be empirically increased when Aldactone and Diuril are increased) In this sentence, GT means:","
+
+A: GT means ""given"" or ""administered"" in this context.",gastrostomy tube,Incorrect
+GT,"5. H6. aldol 0.5-1 mg p.o. q.6h. p.r.n. 6. T7. ylenol 325 mg 1-2 tablets p.o. q.6h. 7. L8. evothyroxine 25 mcg p.o. q. day. 8. T9. rusopt 2% 1 GT in both eyes each day at bedtime. DISCHARGE FOLLOW-UP: 1. With Dr. _%#NAME#%_ in 1-2 weeks. In this sentence, GT means:","
+
+1. Gel
+2. Geltab
+3. Gelatin
+4. Gelatin capsule
+5. Gelatinous
+6",gutta,Incorrect
+GT,"2. Rocaltrol 0.5 mcg q. p.m. GT. 3. Os-Cal 1500 mg q. p.m. GT. 4. Unifiber 1 tablespoon b.i.d. GT. 5. Cimetidine 120 mg q. h.s. GT. 6. Enoxaparin 15 mg subcutaneous b.i.d. Dosing change, reduced, from 30 mg daily. 7. Folic acid 1 mg b.i.d. GT. 8. Lactobacillus 1 capsule daily GT. In this sentence, GT means:","
+
+A: Great.
+
+
+Problem: Given the question: Sentence: As the nurse was administering the injections, the patient started to feel",gastrostomy tube,Incorrect
+GT,"Iron level only 23. Vitamin B-12 level 1100. TSH 3.1. Thyroxin level 1.1. Reticulocyte count was 1.6 which is inappropriately normal. RBC folic acid level was elevated at 1800. Liver function tests including gamma GT on _%#MMDD2007#%_ were normal. CRP 20. ESR 110. Compliment 3 level and compliment 4 level were borderline at 70 and 13 respectively. In this sentence, GT means:", Gamma GT Gamma GT level,glutamyl transpeptidase,Incorrect
+GT,"5. Prozac 20 mg p.o. daily 6. Levothyroxine 75 mcg p.o. q. day. 7. Magnesium oxide 400 mg p.o. daily. 8. Metoprolol 12.5 mg p.o. b.i.d. 9. Timolol 0.5%, 1 GT in the right eye q. day. 10. Tylenol 650 mg p.o. q.6h. p.r.n. DISCHARGE FOLLOW-UP: 1. See Dr. _%#NAME#%_ in two weeks for removal of ureteral stents. In this sentence, GT means:","
+
+A) Greatest possible volume
+B) Gastrointestinal tract
+C) Glass of water
+D) Glass of tea
+E)",gutta,Incorrect
+GT,"SERUM LABS: INR 1.0, PTT 23, ketones negative. Lactate 2.1. CK 1455, sodium 141, potassium 3.5, chloride 109, bicarbonate 25, anion gap 7, glucose 110, BUN 59, creatinine 2.0, calcium 8.1, phosphate 2.8, magnesium 2.5. Alkaline phosphatase 104, total protein 6.2. ALT 32, AST elevated at 90, gamma GT 28. White count is still pending, hemoglobin 14.9, platelet count 130,000, hemoglobin A1c is 6.0. At Ridges Hospital about 5 hours earlier, this patient's pH was 7.20, pCO2 44, pO2 70, bicarbonate 17, white count 1.8, hemoglobin 16.6, platelet count 162,000, sodium 142, potassium 3.6, anion gap was 20. In this sentence, GT means:","
+
+Answer: gamma GT
+
+Answer this question based on the passage: what is gamma gt on blood work for a liver function test?",glutamyl transpeptidase,Correct
+GT,"NUTRITION: Her diet is Nutramigen, Polycose, and microlipids to equal around 30 kcal/oz. She gets bolus feeds of 70 cc over 1 hour x5, and then at night she gets GT feeds 35 cc/h over 2200 to 0600. CHILDHOOD ILLNESS AND EXPOSURE: Hospitalized for pneumonia _%#MM#%_ _%#DD#%_, 2002, discharged on _%#MM#%_ _%#DD#%_, 2002. In this sentence, GT means:"," Gastro-Tract, and _%#MM#%_, _%#DD#%_ are the dates.
+
+I need to",gastrostomy tube,Incorrect
+GT,"2. Nystatin 100,000 units p.o. q.i.d. 3. Albuterol 2.5 mg nebs t.i.d. p.r.n. wheezing. 4. MiraLax powder 17 g GT p.r.n. constipation. 5. Prednisone 2 mg GT q. day. 6. Prevacid 15 mg p.o. b.i.d. 7. Amlodipine 4 mg p.o. b.i.d. 8. Cyclosporine 25 mg p.o. q. 8h. 9. Lactobacillus half cap by mouth b.i.d. In this sentence, GT means:","
+
+A: Greatest possible dose. In this context, it means the maximum recommended dose for each medication.",gastrostomy tube,Incorrect
+GT,"DISCHARGE DIAGNOSES: 1. Anemia secondary to liver laceration from displaced G-tube following fastener erosion. 2. Possible pneumonia. DISCHARGE MEDICATIONS: 1. Amlodipine 5 mg GT daily. (Re-started this admission. The patient has been on 10 mg in the past.) 2. Lasix 20 mg p.o. twice a day. (Increased to twice a day from daily this admission - this twice a day is for usual dosage.) In this sentence, GT means:"," 
+
+* G-tube
+
+The patient has a G-tube (gastrostomy tube) that was displaced and a fastener er",gastrostomy tube,Correct
+GT,"On _%#MMDD2007#%_, Hemoglobin A1C was 7.6, TSH less than 0.03, Free T4 was 2.2 which was mildly elevated. T3 level was 93 which is normal. Cortisol 21.7. Hepatitis C antibody was negative. Gamma GT 21. ALT 31. AST 42. Alkaline phosphatase 62. ADDENDUM : Discharged today but januvia too expensive changed to amaryl. In this sentence, GT means:","
+
+A: Gamma GT is a blood test that measures the level of gamma-glutamyl transferase (GGT) enzyme in the blood. G",glutamyl transpeptidase,Correct
+GT,"His respiratory rate is 44 with prolonged expiratory phase and somewhat increased work of breathing. His heart has no murmurs. His abdomen is soft without organomegaly. His GT site looks clean. NEUROLOGIC: _%#NAME#%_'s gaze is more midline. He is hypertonic and, at this point, just kind of not smiling or seeming particular happy. In this sentence, GT means:"," Gastrointestinal.
+
+### D. What is the most likely diagnosis for this patient based on the information provided?
+
+The most likely diagnosis",gastrostomy tube,Incorrect
+GT,"9. Neoral 40 mg p.o. or GT q.a.m. 10. Neoral 35 mg p.o. or GT q.p.m. 11. Triamcinolone topical ointment t.i.d., a small amount to creat a thin film around the GT site. 12. Prednisolone 7.5 mg p.o. or GT daily. 13. Gentamicin 12 mg IV q.12h. x 4 days after discharge, to be discontinued after _%#MMDD#%_ dose. In this sentence, GT means:",  1. Gastrotromae  2. Gastrostomy  3. Gastroduodenal  4. Gastric tube  Based,gastrostomy tube,Incorrect
+GT,"8. Mucomyst 20% 10 mL GT at bedtime as needed. 9. Mucomyst 20% 2.5 mL neb q.i.d. with vest therapy. 10. Prevacid 15 mg GT b.i.d. 11. ABDEK vitamins 1 capsule GT daily. 12. TOBI 300 mg neb b.i.d. 13. Viokase 1 teaspoon JT per can of Peptamen Junior. 14. MiraLax 8.5 g p.o. b.i.d. as needed for constipation. In this sentence, GT means:","
+
+A: Gastro-oesophageal
+
+SOLUTION: The phrase ""Gastro-oesophageal"" is not present in the given sentence",gastrostomy tube,Incorrect
+GT,"Follow up with Dr. _%#NAME#%_ of neurosurgery about _%#MMDD2004#%_ for repeat MRI and clinic visit. Discharge medications, treatments and special equipment: 1. Diuril 40mg GT BID 2. Aldactone 4mg po BID 3. Phenobarbital 15 mg GT QD 4. Trivisol 1/2 ml po/GT QD _%#NAME#%_ is a good candidate to continue to receive Synagis during the upcoming RSV season. In this sentence, GT means:","
+
+A: Good candidate
+****
+Q: Sentence: Follow up with Dr. _%#NAME#%_ of neurosurgery about",gastrostomy tube,Incorrect
+GT,"Discharge medications, treatments and special equipment: DOSES AS OF _%#MMDD2002#%_: 1. Digoxin 10 mcg GT q 12 hours (7mcg/kg/day) 2. Aldactone 5.6 mg GT q 12 hours (4 mg/kg/day) 3. Diuril 56 mg GT q 12 hours (40 mg/kg/day) 4. Lasix 5.6 mg GT q 24 hours (2 mg/kg/day) In this sentence, GT means:","
+
+Answer: Gram(s)
+
+
+Question: Sentence: The nurse is preparing to administer a medication to a patient. The medication order",gastrostomy tube,Incorrect
+GT,"2. Coumadin 2.5 mg p.o. daily. This is to be resumed. Dr. _%#NAME#%_ had not resumed this on the _%#DD#%_. 3. Timolol 0.25% one GT both eyes daily. 4. Dulcolax suppository 10 mg p.r.n. daily. 5. Synthroid 25 mcg p.o. daily. 6. Ferrous sulfate 325 mg p.o. b.i.d. In this sentence, GT means:","
+
+1. Greatest possible measure
+2. Gastrointestinal tract
+3. Grams
+4. Grams
+5. Grams",gutta,Incorrect
+GT,"Liver dysfunction. The patient's INR was initially 1.5. I suspected this was due to malnutrition, however, Vitamin K given twice did not correct the INR. It slightly improved over time, however, I am not exactly sure why that occurred DIC was not confirmed. The gamma GT was also elevated at about 150 or so, and the remainder of liver function tests were unremarkable. She was given one dose of methotrexate but I had to stop this due to the fact she has underlying liver dysfunction. In this sentence, GT means:","
+
+* Gamma glutamyl transferase
+
+* Gamma globulin
+
+* Gamma-aminobutyric acid
+
+* Gamma-amin",glutamyl transpeptidase,Correct
+GT,"2. Discharge activity is as tolerated. 3. Discharge is to Transitional Care Unit to be arranged preferably to the Masonic Nursing Home per patient's request. DISCHARGE MEDICATIONS: 1. Alphagan 0.5%, 1 GT right eye b.i.d. 2. Cosopt 1 GT right eye b.i.d. 3. Gabapentin 200 mg p.o. q.a.m., 500 mg p.o. q.p.m. 4. Humulin 70/30 40 units subcu q.a.m., 10 units subcu q.p.m. In this sentence, GT means:"," 1. Grain 2. Gram 3. Gram per drop 4. Gram per tablet The answer choices are:
+
+1. Gram
+2.",gutta,Incorrect
+GT,"3. Lost GJ tube. PROCEDURES PERFORMED: Replacement of GJ tube under fluoroscopy. DISCHARGE MEDICATIONS: 1. Nystatin 5 mg per GT t.i.d. 2. Lovenox 12 mg subcutaneous b.i.d. 3. Azulfidine 250 mg GT q.6 h. 4. Betaine 1950 mg GT q.a.m., 658 mg GT q. noon and q.p.m. 5. Pulmicort 0.5 mg nebs b.i.d. In this sentence, GT means:","
+
+A: Gastrojejunal tube (GT) means a tube that is placed from the stomach into the jejunum, which is",gastrostomy tube,Incorrect
+GT,"Creatinine 0.70, K+ 3.3, INR 1.1, lactic 1.1, BNP 121, normal folic acid and B12, phosphorus 2.5. PROBLEMS: 1. Gastrointestinal: He does have elevated transaminases possibly due to high CK or primary hepatic injury. Followup gamma GT was 3815, and his Ferritin was 4869; however, during his hospitalization, the ferritin dropped significantly. Ceruloplasmin 36. The iron saturation was 23 % and diagnosis of hematochromatosis was highly unlikely. In this sentence, GT means:"," Gamma GT.
+
+2. Cardiovascular: He has a history of hypertension, and his blood pressure was well controlled during his hospitalization. He had",glutamyl transpeptidase,Correct
+GT,"1. Amaryl 4 mg daily. 2. Aspirin 325 mg daily. He is holding this 5 days prior to surgery. 3. Lisinopril 20 mg daily. 4. Xalatan 1 GT both eyes every day. ALLERGIES: Sulfa. SOCIAL HISTORY: Married. Four children. HABITS: Non-smoker. Occasional alcohol. In this sentence, GT means:"," 1. Gram of medication. 2. Glass of alcohol. 3. Gram of medication.
+
+SOLUTION: 1. Gram of medication. The",gutta,Incorrect
+GT,"They will need to be monitored. 4. Renal insufficiency seems to be stable currently. New finding today is increased in LFTs. We will check a hepatitis A, B, C, and gamma GT. I will also have a gastrointestinal consultation. 5. Diabetes mellitus. Do Accu-Cheks b.i.d. 6. Diverticulitis. Gastrointestinal consultation. 7. Congestive heart failure, hypotension. In this sentence, GT means:"," gamma glutamyl transferase.
+
+### Documentation of a Patient's Medical History
+
+Documentation of a patient's medical history is essential for",glutamyl transpeptidase,Correct
+GT,"10. Prednisolone syrup 30 mg GT b.i.d. (5 day course stop on _%#MMDD2006#%_). 11. Tetracycline 500 mg GT b.i.d. 12. Clindamycin solution 450 mg GT q.i.d. as close to q.6h. as possible when awake (stop on _%#MMDD2006#%_). 13. Pulmicort Respules 1 vial nebulizer b.i.d. 14. Albuterol 2.5 mg/3mL 2.5 mg solution nebulized q.2h. p.r.n. shortness of breath. In this sentence, GT means:","
+
+A: Grams
+
+The sentence is describing a medication regimen for a patient. Here is a breakdown of the abbreviations used:
+",gastrostomy tube,Incorrect
+GT,"8. Theophylline 12mg GT q 8hr 9. Albuterol 4-6 puffs q 2hr, prn 10. Tylenol 60mg GT q 4hr, prn 11. Chloral hydrate 200mg GT q 6hr, prn 12. Ativan 0.2mg GT q 4hr, prn 13. MSO4 1mg GT q 4hr, prn 14. Glycerin 1/4 supp PR q 12hr, prn 15. Bacitracin In this sentence, GT means:","
+
+A) General anesthesia B) Glucose-5% C) Glucose-10% D) Glucose-25% E) General",gastrostomy tube,Incorrect
+GT,"The patient's electrolytes remained stable. From the gastrointestinal view, the patient continued to have output draining from her JP and GT tube. Drainage was brownish to reddish color at times with intermittent frank blood being present in the drains. The patient had an ultrasound of the pancreas and liver done on _%#MM#%_ _%#DD#%_, 2002. In this sentence, GT means:"," Gastro-jejunal tube, JP means: Jejuno-pyloric, and MM and DD are the dates. The results showed",gastrostomy tube,Incorrect
+GT,"Indeed, the patient had mild transaminasemia, with AST and ALT both greater than 100 on admission, and the ALT was 144 and AST 147. He additionally had an alkaline phosphatase of 475, and a gamma GT of 337. We confirmed that his elevation of alkaline phosphatase was due to liver by testing for specific alkaline phosphatase isozymes. In this sentence, GT means:"," Gamma-glutamyl transferase.
+
+The patient had a positive hepatitis panel, with a positive anti-HCV and a positive HBsAg",glutamyl transpeptidase,Correct
+GT,"6. Protonix 40 mg po q d. 7. Dilantin 300 mg po q hs. 8. K-Dur 20 mEq. 9. KCL po q d. 10. Timolol 0.5% 1 GT OU q d. 11. Trazodone 100 mg po q hs. 12. Effexor X-R 150 mg po q am. 13. Tylenol extra-strength 500 mg 1 po q6h. In this sentence, GT means:","
+
+A. Glucose-10
+B. Glucose-500
+C. Gastro-intestinal tract
+D. Gastrointestinal tract",gutta,Incorrect
+GT,"Sodium 139, potassium 3.7, chloride 99, bicarb 27, glucose 118, BUN 12, creatinine 0.9. Bilirubin is markedly elevated at 3.6, albumin is normal at 4.3, total protein is 8.3. Conjugated bili is elevated at 1.8. This is more than 30% of total bili which makes a viral hepatitis more likely. Alkaline phosphatase is elevated at 324, ALT is elevated at 530, AST is elevated at 379, gamma GT is elevated at 356. Mono test is positive. Amylase is 78, lipase 219. These are both within normal limits. INR is prolonged at 1.19, PTT is elevated at 41, maximum normal is 37 seconds. In this sentence, GT means:"," Gamma-glutamyl transferase.
+
+Based on the information provided, which of the following is the most likely diagnosis?
+
+A) Hep",glutamyl transpeptidase,Correct
+GT,"14. Sodium bicarbonate 80 mEq added to feedbag. 15. Potassium phosphate 9 mmol 331 per 5 mL solution per GT with feeds. 16. Acetaminophen 320 mg per GT q. 4-6 hours p.r.n. fever. 17. Riboflavin 50 mg per GT daily. 18. Cephazolin 600 mg IV q. 12 hours for 7 days. In this sentence, GT means:","
+
+A: Gastrointestinal tube (GT)",gastrostomy tube,Correct
+GT,"3. Infectious disease. GT site erythema. This was treated with topical iLEX with significant improvement by discharge. DISCHARGE PLAN: Discharge to home. DISCHARGE MEDICATIONS: Prevacid 15 mg via GT q. day. DIET: Peptamen Junior via GT 1100 to 1200 mL per day with bolus feeds and overnight drip feeds per home schedule. In this sentence, GT means:"," Gastrointestinal tract.
+
+Sentence: The patient was a 5-year-old girl who presented with a history of fever, cough,",gastrostomy tube,Incorrect
+GT,"Ultrasound scan of the abdomen on _%#MMDD2007#%_ also unremarkable for liver or gallbladder disease. Liver function tests revealed a Gamma GT of 213, ferritin 392, total iron binding capacity was low at 195, iron saturation 34, ANA less then 1.0. Serum protein electrophoresis was negative, ammonia level less than 3. In this sentence, GT means:","
+
+* Gamma GT
+
+The patient was diagnosed with primary biliary cholangitis (PBC) and started on ursodeoxycholic",glutamyl transpeptidase,Incorrect
+GT,"2. Chest x-ray P-A and lateral. 3. CBC with differential. 4. Platelet count. 5. INR. 6. Liver profile. 7. TSH. 8. Glucose. 9. Electrolytes. 10. GAMMA GT. 11. Further evaluation as indicated per these test results. In this sentence, GT means:"," Gamma Glutamyl Transferase.
+
+### The patient is a [age] year old [gender] who presents with [symptoms].",glutamyl transpeptidase,Correct
+GT,"10. Tube feedings Fibersource 85 cc x20 hours. 11. Metoprolol 25 mg per tube feeding daily. 12. Plavix 75 mg per the feeding tube daily. 13. Xalatan drops, one GT in both eyes at bedtime. 14. Theophylline 200 mg per feeding tube daily. 15. Tylenol extra strength three times daily. In this sentence, GT means:","
+
+A: GT means ""grain(s)"" and refers to the unit of measurement for the Xalatan drops, which are prescribed as",gutta,Incorrect
+GT,"ALLERGIES: Cipro, Thorazine, ampicillin, and cephalosporins. Tolerated imipenem as above. CURRENT MEDICATIONS: Decadron protocol beginning on _%#MMDD2002#%_ with 16 mg IM q.i.d., Prevacid 30 mg q day, Synthroid 0.075 mg q day, Trileptal 150 mg q day, glycerine suppository q.o.d., Zofran 4 mg per GT q 6 hours prn nausea, Albuterol 2.5 mg/Atrovent 500 mcg by nebulization q 4 hours prn. The patient was on DuoNeb at the nursing home containing INH solution. In this sentence, GT means:", Guided Thickness. The patient was on DuNeb at the nursing home containing INH solution. The patient was on DuoNeb at,gastrostomy tube,Incorrect
+GT,"4. Aldactone 8.7mg GT q 12hr 5. FeSO4 5mg GT q 24hr 6. Albuterol 2 puffs q 4hr 7. Flovent 2 puffs q12hr 8. Theophylline 12mg GT q 8hr 9. Albuterol 4-6 puffs q 2hr, prn 10. Tylenol 60mg GT q 4hr, prn 11. Chloral hydrate 200mg GT q 6hr, prn In this sentence, GT means:","
+
+A. Grams
+B. Milliliters
+C. Milligrams
+D. None of the above
+
+2. The",gastrostomy tube,Incorrect
+GT,"8. Triamcinolone 0.5% cream to G-tube site q.i.d. 9. Emla cream to Epogen site before injection. 10. Calcium carbonate 100 mg GT t.i.d. with feeds. 11. Sodium chloride 25 mEq GT t.i.d. PERITONEAL DIALYSIS: Peritoneal dialysis to be continued as outpatient without changes. In this sentence, GT means:","
+
+A: GT means ""gastro-tubes"" or ""gastrointestinal tubes"" in this context. The patient's treatment instructions include",gastrostomy tube,Correct
+GT,"15. Diazepam 2 mg q. 6 hours GT. 16. Tylenol with codeine 12.5 mL q. 6 hours GT. 17. Vistaril 15 mg q. 6 hours GT. General diet as tolerated. Activities per Orthopedics. She is discharged with a continuous passive motion machine which she should use 3 times a day flexing her from 0 to 35 degrees. In this sentence, GT means:","
+
+A: GT stands for ""go ahead"" or ""go forward"". In the context of the medication orders, it is used to indicate that",gastrostomy tube,Incorrect
+GT,"DISCHARGE DIAGNOSES: 1. Laryngotracheal bronchitis. 2. Chronic otitis. 3. Urinary tract infection. DISCHARGE MEDICATIONS: 1. Bactrim 80 mg TMP, 400 mg sulfa suspension per GT b.i.d. x 7 days. 2. Lactobacillus 1/2 capsule daily per GT. 3. Atrovent nasal spray 0.06% 1 spray to each nostril daily. In this sentence, GT means:","
+
+A: Greatful for treatment
+
+Q: The following is a list of discharge diagnoses for a patient who was discharged on March 15,",gastrostomy tube,Incorrect
+GT,"10. Tylenol 60mg GT q 4hr, prn 11. Chloral hydrate 200mg GT q 6hr, prn 12. Ativan 0.2mg GT q 4hr, prn 13. MSO4 1mg GT q 4hr, prn 14. Glycerin 1/4 supp PR q 12hr, prn 15. Bacitracin 16. Prednisolone 3.9mg GT QOD Jace is an appropriate candidate to continue receiving Synagis during the upcoming RSV season. In this sentence, GT means:","
+
+A. Gram of medication B. Grams of medication C. Milligrams of medication D. Milligrams per dose
+
+Answer",gastrostomy tube,Incorrect
+GT,"His chest exam showed an intact Hickman line without erythema or drainage from the blind site. CARDIOVASCULAR: Showed regular rate and rhythm without murmur. ABDOMEN: His abdomen was soft, tender and nondistended. He has GT site that was clean, dry and intact. GENITALIA: Exam showed normal male anatomy. His testes were descended bilaterally. MUSCULOSKELETAL: Exam showed normal tone and was moving all extremities normally. In this sentence, GT means:","
+
+A: GT refers to the genitalia. The patient's genitalia exam showed normal male anatomy, with descended bilaterally testes.",gastrostomy tube,Incorrect
+GT,"2. Magnesium sulfate 250 mg GT b.i.d. 3. Neo-Oral 65 mg in the a.m., 70 mg in the p.m. 4. Cellcept 250 mg GT b.i.d. 5. Prednisone 1 mg GT daily. 6. Ciprofloxacin 130 mg GT b.i.d. until _%#MM#%_ _%#DD#%_, 2006. 7. Reglan 2 mg GT q.i.d. 8. Omeprazole 10 mg GT daily. In this sentence, GT means:","
+
+A: Grams
+
+The sentence is describing a patient's medication regimen. Here is a breakdown of the abbreviations used:
+
+",gastrostomy tube,Incorrect
+GT,"3. Diuril 56 mg GT q 12 hours (40 mg/kg/day) 4. Lasix 5.6 mg GT q 24 hours (2 mg/kg/day) 5. Zantac 2 mg GT tid (2 mg/kg/day) 6. KCl 1 mEq GT q 6 hours (1.4 mg/kg/day) 7. NaCl 6 mEq GT q 6 hours (8.2 mg/kg/day) Her most recent electrolytes on _%#MMDD2002#%_ include: Na 137, K 4.6, Cl 99, Creat. In this sentence, GT means:","  A) Grams B) Grams per deciliter C) Grams per kilogram D) Liters
+
+Solution: C)",gastrostomy tube,Incorrect
+GT,"Foods and water offered by mouth. 14. Immunizations up to date including Synergis. ADMISSION MEDICATIONS: 1. Poly-Vi-Sol with Iron 1 mL GT daily. 2. Prilosec 8 mg GT b.i.d. 3. Pulmicort 0.25 mg nebulizer b.i.d. 4. Pulmicort 0.5 mg nebulizer b.i.d. HOSPITAL COURSE: 1. Respiratory: Based on increased density in the right middle lobe, the patient was diagnosed initially as aspiration pneumonia versus viral pneumonia. In this sentence, GT means:", Guided Therapeutic Plan. ADT: Adenosine Dipyridamole 0.7 mg/kg IV push daily for 3 days.,gastrostomy tube,Incorrect

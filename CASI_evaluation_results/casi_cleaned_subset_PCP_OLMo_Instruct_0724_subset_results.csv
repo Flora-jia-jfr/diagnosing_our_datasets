@@ -1,0 +1,707 @@
+sf,input_text,generated_output,ground_truth,judgement
+PCP,"RECOMMENDATIONS: 1. Continue Levaquin for now. 2. Would DC azithromycin. 3. No treatment for positive blood culture. 4. Check LDH as often elevated in PCP. 5. Respiratory therapy to induce sputum for PCP, fungus and cytology in the a.m. 6. Watch temperature for now. 7. Await the official CT report. In this sentence, PCP means:","
+
+A: Pneumonia (PCP) is a type of pneumonia that is caused by certain types of bacteria, such as Pneumocyst",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"Her potassium was 4.6, sodium 139, BUN was 38, creatinine 1.57. The remaining of filtration rate calculated was 33 MS per minute. Lorazepam level was less than 10. UA was negative. Leukocyte esterase was negative. Urine screen for drugs included PCP, cannabinoids, amphetamine, barbiturates, benzodiazepines, cocaine, opiates, tricyclics, all of them were not detected. Urine culture showed 10-50,000 colonies of multiple species most likely contamination. In this sentence, PCP means:","
+
+* Phencyclidine (PCP)
+
+The patient was diagnosed with delirium tremens (DTs) and was started on l",phencyclidine,Correct
+PCP,"Her ARDS was believed to be a secondary phenomenon to her pyelonephritis and E. coli bacteremia. During her ICU stay, a bronchoscopy was also performed, which was found to be negative for PCP, CMV. Fungus and AFB stain. She was also tested for ANA, rheumatoid factor and cultures were all negative. Her last chest x-ray was performed on _%#DDMM2006#%_, which was read as clear lungs with no infiltrates noted. In this sentence, PCP means:","  
+
+A. Pneumocystis pneumonia
+B. Pseudomonas aeruginosa infection
+C. Pyelonephritis
+D. E.",Pneumocystis jiroveci pneumonia,Correct
+PCP,"He has requested assistance in finding out what has been going on over the last three days and as stated above he has requested that I speak to his mother who I have spoken to. PAST MEDICAL HISTORY: 1. Polysubstance drug abuse including PCP, marijuana, cocaine and shrooms, as well as alcohol. 2. Gunshot wound 20 years ago to right calf. PAST SURGICAL HISTORY: None. In this sentence, PCP means:","
+
+Answer: Phencyclidine (PCP) is a dissociative drug that can cause hallucinations, altered perception, and disorientation.
+
+",phencyclidine,Correct
+PCP,"Platelet count was negative. Salicylate and acetaminophen levels were negative. Drug screen for amphetamines, barbiturates, benzodiazepines, cannabinoids, cocaine, opiates, PCP and tricyclics were done. All results were negative except for urine tricyclics. Apparently she had been on some Elavil. Urinalysis was unremarkable. CSF gram stain was negative. According to her husband, she had been on Xanax up until about two weeks ago. In this sentence, PCP means:","
+
+Answer: None of the above choices (A) PCP (B) Salicylate (C) Acetaminophen (D)",phencyclidine,Incorrect
+PCP,"HISTORY: The patient is a 45-year-old man with AIDS. He presented to the hospital with shortness of breath that began approximately 10 days prior to his admission, which was on _%#DDMM2007#%_. The patient is being treated for PCP and MAC, the latter of which was diagnosed on fine needle lung biopsy. The patient's respiratory symptoms progressed to acute respiratory failure requiring ventilatory support with high PEEPS and Flolan and nitric oxide for control of his pulmonary hypertension. In this sentence, PCP means:","
+
+* Pneumocystis pneumonia
+* Pneumonia caused by Mycobacterium avium complex
+* Pneumonia caused by Mycobacterium tuberculosis",Pneumocystis jiroveci pneumonia,Correct
+PCP,"Her acute renal failure is most likely due to prerenal azotemia caused by dehydration and her renal function returned to normal on the day of discharge with a creatinine of 0.97. FOLLOW UP: The patient will need to follow up with her cardiologist in 1 or 2 weeks for medication readjustment. She will need to follow up with her primary care physician in 3-5 days with repeat chem-7 and INR prior to her PCP appointments. DISCHARGE MEDICATIONS: She will be discharged with following medications: 1. Allopurinol 100 mg p.o. daily. In this sentence, PCP means:","
+
+A: Primary Care Physician
+
+The patient's primary care physician will be informed of her follow-up appointments, and she will be",primary care physician,Correct
+PCP,"The CT scan is not consistent with a typical bacterial pneumonia and his symptoms are subacute. I would hold the Levaquin pending further evaluation. The differential diagnosis includes lymphoma, Aspergillus, PCP, viral, Cryptococcus or Nocardia, routine and atypical bacterial causes including Mycobacterium. I tend to doubt many of these and would feel that lymphoma or Aspergillus or PCP are most likely. In this sentence, PCP means:","
+
+* Pneumocystis pneumonia
+
+The patient is a known case of HIV, with a CD4 count of 50 cells/mm^",Pneumocystis jiroveci pneumonia,Correct
+PCP,"He tries to do personal self improvement . He is single and has two children. He denies alcohol intake. History of drug abuse as mentioned above. Previous Cocaine, smoking cocaine, LSH, PCP, marijuana and hashish. FAMILY HISTORY: One brother and one sister. No family history of heart disease, or sudden death. REVIEW OF SYSTEMS: GENERAL: No previous HIV as stated. In this sentence, PCP means:","
+
+A: PCP stands for Phencyclidine, which is a powerful and highly addictive synthetic drug that acts as a dissociative anesthetic. It",phencyclidine,Correct
+PCP,"Chest x-ray was reviewed and it appears to either be a difference in technique or progression of her infiltrates mild. Urinalysis is unremarkable. IMPRESSION: Persistent fever despite treatment in a patient with PCP and presumed CMV and a history of histiocytosis X. The patient needs further evaluation for the persistent fevers. Dr. _%#NAME#%_ previously saw the patient and did not think that the histiocytosis X was contributing to her current temperature. In this sentence, PCP means:"," Pneumocystis pneumonia CMV means: Cytomegalovirus Histiocytosis X is a rare disease characterized by the proliferation of histiocytes, which",Pneumocystis jiroveci pneumonia,Correct
+PCP,"Her family was not in contact with her over the weekend. On Monday, her son came to see her and took her to see her PCP who due to confusion and lethargy. She was diagnosed with hypothyroidism and started on medication (?dose). 5 days after this she was found in the kitchen after she fell and hurt her head. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) is a term used to refer to a doctor who provides primary care to patients. This is",primary care physician,Correct
+PCP,"AST is 47. Troponins are negative times 3. White blood cell count 11,900, hemoglobin 16, hematocrit 49. Drug tox screen is positive for amphetamine use, positive for THC, positive for opiates, positive for tricyclics, negative for PCP, methadone, and cocaine. Chest x-ray shows complete right opacification as well as what appear to be metallic foreign bodies. In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Paracetamol
+C. Propanol
+D. Propylhexedrine
+
+",phencyclidine,Correct
+PCP,"Motor exam shows symmetric strength. Cerebellar exam is normal. Gait is normal. LABORATORY DATA: Tox screen positive for marijuana and PCP. Urine pregnancy test is negative. Urinalysis shows a few RBCs, chemistry panel and CBC were normal. TSH normal. ASSESSMENT: 1. Chemical dependency. 2. Tobacco abuse. In this sentence, PCP means:","
+
+A: Phencyclidine (PCP) is a dissociative anesthetic drug that produces a sense of detachment from one's surroundings and body,",phencyclidine,Correct
+PCP,"CBC showed hemoglobin of 14.4 and 14.3, white blood cell count of 11,100 and 12,900, platelet count normal at 365,000. Drug analysis showed acetaminophen level < 10, salicylate level < 1, ethanol level < 0.01. Drug screen was positive for methadone and PCP. ASSESSMENT/PLAN: This is a 28-year-old female patient with a history of depression, for which she is maintained on two medications, who last night ingested 96 tablets of sleeping pills which contained diphenhydramine HCL. In this sentence, PCP means:","
+
+A: Phencyclidine (PCP)
+
+SOLUTION: The patient's drug screen was positive for methadone and Phencycl",phencyclidine,Correct
+PCP,"9. Change in the home medications: The patient is advised not to take Lasix at home until the creatinine comes back to normal when PCP will advise him to start back on Lasix. Also he is advised not to take Celebrex. There are no new medications for the patient. In this sentence, PCP means:","
+
+a. Primary Care Physician
+b. Primary Care Provider
+c. Primary Care Nurse
+d. Primary Care Unit
+
+2.",primary care physician,Correct
+PCP,"The fact that she has a malignancy immediately places her at a lifelong increased risk for further thromboembolic phenomenon. Whether or not she should remain on Coumadin indefinitely will be an issue discussed by her PCP, Dr. _%#NAME#%_, and patient in the future. In this sentence, PCP means:","
+
+A. Primary Care Physician
+B. Primary Care Nurse
+C. Primary Care Dietitian
+D. Primary Care Pharmacist
+
+",primary care physician,Correct
+PCP,"He was treated with a course of vancomycin and also was treated with meropenem for his history of sinusitis. He currently will be discharged on Bactrim for PCP prophylaxis, Valtrex, anti-viral prophylaxis, voriconazole and caspofungin as stated above. His last CMV PCI level on _%#DDMM2008#%_ was negative. PROBLEM #5: Cardiovascular: The patient did have several days of hypertension in which he did take nifedipine XL for a while, but then refused to take medications. In this sentence, PCP means:","
+
+* Pneumocystis carinii pneumonia
+* Pneumonia
+* Pneumonitis
+* Pneumocystis carin",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"She should continue prophylaxis with fluconazole and Tequin. Acyclovir was discontinued in the clinic. However, was resumed after DLI infusion and resolution of her elevated LFTs. Also, she received Pentamidine on _%#DDMM2004#%_ as PCP prophylaxis. PROBLEM #4: Mood. She should continue Zoloft and trazodone. PROBLEM #5: Skin. She presented with a faint maculopapular rash upon admission. In this sentence, PCP means:", Pentamidine Pneumocystis carinii pneumonia (PCP) was the diagnosis made on _%#DDMMYYYY#%_,Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"The patient states he smokes on average 1 pack of cigarettes per day; last use 1 week ago. The patient states he drinks approximately 5x per week. Past history of illicit drug use is significant for cocaine, marijuana, LSD, PCP, mushrooms, prescription narcotic pain killers, amphetamines and benzodiazepines. FAMILY HISTORY: Not obtained. REVIEW OF SYSTEMS: The patient admits to intermittent heartburn secondary to spicy foods. In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Phenyl-alanine
+C. Phenylpropanolamine
+D. Phenyltolox",phencyclidine,Correct
+PCP,"FOLLOWUP: 1. The patient should follow up with Dr. _%#NAME#%_ within 1 month regarding her myasthenia gravis treatment. 2. Follow up with GI physician _%#NAME#%_ _%#NAME#%_ in 1-2 weeks, regarding persistent nausea. 3. Follow up with Dr. _%#NAME#%_, PCP, to address increase in blood pressure medications. ATTENDING ON DISCHARGE: _%#NAME#%_ _%#NAME#%_ _%#NAME#%_, MD. RESIDENT: _%#NAME#%_ _%#NAME#%_, MD. In this sentence, PCP means:","
+
+Answer: Primary Care Physician
+
+
+Question: Context: 'The patient is a _%AGE#NUM#%_ year old female",primary care physician,Correct
+PCP,"Problem #6: Calciphylaxis. The patient is followed by both surgery as well as renal doctor, and she has a new PCP Dr. _%#NAME#%_ _%#NAME#%_ who can assist in the management of calciphylaxis. The patient is stable for discharge. She will follow up as recommended with Dr. _%#NAME#%_, her surgeon, on _%#DDMM2006#%_, with Dr. _%#NAME#%_ _%#NAME#%_ this upcoming Monday for dialysis, and she will follow up with Dr. _%#NAME#%_ _%#NAME#%_ as scheduled. In this sentence, PCP means:","
+
+* Primary Care Physician
+* Personal Computer Programmer
+* Physician Consultant
+* Physician's Assistant
+
+The correct answer",primary care physician,Correct
+PCP,"d. She is too tenuous for a safe (nonintubated) bronchoscopy with BAL to look for infection. PLAN: 1. Check Duplex ultrasound 2. Check D-Dimer 3. Check sputum culture for PCP 4. Prn. C-PAP may be helpful for hypoxemia. 5. We should focus on treatable/reversible etiologies given her wishes for DNR, DNI. In this sentence, PCP means:","
+
+Pneumocystis pneumonia (PCP)
+
+Solution:
+
+Based on the patient's history of HIV, CD4 count,",Pneumocystis jiroveci pneumonia,Correct
+PCP,"During this hospitalization, the patient has been diagnosed with HIV/AIDS and is currently on antiretroviral therapy. Other current issues include bilateral pneumothoraces; multiple opportunistic infections including CMV, histoplasmosis, and PCP; intractable nausea; pancytopenia; depression/anxiety; and deconditioning. ALLERGIES/DRUG SENSITIVITIES: The patient has no drug allergies listed. However, during this hospitalization, he did have an episode of neuroleptic malignant syndrome secondary to antidopaminergic agents. In this sentence, PCP means:","
+
+1. Pneumocystis carinii pneumonia
+2. Pseudomonas aeruginosa
+3. Pseudomonas carinii pneumonia
+4.",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"DISCHARGE DIAGNOSIS: Anemia, secondary to gastrointestinal bleeding, plus secondary to endstage renal disease. HISTORY OF PRESENT ILLNESS: The patient came with a referral from PCP (primary care physician). At the time of admission, the patient was asymptomatic. He denies any chest pain, shortness of breath, or confusion. In this sentence, PCP means:"," Primary Care Physician.
+
+SOLUTION: The patient came with a referral from a Primary Care Physician (PCP). At the time of",primary care physician,Correct
+PCP,"His primary care is with Dr. _%#NAME#%_ at the University of Minnesota. He has had multiple complications with opportunistic infection, including Giardia, PCP, Mycobacterium avium, for which he is currently receiving treatment with amikacin because it was resistant to other medications. He also has a history of toxic megacolon secondary to Campylobacter and history of Salmonella. In this sentence, PCP means:","
+
+A. Pneumocystis pneumonia
+B. Pseudomonas aeruginosa
+C. Pneumocystis jirovecii
+D. Pseud",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"SECONDARY DIAGNOSIS: CAD and macular degeneration. HISTORY OF PRESENT ILLNESS AND HOSPITAL COURSE: _%#NAME#%_ _%#NAME#%_ is an 87-year-old white female with severe COPD with recurrent pneumonia, O2 dependent, was brought in for shortness of breath and fatigue. The patient was initially given Zithromax by PCP, however, with no improvement. The patient had a harsh cough, unable to bring out any sputum. In the ER the patient had a respiratory rate of 24-30 with a harsh cough and green colored sputum, afebrile. In this sentence, PCP means:", _Primary Care Physician_ and ER means: _Emergency Room_. The patient was admitted to the hospital for further management. The patient was started,primary care physician,Correct
+PCP,"She had no real explanation for this. She was seen in the Emergency Room. Drug screen was obtained which was positive for both PCP and barbiturates. Chem profile was normal. Alcohol 0. Urine analysis negative. CBC - hemoglobin 11.5, white count 12.2. I did not find any CNS imaging studies as having been performed. In this sentence, PCP means:", Phencyclidine (PCP) is a dissociative anesthetic drug that is sometimes used as a recreational drug. It is a powerful hallucinogen that,phencyclidine,Correct
+PCP,"My biggest concern is that she has an acu te bacterial infection, most likely would be in her lung, but given her immune status she could also have a fungal or a mycobacterial source at this time. I cannot rule out PCP as well, and that should be on our differential. She does not have anything else in terms of symptoms pointing to CNS syndrome, and she does not have anything concerning for GI or GU infectious syndrome either. In this sentence, PCP means:","
+
+* Pneumocystis pneumonia
+
+I am going to order a chest CT and a chest X-ray, and I am going to",Pneumocystis jiroveci pneumonia,Correct
+PCP,"SOCIAL HISTORY: The patient has history of chronic alcohol abuse since age 11, drinks one quart a day of vodka. He tried marijuana before daily when he was sober. He also tried ectasy, amphetamine, PCP before. He denies any IV drug use. He smokes occasionally. REVIEW OF SYSTEMS: HEAD, EYES, EARS, NOSE AND THROAT: No complaints. In this sentence, PCP means:","
+
+A: PCP stands for Phencyclidine, which is a powerful and highly addictive synthetic drug that acts as a dissociative anesthetic and halluc",phencyclidine,Correct
+PCP,"ADMISSION STUDIES (From _%#COUNTY#%_ _%#COUNTY#%_ Medical Center). UA 3+ ketones, 1+ bilirubin, 1 to 5 hyaline casts, and trace blood. Urine tox is negative for amphetamines, barbiturates, benzodiazepines, cannabinoids, cocaine, opiates, or PCP. INR was 2.4, PT was 24.6 Valproic level was 10 mg/dL (low). Salicylates were less than 0.5. Acetaminophen level was 42 (normal range 10 to 30). In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Phenylbutyric acid
+C. Phencyclidine hydrochloride
+D. Pyrrol",phencyclidine,Correct
+PCP,"A PICC line was also placed. The following day, her T-cell subset profile returned, and it was found that her total CD4 cells were at 11%, which was extremely low, with the normal range being 40-62%. The total CD4 count was 77. CD8 was 470. CD4:CD8 ratio was 0.16, the normal being 1.4-2.6. In light of this new finding, it was decided to put the patient on PCP prophylaxis, using Bactrim Double Strength (that is, trimethoprim/sulfamethoxazole Double Strength) once daily. In addition, it was decided to initiate the patient on azithromycin two tablets orally once a week. In this sentence, PCP means:","
+
+Answer: Pneumocystis pneumonia
+
+
+Question: Context: The patient, a 71-year-old woman, was a resident of",Pneumocystis jiroveci pneumonia,Correct
+PCP,"PROBLEM #3: Diffuse alveolar hemorrhage. Ms. _%#NAME#%_ developed respiratory distress and required intubation on _%#DDMM2002#%_. Bronchoscopy revealed findings consistent with diffuse alveolar hemorrhage. Her bronch wash was negative for CMV, PCP or fungus. The bronch wash did grow coag-negative Staphylococcus. She was treated with high-dose methylprednisolone for her hemorrhage as well as Vancomycin for the coag-negative staff. In this sentence, PCP means:","
+
+A) Pneumocystis jirovecii pneumonia
+B) Pseudomonas aeruginosa pneumonia
+C) Pneumocystis jirovec",Pneumocystis jiroveci pneumonia,Correct
+PCP,"It was a pleasure serving in _%#NAME#%_'s care. Please do not hesitate to contact me with questions or concerns. FOLLOW-UP: With PCP, Dr. _%#NAME#%_, on the week after discharge as a follow-up from hospitalization. He is discharged on lactobacillus 1 packet p.o. daily x5 days. In this sentence, PCP means:","
+
+* Primary Care Physician
+* Personal Care Physician
+* Physician's Assistant
+* Primary Care Doctor
+* Personal Care Doctor
+",primary care physician,Correct
+PCP,"8. If unable to attend scheduled followup appointment stated below need to reschedule. Followup appointments, referrals and labs, 1. Dr. _%#NAME#%_, PCP Smileys Clinic as scheduled for _%#DDMM2007#%_ at 4. p.m. 2. Dr. _%#NAME#%_, neurologist, PWB as scheduled for _%#DDMM2007#%_ at 11 a.m. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP)
+
+
+Q: The following is a list of the most common abbreviations used in medical",primary care physician,Correct
+PCP,"Arterial Blood Gases: pH 7.36; pCO2 35; pO2 202. Sodium 147, potassium 3.5, chloride 106, bicarbonate 23, BUN 4, creatinine 0.8, glucose 144. Calcium 8.7. Urine toxicology screen was negative for PCP, benzodiazepines, cocaine, amphetamines, cannabinoids, opiates, barbiturates, and tricyclic antidepressants. Alcohol level was 0.25. Tylenol level is less than 10.0. Salicylate level is 6.0. EKG: EKG showed normal sinus rhythm with a rate of 97. In this sentence, PCP means:","
+
+Answer: Phencyclidine
+
+
+Question: The patient is a 35-year-old female who presents to the emergency department with a chief",phencyclidine,Correct
+PCP,"The patient will undergo bronchoscopy to rule out any other pathogens that may be present. For now, we will titrate his oxygen as needed and continue his antibacterial and PCP treatment. 2. ID. As above, the patient may have complicating illness secondary to what is already known. We will pursue with bronchoscopy. 3. Psych. The patient was started on Risperdal prior to his discharge secondary to anxiety. In this sentence, PCP means:","
+
+* Physician
+* Patient
+* Prescription
+* Problem
+
+Answer: Physician
+
+Explanation: The patient was started",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"LABORATORY DATA: The patient had a urine pregnancy test done on _%#DDMM2004#%_ which was negative. She also had a urine tox screen on _%#DDMM2004#%_ which was positive for cocaine, but negative for amphetamine, benzodiazepines, barbiturates, alcohol, opiates, PCP, and marijuana. The patient has old tests available, but no further current tests were available at this time. On review of old laboratory data, a TSH of 0.49 was normal on _%#DDMM2003#%_. In this sentence, PCP means:","
+
+A) Phencyclidine
+B) Phenobarbital
+C) Phentermine
+D) Cocaine
+
+The answer is D",phencyclidine,Incorrect
+PCP,"19. Folic acid 1 mg p.o. daily. 20. Iron sulfate 325 mg p.o. daily. 21. Lovenox 5 mg p.o. q.p.m. to be adjusted per PCP. Her goal INR is 2.0 to 2.5. 22. Lovenox 40 mg subcu b.i.d. until INR is 1.8, then may discontinue. 23. Tequin 400 mg p.o. daily x 7 days. In this sentence, PCP means:","
+
+A: Primary Care Physician
+
+Answer: A Primary Care Physician (PCP) is a doctor who provides ongoing, comprehensive medical",primary care physician,Correct
+PCP,"2. Presumed hypercholesterolemia, on Lipitor 20 mg q.h.s. Lipids during Fairview Southdale hospitalization demonstrated total cholesterol of 276, LDL 135, VLDL 113, triglycerides 565. 3. History of chemical dependency, including cannabis and alcohol. Indication per record that prior joint was ""laced with PCP, cocaine, and amphetamines. PAST SURGICAL HISTORY: 1. Appendectomy. 2. ""Micro-surgery,"" left hand. He denies known heart disease, diabetes, asthma, hypertension, renal disease, peptic ulcer disease, hepatitis, gallbladder disease, thyroid disease, documented seizures, tuberculosis, or anemia. In this sentence, PCP means:","
+
+A: PCP (Phencyclidine) is a powerful and dangerous hallucinogenic drug that is often laced into other substances,",phencyclidine,Correct
+PCP,"ALLERGIES: The patient admits to a sulfa allergy. HABITS: The patient admits to smoking 1.5 packs of cigarettes a day x8 years. The patient is in recovery for alcohol, admits to attending AA. IV drug abuse. The patient admits to PCP, barbiturates, heroin, marijuana, poppers, ........nitrates. FAMILY HISTORY: The patient admits to migraines, GERD, alcoholism, headache, asthma, hyperthyroidism and hypothyroidism. In this sentence, PCP means:","
+
+A: Phencyclidine (PCP) is the answer. PCP is a dissociative anesthetic drug that is sometimes used as a recreational",phencyclidine,Correct
+PCP,"DISCHARGE MEDICATION: Hydrochlorothiazide 50 mg p.o. daily which is his home medication. The patient is advised to stop drinking alcohol. Follow with PCP in one weeks time. In this sentence, PCP means:"," Primary Care Physician.
+
+2. The patient is a known case of hypertension and was diagnosed with type 2 diabetes mellitus.
+
+3.",primary care physician,Correct
+PCP,"Also, of note, the patient is advised to have a referral with a neurologist since she has a recurrent vestibular neuritis. The patient should obtain the referral from the PCP. At the same time, the patient was advised to repeat physical therapy for her dizziness related to vestibular neuritis as an outpatient, that she should continue. In this sentence, PCP means:"," Primary Care Physician.
+
+\subsection{Example of a Patient's Letter}
+
+\textbf{Dear Dr. \textsl{",primary care physician,Correct
+PCP,"2. He has been evaluated for hepatitis C, hepatitis B, toxoplasmosis, and RPR, which were all negative. 3. Status post hospitalization for probable PCP pneumonia in _%#DDMM2006#%_. Diagnosed based on imaging. No positive cultures were obtained. 4. History of sleep apnea, but does not tolerate BiPAP. In this sentence, PCP means:","
+
+* Pneumocystis jirovecii pneumonia
+* Pneumonia caused by Pneumocystis jirovecii
+* P",Pneumocystis jiroveci pneumonia,Correct
+PCP,"Over the course of this hospitalization, the patient was intubated and extubated twice, and had seizures. His major problems included persistent severe pneumonia from multiple infections, including CMV, PCP, and Aspergillus. He was treated with multiple medications throughout his hospitalization, all of which failed to improve his pulmonary status. In addition, the patient had a CNS lesion that was thought to be Toxoplasmosis, for which he was treated for a short period of time, versus CNS lymphoma versus invasive Aspergillus. In this sentence, PCP means:","
+
+Answer: Pneumocystis pneumonia (PCP) is a type of pneumonia caused by the fungus Pneumocystis jirovecii",Pneumocystis jiroveci pneumonia,Correct
+PCP,"3. Brush smears and bronchial fluid: Negative for malignancy. No organisms are identified on gram stain histologic specimen. Negative for CMV. Negative for PCP. Negative for fungus. 4. Right middle lobe endobronchial biopsy: Chronic bronchitis with squamous cell metaplasia. No evidence for malignancy. 5. Bronchoalveolar lavage: Body fluid appearance is cloudy. In this sentence, PCP means:","
+
+1. Pneumocystis carinii pneumonia 2. Pneumonia caused by Pneumocystis carinii 3. Pneum",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"Serum chemistry reveals sodium of 142, potassium 3.8, glucose 78, BUN 16, creatinine 0.9, calcium level 9.4. Urine drug screen is negative for amphetamine, barbiturate, and benzodiazepine as well as cocaine and opiates, PCP, and tricycle antidepressant. However, it is positive for cannabinoids. The patient's erythrosedimentation rate is 4, INR 0.9. His EKG reveals pattern of normal sinus rhythm with minimal LVH pattern. In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Phenylbutyric acid
+C. Phenobarbital
+D. Phencyclidine
+
+",phencyclidine,Correct
+PCP,"LABORATORY: On admission, the patient's comprehensive metabolic panel was within normal limits. Her thyrotropin was 3.93, which is within normal limits. Her ethanol was 0.28. Her lithium level was less than 0.2 on admission, but by the time of discharge it was therapeutic at 0.9. Her urine toxicity was negative for amphetamines, barbiturates, benzodiazepines, cannabinoids, cocaine, ethanol, opiates, and PCP. Her pregnancy test was negative. Her urinalysis was negative. Her CBC with differential was within normal limits. In this sentence, PCP means:","
+
+Answer: Phencyclidine
+
+
+Question: The patient's history included a diagnosis of bipolar disorder, type I, and a history of substance",phencyclidine,Correct
+PCP,"The Stenotrophomonas is only sensitive to prophylactic Bactrim for which she was taking twice a week and this was changed to Bactrim double strength p.o. b.i.d. to be taken for three weeks. This three weeks will be finished on _%#DDMM2002#%_ after which she should take Bactrim twice a week for PCP prophylaxis. Problem #2. Cardiovascular: During the patient's hospital stay she did not have any cardiovascular issues, and she was hemodynamically stable. In this sentence, PCP means:"," Pneumocystis Carinii Pneumonia.  
+
+The patient was discharged on _%#DDMMYYYY#%_ and",Pneumocystis jiroveci pneumonia,Correct
+PCP,"The patient reports in the past he has taken ecstasy twice a week for 2 weeks straight and cocaine he reports that he experimented. He denied using methamphetamine, heroin and PCP. The patient minimizes his use of alcohol and drugs. VITAL SIGNS: Temperature 98.2, pulse of 96, respiratory rate of 16, blood pressure of 130/90. In this sentence, PCP means:","
+
+A: Phencyclidine
+
+The patient reports in the past he has taken ecstasy (also known as MDMA) twice a",phencyclidine,Correct
+PCP,"3. Dry skin secondary to radiation therapy: Aquaphor topical was given during hospitalization, which seemed to help somewhat with dry skin. 4. PCP prophylaxis: _%#NAME#%_ was on a schedule of Bactrim every Friday and Saturday, so none was given during the hospitalization. She was discharged on the same schedule. DISCHARGE DIAGNOSIS: Retroperitoneal primitive neuroectodermal tumor. In this sentence, PCP means:","
+
+1. Pneumocystis pneumonia prophylaxis.
+2. Prophylactic antibiotics.
+3. Prophylactic anticonvulsants",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"After taking Zofran 4 mg p.o. q.6h. p.r.n., if nausea still persists, the patient should change her Zofran and Reglan to b.i.d. as a scheduled dose. Follow with Dr. _%#NAME#%_ on _%#DDMM2007#%_ for discussion of the biopsy reports and follow with the PCP in 1 week's time. In this sentence, PCP means:","
+
+Primary Care Physician
+
+Primary Care Physician (PCP) refers to the primary care physician, who is the first point of contact",primary care physician,Correct
+PCP,"13. Nitrostat 400 mcg sublingual p.r.n. 14. Aspirin 81 mg p.o. daily. 15. K-Dur SA 24 mEq p.o. daily. PLAN: Follow up with PCP. Patient has an appointment tomorrow. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) is a term used to describe a doctor who acts as the primary point of contact for a",primary care physician,Correct
+PCP,"HISTORY OF PRESENT ILLNESS: Mr. _%#NAME#%_ _%#NAME#%_ _%#NAME#%_ is a 55-year- old man recently diagnosed with AIDS when he presented with a 50 pound weight loss, recurrent Candidiasis, cachexia and afebrile illness associated with diffuse pneumonitis. His HIV status was found to be positive. He was treated empirically for PCP pneumonia, but was transferred to the ICU this morning because of progressive tachypnea and respiratory distress associated with respiratory rates in the 40's and 50's. In this sentence, PCP means:","
+
+* Pneumocystis carinii pneumonia
+* Pneumocystis carinii pneumonia and tuberculosis
+* Pneumocystis car",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"Acetaminophen less than 10. Ethanol level less than 0.01. Salicylate level less than 1. Urine tox screen was positive for benzodiazepines and PCP (question cross reaction). CBC remarkable for elevated white count of 12,300 likely representing a stress or leukemoid response. Hemoglobin 15 g% with MCV of 92. Platelet count of 249,000. In this sentence, PCP means:","
+
+Answer: Phencyclidine (PCP) is a dissociative anesthetic drug that produces a sense of detachment from one's body and environment,",phencyclidine,Correct
+PCP,"STUDIES: Comprehensive metabolic panel was within normal limits. Hemogram, differential, and platelet count was within normal limits. Reflex TSH was 0.59. U. tox. was positive for marijuana and PCP. Urine pregnancy test was negative. Tylenol level was less than 1 and salicylate level was less than 1. ASSESSMENT/PLAN: 1. Depression versus substance induced mood disorder and chemical dependency issues. In this sentence, PCP means:", Phencyclidine. 2. The patient is a known substance abuser with a history of marijuana and P�cp use. 3. The patient is,phencyclidine,Correct
+PCP,"2. Comprehensive metabolic battery within normal limits. 3. TSH reflex within normal limits. 4. Urinalysis within normal limits. 5. Urine drug screen positive for PCP, otherwise negative. ASSESSMENT AND PLAN: 1. Depression: Treatment to be continued and followed by Dr. _%#NAME#%_. In this sentence, PCP means:", a. Phencyclidine b. Phencyclidine sulfate c. Phencyclidine hydrochloride d. Phencyclidine dihydrochloride 2.,phencyclidine,Correct
+PCP,"Mr. _%#NAME#%_ will also continue to receive prophylactic Levaquin 250 mg daily while receiving corticosteroids. He also will continue to receive Bactrim DS b.i.d. every Monday and Tuesday for PCP prophylaxis (held x2 weeks due to LFT elevation) and Mr. _%#NAME#%_ was more recently restarted on prophylactic fluconazole in preparation for discharge home. In this sentence, PCP means:","
+
+* PCP stands for ""primary care physician.""
+
+The sentence can be paraphrased as: Mr. _%#NAME#",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"He had minimal GI toxicity, and had normal p.o. intake at the time of discharge. PROBLEM #5: Infectious disease. The patient continues on prophylactic acyclovir and gatifloxacin. His PCP prophylaxis with Bactrim will begin after his counts have recovered. He was afebrile throughout his hospital course. PROBLEM #6: Hepatitis C. In this sentence, PCP means:", 1. Primary care physician. 2. Pneumocystis carinii pneumonia. 3. Hepatitis C. The patient has a history of hepatitis,Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"The final report on that study is still pending. Drug toxicity that can cause central lobular necrosis includes that from Bactrim, as well as Prograf, and during his hospital stay his Bactrim was discontinued, and he was started on Dapsone for PCP prophylaxis. Upon completion of his Thymoglobulin treatment, we discontinued his Prograf and initiated Rapamune as part of his maintenance immunosuppression. In this sentence, PCP means:","
+
+1. Pneumocystis pneumonia
+2. Progressive multifocal leukoencephalopathy
+3. Pneumonia
+
+Answer: 1",Pneumocystis jiroveci pneumonia,Correct
+PCP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 23-year-old female who presents to the Chemical Dependency Unit for treatment related to PCP dependence. She was reportedly using a substance called ""Wet"" which is PCP laced with formaldehyde. I was asked by Dr. _%#NAME#%_ to see this patient to address medical concerns. PAST MEDICAL HISTORY: 1. History of intussusception at age 3. In this sentence, PCP means:"," _%#PHARMACOLOGICAL CLASS#%_ and Wet means: _%#SUBSTANCE#%_.
+
+2. History",phencyclidine,Incorrect
+PCP,"INR and PTT were normal. Acetaminophen and salicylate levels were normal. CBC was normal except for RDW of 16.9, hemoglobin was 15.9. Urine tox screen was positive for PCP and cocaine, but negative for benzodiazepines or marijuana. The results of this urine tox screen are questionable because the patient admits to taking benzodiazepines prior to admission but totally denies PCP. In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Paracetamol
+C. Propanol
+D. Propylhexedrine
+
+",phencyclidine,Correct
+PCP,"We talked about follow up with the primary care physician and the possible need for referral to an allergist to ascertain the exact cause of the reaction. Also for a prescription for an EpiPen junior to have it all the time as deemed appropriate by the PCP. I told mom that the next reaction could be the same, or possibly worse, and she needs to be ready for that. In this sentence, PCP means:","
+
+* Primary Care Physician
+
+* Physician's Care Provider
+
+* Personal Care Provider
+
+* Primary Care Doctor
+
+*",primary care physician,Correct
+PCP,"Her lab testing showed normal sodium, potassium, chloride, bicarbonate, anion gap, glucose, blood urea nitrogen, creatinine, calcium, albumin, alkaline phosphatase, alanine transaminase, AST, total bilirubin less than 0.1. Total protein, TSH and cholesterol slightly elevated and patient was nonfasting at the time it was drawn at 10:55 in the day. Urine screens positive for cannabinoids, negative for amphetamines, barbiturates, cocaine, ethanol, opiates and PCP. Her urine was normal with specific gravity of 1.014. She had normal qualitative urine for pregnancy was negative. HOSPITAL COURSE: She was much more open and help seeking than previously noted. In this sentence, PCP means:","
+
+Answer: Phencyclidine (PCP)
+
+
+Question: Context: The patient is a 40-year-old female who presented to",phencyclidine,Correct
+PCP,"HOSPITAL COURSE: Mr. _%#NAME#%_ is a 64-year-old WM with multiple medical problems as delineated above, including CAD - status post stenting in 2004 by Dr. _%#NAME#%_, hypertension, type 2 insulin requiring DM, hyperlipemia who was admitted to University of Minnesota Medical Center, Fairview on _%#DDMM2007#%_ for hyperkalemia. He had presented to his PCP on _%#DDMM2007#%_ for a preoperative evaluation in anticipation of ENT surgery (per patient has a history of recurrent/chronic otitis media for which he had ventilation tubes first placed approximately 6 years ago and Dr. _%#NAME#%_ _%#NAME#%_ intended to replace ventilation tubes in right ear and rebuild TM on left)and at that time was found to have a potassium of 6.8. In this sentence, PCP means:"," Primary Care Physician.
+
+The patient was transferred to the hospital on _%#DDMM2007#%_ and admitted to the medical floor",primary care physician,Correct
+PCP,"ABDOMEN: Soft, nontender. LABORATORY DATA: Admission ABG, pH was 7.44, pCO2 of 28, pO2 of 62 and saturation 91% on room air. HOSPITALIZATION COURSE: PROBLEM #1: PCP pneumonia unlikely in the setting of a normal LDH level and atypical chest x-ray findings, the patient in the past was treated with dapsone and was instructed to take Mepron for PCP prophylaxis, however, this patient was noncompliant with Mepron therapy. In this sentence, PCP means:"," Pneumocystis pneumonia.
+
+PROBLEM #2: The patient was started on broad-spectrum antibiotics for possible community-acquired",Pneumocystis jiroveci pneumonia,Correct
+PCP,"HIV status is pending. PCP stain is also pending. Sputum gram stain and cultures are pending. With the very severe hypoxia and the patient's very critical appearance at this time, until the PCP stain comes back, I will treat him empirically with Bactrim for possible PCP pneumonia, although I think it appears as though he has quite extensive consolidation. Until I can obtain more information, I think its worth treating him with the Bactrim. In this sentence, PCP means:","
+
+* Pneumocystis pneumonia (PCP)
+
+* Pneumocystis carinii pneumonia (PCP)
+
+*",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"The patient does have history of prostate CA. The patient was discharged on postop day #4 to subacute rehab. MEDICATIONS: Flomax 0.4 mg p.o. once daily. FOLLOWUP: In addition to seeing his PCP for suture removal in 7 to 10 days, he is also to see his PCP for his symptoms of urinary retention. In this sentence, PCP means:","
+
+A. Primary Care Physician
+B. Postoperative Care Physician
+C. Prostate Cancer Physician
+D. Postoperative Care",primary care physician,Correct
+PCP,"The patient indicates he was ""committed"" for alcoholism. Indicates he had one beer two months ago. Denies other ""street drug"" use for one to two months. Prior record indicates use of LSD, PCP, and marijuana. Remote history of apparent closed head injury sustained in a motor vehicle accident 12 to 13 years ago. The patient indicates he was in a coma for one month. In this sentence, PCP means:","
+
+A) Phencyclidine
+B) Phenyl-2-propanone
+C) Phenylacetone
+D) Phenacet",phencyclidine,Correct
+PCP,"High dose acyclovir for history of HSV, sinusitis and esophagitis and TMP-SMX prophylaxis were discontinued. Pentamidine was used instead for PCP prophylaxis (due next _%#DDMM2007#%_, to be given in clinic). If remainder of bone marrow studies returned normal, etiology on neutropenia will be attributed to a combination of linezolid and trimethoprim sulfa. In this sentence, PCP means:","
+
+A. Pneumocystis jirovecii pneumonia
+B. Pneumocystis jirovecii infection
+C. Pneum",Pneumocystis jiroveci pneumonia,Correct
+PCP,"6. Relapse ALL with recent consolidation. For Interim Summary through admission through _%#MM#%_ _%#DD#%_, 2002, please see discharge dictation by _%#NAME#%_ _%#NAME#%_ on the Medical ICU. HISTORY OF PRESENT ILLNESS: In brief, this is a 51-year-old female with relapsed ALL status post induction in _%#DDMM2002#%_ with consolidation in _%#DDMM2002#%_, undergoing intrathecal consolidation with methotrexate, Ara-C, at the time of admission, admitted _%#DDMM2002#%_ for shortness of breath, found to have PCP and CMV pneumonia which resulted in ARDS, intubated on _%#DDMM2002#%_ through _%#DDMM2002#%_. The patient transferred to floor on _%#DDMM2002#%_ after being extubated 2 days prior. In this sentence, PCP means:", _%#PNEUMONIC PROGRESSIVE COBRA INFECTION#%_ CMV means: _%#CYTOME,Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"Recommendations were to hold Bactrim, Cellcept, and Valcyte. No bone marrow morphology was needed at this time, but if white blood cell count and neutrophil count did not increase over the next 2 weeks, the patient will need to have a bone marrow biopsy. The patient was given a pentamidine treatment to cover for PCP prophylaxis while Bactrim is discontinued. The patient was also seen by Infectious Disease to follow up on the clinical management of his persistent CMV infection. In this sentence, PCP means:","
+
+* Pneumocystis pneumonia (PCP) is a type of pneumonia caused by Pneumocystis jirovecii, a proto",Pneumocystis jiroveci pneumonia,Correct
+PCP,"She was also instructed to test when _%#NAME#%_ had signs or symptoms of hypoglycemia and to treat with juice or GlucoGel. FOLLOWUP: Will follow up with PCP, Dr. _%#NAME#%_ _%#NAME#%_ and pediatric endocrinologist, Dr. _%#NAME#%_ _%#NAME#%_. It was a pleasure working with _%#NAME#%_. We are happy to see that he is getting well. In this sentence, PCP means:","
+
+* Primary Care Physician
+* Personal Computer Programmer
+* Public Care Provider
+* Permanent Care Provider
+
+The answer is:",primary care physician,Correct
+PCP,"Thyroid function tests reveal a free T4 of 1.11, and TSH of 1.69, both within normal limits. Urine drug screen is negative for methamphetamines, barbiturates, benzodiazepines, tricyclic antidepressants, cannabinoids, cocaine, opiates or PCP. EKG reveals a pattern of normal sinus rhythm, with a rate of 96, with no ST segment elevation noted. IMPRESSION: The patient is a 53-year-old Caucasian female with a presentation of bizarre neurological findings, although no acute sensory or motor dysfunction is noted. In this sentence, PCP means:","
+
+A. Phencyclidine
+B. Phenobarbital
+C. Phenylephrine
+D. Potassium chloride
+
+The answer is",phencyclidine,Correct
+PCP,"Sensation intact. Gait within normal limits. LABORATORY DATA: CMP and CBC are within normal limits. ASSESSMENT AND PLAN: 1. PCP dependence. History and diagnosis is per Dr. _%#NAME#%_. 2. Migraine headaches. These are very mild and only occur one time per year. Motrin is available p.r.n. if needed. Thank you for this consultation. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) is a term used to refer to a doctor who acts as the primary point of contact for",phencyclidine,Incorrect
+PCP,"If he developed a Staphylococcus infection as an outpatient, he could be desensitized to Vancomycin or we could use another antibiotic specific to the bacterial infection. He will be discharged on routine prophylactic fluconazole and will continue low-dose acyclovir treatment for one more month when he will also start Bactrim or PCP prophylaxis within the next 1-2 weeks when his white blood cell count stabilizes. PROBLEM #3: Graft-versus-host disease. He has not had any symptoms suspicious for graft-versus-host disease up to this point. In this sentence, PCP means:","
+
+* Pneumocystis carinii pneumonia prophylaxis
+
+The patient has not had any symptoms suspicious for graft-versus-host disease up",Pneumocystis jiroveci pneumonia,Correct
+PCP,"HISTORY OF PRESENT ILLNESS: The patient is an 18-year-old woman with a 3-day history of right neck pain and fever to 100 and 101.5. No dysphasia or hoarseness. No upper respiratory symptoms or that it hurts to move her neck. No sick contacts. She was seen by her PCP the day prior to admission and was found to have a positive monospot test, leukocytosis, and a CT showing a right neck abscess. In this sentence, PCP means:"," Primary Care Provider.
+
+**VITAL SIGNS:**
+
+* **Temperature:** 100.5°F (38.1°C",primary care physician,Correct
+PCP,"4. Prednisone 40 mg daily x2 days, given to her by her primary care physician for possible inflammation associated with this retrosternal chest pain. 5. Magic mouthwash x2 days given to her by her PCP to help her swallow the prednisone. 6. Multivitamin daily. SOCIAL HISTORY: She lives with her parents and her brother in an apartment in _%#CITY#%_. In this sentence, PCP means:"," Primary Care Physician.  
+
+**V. MEDICAL HISTORY:**
+
+1. **Hypertension:** She has been diagnosed",primary care physician,Correct
+PCP,"Both transplanted organs are functioning appropriately. Will continue patient on his immunosuppressive medications of CellCept, prednisone, and Neoral. He is on Bactrim for PCP prophylaxis. 4. Cardiovascular. History of coronary artery disease and hypertension. In this sentence, PCP means:","
+
+A. Pneumocystis pneumonia
+B. Pneumonia
+C. Pneumonitis
+D. Pneumococcal pneumonia
+",Pneumocystis jiroveci pneumonia,Correct
+PCP,"CT scan shows diffuse pulmonary infiltrates process consistent with Pneumocystis carinii pneumonia. Also consistent with fluid or other opportunistic infection, although fairly typical early PCP appearance. CBC unremarkable. Adequate PMNs. Thank you very much for this consultation. In this sentence, PCP means:","
+
+* Pneumocystis carinii pneumonia (the process consistent with PCP on the CT scan)
+
+In the following sentence,",Pneumocystis jiroveci pneumonia,Correct
+PCP,"CBC was normal except for RDW of 16.9, hemoglobin was 15.9. Urine tox screen was positive for PCP and cocaine, but negative for benzodiazepines or marijuana. The results of this urine tox screen are questionable because the patient admits to taking benzodiazepines prior to admission but totally denies PCP. ASSESSMENT: 1. Status post Ativan overdose in an attempt to treat narcotic withdrawal. In this sentence, PCP means:"," Phencyclidine (PCP) is a dissociative anesthetic drug that was first synthesized in the early 1950s. It is a white, odorless",phencyclidine,Correct
+PCP,"MUSCULOSKELETAL: Negative. NEUROLOGIC: The patient did have a headache, dizziness, and tingling in her fingers and toes after she ingested the PCP, but that is now resolved. SKIN: No rashes. NEUROLOGIC: The patient is alert and oriented. PHYSICAL EXAMINATION: GENERAL: The patient is a well- nourished, well-hydrated female in no acute distress. In this sentence, PCP means:","
+
+A: Phencyclidine (PCP) is a dissociative anesthetic drug that is sometimes referred to as angel dust, a term that originated",phencyclidine,Correct
+PCP,"2. Follow up in interventional radiology in two to three months for nephrostomy tube change 3. Follow up with his PCP in approximately 2-3 weeks. 4. He will be having follow up with Dr. _%#NAME#%_ and Dr. _%#NAME#%_ and a follow up for interventional radiology in 2-3 months. In this sentence, PCP means:","
+
+1. Primary Care Physician
+2. Personal Computer
+3. Physician's Computer System
+4. Primary Care Provider
+
+Answer",primary care physician,Correct
+PCP,"He was started on Rocephin and Zithromax and seemed to be improving, but now in the last couple days has continued to have temperatures going into the 101 degree range with sweats, chills, malaise and no apparent response. He has had a bronchoscopy done just yesterday with no obvious immediate answer present. PCP prep and most of the smears are still pending. Cultures have all been negative so far. He feels no different now than when he came in the hospital so far. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP)
+
+Answer: PCP means Primary Care Physician (PCP).
+
+Ex",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"8. Diovan 160 mg daily. 9. Toprol 50 mg daily. 10. Lasix 20 mg daily. DISCHARGE FOLLOW-UP: 1. Follow-up with her PCP in 1-2 weeks with electrolytes to be performed at that time. 2. Follow-up with Dr. _%#NAME#%_ as previously scheduled. In this sentence, PCP means:","
+
+1. Primary Care Physician
+2. Personal Care Physician
+3. Physician's Assistant
+4. Physician's Communication Partner",primary care physician,Correct
+PCP,"The film is not currently available for my current review. Urine tox screen is positive for amphetamines and methamphetamines. Negative for barbiturates, benzodiazepines, THC, cocaine, PCP, opiates, and tricyclics and antidepressants. Her salicylate and Tylenol levels are negative. Urinalysis reveals 80 mg per dl of ketones, but is otherwise within normal limits. In this sentence, PCP means:","
+
+A: PCP stands for Phencyclidine, which is a powerful and highly addictive hallucinogenic drug known for its dissociative effects.",phencyclidine,Correct
+PCP,"This is a new medication for PCP. The patient to discuss duration of therapy with Dr. _%#NAME#%_ at followup appointment. PHYSICIAN FOLLOWUP: 1. Dr. _%#NAME#%_ _%#NAME#%_, pulmonary clinic, for follow up to PCP. _%#NAME#%_ _%#NAME#%_, RN, to call the patient. 2. Dr. _%#NAME#%_ of the medicine clinic for follow up to dermatomyositis on _%#MM#%_ _%#DD#%_, 2006, at 8 a.m. In this sentence, PCP means:","
+
+1. Pneumocystis Carinii Pneumonia
+2. Pneumocystis Carinii Pneumonitis
+3",primary care physician,Incorrect
+PCP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 23-year-old female who presents to the Chemical Dependency Unit for treatment related to PCP dependence. She was reportedly using a substance called ""Wet"" which is PCP laced with formaldehyde. I was asked by Dr. _%#NAME#%_ to see this patient to address medical concerns. In this sentence, PCP means:"," _%#PHENETHYLAMINE#%_ and Wet is a street name for PCP laced with formaldehyde.
+
+The patient",phencyclidine,Incorrect
+PCP,"2. Pantoprazole 20 mg p.o. daily. 3. Amoxicillin. 4. Azithromycin. FOLLOWUP PLAN: 1. The patient is to follow up with his PCP, Dr. _%#NAME#%_ within 1-2 weeks of hospital course, follow up pneumonia and clinic management of nutrition. 2. The patient is to follow up in 1-2 weeks with Neurology (Dr. _%#NAME#%_) to follow up regarding seizure control on Keppra and regarding his EEG done on the day of discharge. In this sentence, PCP means:","
+
+* Primary Care Physician
+* Personal Computer Programmer
+* Physician's Communication Partner
+
+The answer is: Primary Care Physician",primary care physician,Correct
+PCP,"These include histoplasma antigen and numerous immunologic screening studies. 2. All cultures are negative to date. 3. Check Chlamydia, mycoplasma serology, and induce sputum for PCP. 4. No antibiotic recommendations at this time. SUMMARY OF CASE: The patient is a 72-year-old woman admitted around _%#DDMM2006#%_ with a syndrome of dyspnea, though is said to be associated with a UTI. In this sentence, PCP means:","
+
+* Pneumocystis carinii pneumonia
+* Pneumonia caused by a bacterium
+* Pneumonia caused by a fungus
+",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"It also recommended to the mother that if the patient continues to develop fevers for the next several days that she should follow up with her PCP to seek out a possible second source of infection. However, this remains a remote possibility at this point, as the patient looks greatly clinically improved. In this sentence, PCP means:","
+
+1. Primary Care Physician.
+
+The patient was seen by a primary care physician (PCP) for follow-up. The",primary care physician,Correct
+PCP,"She had a very stormy hospital course with polymicrobial opportunistic infection. She had MRSA bacteremia, HSV pneumonitis labialis, and tracheobronchitis as well as PCP and RSA, pseudomonas, and aspergillus pneumonia. She also had polymicrobial sinus infection. Unfortunately she was also diagnosed with right lobe pulmonary embolism, atrial fibrillation, proctitis, pancytopenia secondary to Valcyte and electrolyte abnormalities. In this sentence, PCP means:","
+
+Answer: Pneumocystis jirovecii pneumonia. PCP is a type of pneumonia caused by the fungus Pneumocystis j",Pneumocystis jiroveci pneumonia,Correct
+PCP,"14. K-Dur 20 mEq p.o. daily as a potassium supplement along with Lasix. DISCHARGE INSTRUCTIONS: Follow with PCP in 1 week for creatinine and hemoglobin. In this sentence, PCP means:","
+
+* Primary Care Physician
+
+16. The patient was discharged on the following medications:
+
+* Lasix 40 mg p.o",primary care physician,Correct
+PCP,"The patient himself, however, had never been cultured before. The patient was started on Bactrim following his visit with his PCP on _%#DDMM2006#%_. Within 30-45 minutes after his first dose of Bactrim, the patient complained of abdominal pain, chills, pruritus and flushing. In this sentence, PCP means:","
+
+* Primary Care Physician
+
+The patient was then seen by the hospitalist on _%#DDMMYYYY#%_, who",primary care physician,Correct
+PCP,"HOSPITAL COURSE: 1. Infectious disease. _%#NAME#%_ was initially started on imipenem and Cipro for good coverage of past positive blood culture sensitivities. He was also continued on his Bactrim for good PCP prophylaxis. Once sensitivities of this pseudomonas were determined he was switched to Cipro and tobramycin for good double coverage of this bacteria. In this sentence, PCP means:","
+
+a. Pneumonia
+b. Prophylaxis
+c. Pseudomonas
+d. Pneumonitis
+
+The answer is",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"2. Plaquenil 200 mg p.o. daily. 3. Tums one tablet p.o. t.i.d. 4. Protonix 40 mg p.o. daily. 5. Bactrim DS one tablet p.o. every Monday, Tuesday, and Wednesday for PCP prophylaxis. 6. Detrol LA 4 mg p.o. q.h.s. 7. Imodium 2 mg p.o. q. 1 h p.r.n. for diarrhea. In this sentence, PCP means:","
+
+A. Pneumocystis pneumonia
+B. Pneumonia
+C. Pneumonitis
+D. Pneumothorax",Pneumocystis jiroveci pneumonia,Correct
+PCP,"In terms of personal health history, Mr. _%#NAME#%_ denied any history of traumatic brain injury that resulted in loss of consciousness, heart attack, or other ongoing medical conditions. He was reportedly hospitalized on one previous occasion related to taking PCP ""on accident"" at age 14. Apparently, he had been given marijuana that had been laced with PCP without his knowledge. He does not recall where he was hospitalized, but believes that he was admitted overnight for observation. In this sentence, PCP means:","
+
+* Phencyclidine
+
+Mr. _%#NAME#%_ reported no history of substance abuse or dependence, including alcohol, tobacco",phencyclidine,Correct
+PCP,"DISCHARGE MEDICATIONS: Multivitamin 1 tablet daily which the patient is to take at home. Follow up with PCP in 1 week's time. At that time he should check his lipid panel. In this sentence, PCP means:"," Primary Care Physician.
+
+The patient was discharged with the following instructions:
+
+1. Take the following medications at home:
+* At",primary care physician,Correct
+PCP,"She was maintained on prophylactic fluconazole, Keflex, and Cipro. In addition, she received acyclovir for CMV prophylaxis. She is allergic to sulfa and will receive pentamidine for PCP prophylaxis following engraftment. Of note, she was bacteremic during the time of her peripheral blood stem cell collections. The collected product was cultured and found to be negative; however, in order to prevent complications, she received vancomycin two days prior to transplant and will be discharged on daily vancomycin. In this sentence, PCP means:","
+
+A. Pneumocystis pneumonia
+B. Pseudomonas aeruginosa
+C. Pseudomonas aeruginosa infection
+D. Pneumocystis j",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"She denied any suicidal gesture. Blood and urinalysis revealed no evidence of amphetamines, no evidence of barbiturates, no benzodiazepines, no cocaine, opiates, PCP, tricyclics, or methamphetamines. However, she did admit to several questionable suicide attempts in the past, including ""driving over a ravine,"" and is felt prudent to admit the patient to ICU on a 72-hour hold so Psychiatry has a chance to evaluate her. In this sentence, PCP means:","
+
+A: Phencyclidine (PCP) is a dissociative anesthetic drug that produces a sense of detachment from one's body and environment,",phencyclidine,Correct
+PCP,"2. Questionable past history of hepatitis, but no current evidence of active inflammatory changes other than elevated globulin level. 3. Question recent history of Pneumocystis cranii currently on PCP prophylaxis. 4. History of depression currently not on medication. PLAN: We had a long chat today about various healthy issues and strategies. In this sentence, PCP means:","
+
+Answer: Pneumocystis cranii prophylaxis
+
+
+Question: Context: 'Well,' said Hermione, 'we need to make sure",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"Platelet count normal at 288,000. Electrolytes unremarkable. Drug tox urine screen was positive for benzodiazepines, cocaine, methadone, opiates, and PCP. A copy of this was sent to the patient's drug counselor/coordinator at _%#COUNTY#%_ _%#COUNTY#%_. ASSESSMENT: 1. Cellulitis, left hand. 2. Drug abuse. PLAN: During the conversation with the drug counselor at the nursing station the patient left against medical advice. In this sentence, PCP means:","
+
+A: Phencyclidine
+****
+Q: Sentence: A 25-year-old female presented to the emergency department with a one",phencyclidine,Correct
+PCP,"Neurosurgery would like to see her as an outpatient and arrange surgery for her as soon as cardiology feels she is stable to undergo surgery. Microcephaly. Irritability managed on Ativan. Mom's admission toxicology screen for amphetamine, opioids, cocaine, canabinoids and PCP were negative, as was the toxicology on the meconium. _%#NAME#%_ still arches, and has a high-pitched cry, but she is much calmer now and no longer needs ativan. In this sentence, PCP means:","
+
+A: Phencyclidine, also known as PCP or angel dust, is a powerful and dangerous hallucinogenic drug that can cause a",phencyclidine,Correct
+PCP,"I would recommend a repeat TSH and free thyroxine level as an outpatient to assess her thyroid status more thoroughly. Of interest, her urine tox screen on admission was negative for evidence of PCP, cannabinoids, acetaminophen, metanephrine, barbiturates, benzodiazepines, cocaine, opiates and tricyclic antidepressants. This is despite the fact that she was on some of these medicines including a fentanyl patch. In this sentence, PCP means:"," Phenmetrazine, a synthetic stimulant and hallucinogen that was used as a treatment for attention deficit disorder and narcolepsy. PCP",phencyclidine,Incorrect
+PCP,"3. Infectious Disease. She remained afebrile throughout her hospitalization and was continued on her prophylactic fluconazole and Peridex. Given her history of noncompliance with Bactrim, she was switched over to pentamidine on Neb in conjunction with an Albuterol Neb which will be continued for PCP prophylaxis and be given once every 4 to 6 weeks with her chemo hospitalizations. DISCHARGE INFORMATION: Date of admission: _%#DDMM2002#%_ Date of discharge: _%#DDMM2002#%_ Patient was discharged to home. In this sentence, PCP means:","
+
+Answer: Pneumocystis carinii pneumonia (PCP) is a type of pneumonia caused by Pneumocystis jirovec",Pneumocystis jiroveci pneumonia,Correct
+PCP,"PROBLEM #7: Infectious disease. Mr. _%#NAME#%_ was afebrile throughout his hospital course. He will continue with prophylactic use of fluconazole and acyclovir. Bactrim for PCP prophylaxis should be started since he is engrafted. PROBLEM #8: Fluid, electrolytes, and nutrition. Mr. _%#NAME#%_ has fairly decent p.o. intake, but will likely require IV hydration in the clinic on a daily basis. In this sentence, PCP means:"," Pneumocystis carinii pneumonia.
+
+### PROBLEM #9: Cardiac issues.
+
+Mr. _%#",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"1. Shoulder films in the emergency room are negative. 2. Urinalysis positive for PCP and opiates. Discussed with laboratory and significant incidence of high false positive for PCP does occur with many over the counter medications. IMPRESSION: A 42-year-old female with progressive depression which is requiring increasing and alternative pharmaceutical interventions who now presents with acute onset of intractable and progressive left shoulder pain with negative EKG, no obvious source for infection, no asymmetry or other obvious clinical abnormalities on examination other than pain with range of motion and over a diffuse and unusual area that does not include all portions of the same muscle groups. In this sentence, PCP means:","
+
+a. Phencyclidine
+b. Progesterone
+c. Prostate cancer
+d. Pneumonia
+e. Pneumoth",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"She denied any increasing leg edema, orthopnea, or PND. She denied any increase in weight as well. She did contact her primary care physician for increasing shortness of breath, at which point in time, her PCP referred her to the ER. PAST MEDICAL HISTORY: 1. Status post CABG in 1990, LIMA to LAD, SVG to ramus and OM 2, SVG to OM 3. In this sentence, PCP means:"," Primary Care Physician.
+
+SOLUTION: The patient's past medical history includes coronary artery bypass graft (CABG) in 1990, with",primary care physician,Correct
+PCP,"Abdomen is soft, non-tender, and non-distended. Extremity exam reveals no sign of trauma. LABORATORY DATA: TSH slightly low at 0.71. BNP was normal. ALT 31, AST 58. Urine tox positive for meth and PCP. WBC 7000, hemoglobin 15.3, platelet count 142,000. EKG: sinus tachycardia, otherwise normal. In this sentence, PCP means:","
+
+Answer: Phencyclidine (PCP), also known as angel dust, is a dissociative drug that can cause hallucinations, altered perception",phencyclidine,Correct
+PCP,"2. Recheck ABG. 3. Antibiotics, per Dr. _%#NAME#%_. 4. Possible bronchoscopy next week, if he is continuing to remain febrile and not improve. 5. Check sputum for cytology for PCP. HISTORY OF PRESENT ILLNESS: Mr. _%#NAME#%_ _%#NAME#%_ is an 83-year- old male who was previously in the hospital at the end of _%#MM#%_/early _%#MM#%_, with infiltrates and hypoxemia, with profound blood eosinophilia. In this sentence, PCP means:"," Pneumocystis pneumonia.  - He was discharged on _%#MM#%_/_%#DD#%_, and has been",Pneumocystis jiroveci pneumonia,Correct
+PCP,"5. Multi vitamin two tablets p.o. daily. 6. Aspirin enteric coated 81 mg p.o. daily. 7. Zoloft 25 mg p.o. daily for two weeks to be increased to 50 mg p.o. daily, thereafter with short term follow up with PCP. _%#NAME#%_ will be discharged to the Presbyterian Home for outpatient rehab. In this sentence, PCP means:","
+
+A: Primary Care Physician
+
+SOLUTION: The Primary Care Physician (PCP) is the patient's primary care physician,",primary care physician,Correct
+PCP,"Since then the patient has not taken any statin or Zetia. The patient is willing to get back on Crestor with subsequent follow with PCP. DISCHARGE MEDICATIONS: 1. Atenolol 50 mg daily. 2. Demerol 50 mg p.o. daily p.r.n. In this sentence, PCP means:"," Primary Care Physician.
+
+SOLUTION: The patient with a history of coronary artery disease (CAD) and hyperlipidemia was discharged on Aten",primary care physician,Correct
+PCP,"Her hepatic panel was within completely normal limits. Her white blood cell count is 7.8. Hemoglobin is 13.5. Other parameters of depression were within normal limits. Beta hCG was negative. Her drug screen consisting of amphetamine, barbiturates, benzodiazepine, cannabinoids, cocaine, atenolol, opioids and PCP were negative. Her Keppra level at the time of her transfer from floor to psych unit was pending. On _%#DDMM2007#%_, the Keppra level was 9.1. HOSPITAL COURSE: PROBLEM #1: Seizure disorder: History of the spells, but this time her behavioral/outburst episode was consistent with the psych disorder. In this sentence, PCP means:", Psychotic disorder caused by a general medical condition. The patient was started on Keppra 500 mg twice daily. PROBLEM #2:,phencyclidine,Incorrect
+PCP,"4. Pancreas transplant in 1999 with an enteric conversion for urological complication and an anastomotic bladder leak in 2000. 5. Cerebrovascular accident x2 with no significant sequelae. 6. Hypertension. 7. History of PCP (Pneumocystis carinii pneumonia) _%#DDMM2004#%_. 8. History of cytomegalovirus retinitis which began _%#DDMM2004#%_ and is persistent to this day. 9. History of pancreas allograft rejection most recently _%#DDMM2005#%_. In this sentence, PCP means:","
+
+Pneumocystis carinii pneumonia
+
+The patient had a history of PCP, which occurred on _%#DDMM2004",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"We will monitor closely. 6. Chronic renal insufficiency. The patient's baseline creatinine is 1.6. Now creatinine is 1.4. We will continue to monitor and hydrate the patient. 7. Hepatitis C is not being treated at this time. Liver function tests are mildly elevated. PCP to follow-up with this issue as an outpatient. DISPOSITION Possible discharge home in 1-2 days. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) is the term used for the doctor who provides the patient's primary care and general medical care",phencyclidine,Incorrect
+PCP,"DISCHARGE MEDICATIONS: Pantoprazole 5 mg suspension by J tube every night and fluticasone, propionate 110 mcg MDI 2 puffs inhaled twice daily for asthma prophylaxis. Follow up as scheduled with Dr. _%#NAME#%_ _%#NAME#%_ for 2 weeks and with the PCP as needed. The patient has no restrictions. Dietary restrictions include no liquids, no thinner than honey consistency. It was a pleasure to be involved in _%#NAME#%_ _%#NAME#%_'s medical care. In this sentence, PCP means:"," Primary Care Physician.
+
+###
+
+| Field | Value |
+| --- | --- |
+| Date | 2022-02-",primary care physician,Correct
+PCP,"4. Diabetic gastroparesis. 5. Diabetic nephropathy with chronic renal insufficiency. 6. Cerebrovascular accident x2. 7. Hypertension. 8. History of PCP pneumonia. 9. Current CMV retinitis. 10. History of sinusitis in _%#DDMM2005#%_. 11. Sphenoid sinusitis. TRANSPLANT HISTORY: 1. Deceased-donor pancreas transplantation with bladder drainage in 1999. In this sentence, PCP means:","
+
+1. Pneumocystis pneumonia
+2. Pneumonia caused by a parasite
+3. Pneumonia caused by a fungus
+",Pneumocystis jiroveci pneumonia,Correct
+PCP,"The patient is not having any active bleeding at this time. Repeat liver function tests and CBC to be done next week by either his PCP or pain clinic. CODE STATUS: Full. In this sentence, PCP means:","
+
+A) Primary Care Physician
+B) Pain Clinic
+C) Primary Care Provider
+D) Primary Care Physician's Clinic
+
+",primary care physician,Correct
+PCP,"SOCIAL HISTORY: The patient denies smoking. He states that he usually has six to ten beers per day. He does have a history of using marijuana eight months ago and approximately three years ago he was using cocaine, amphetamines, hallucinogens, heroin, morphine, LSD, and PCP. FAMILY HISTORY: The patient states that his father had diabetes along with his maternal grandmother and several cousins. In this sentence, PCP means:", A. Phencyclidine B. Phenyl-2-propanone C. Phenylacetone D. Phenyl-2-propan,phencyclidine,Correct
+PCP,"He will return to my clinic in about a week to have the stitches removed and we will follow up with chest x-ray to reassess his left lung. 4. He will also follow up with his PCP, for long control of his hypertension. DISCHARGE MEDICATIONS: 1. Controlled-release oxycodone. 2. Immediate-release oxycodone. 3. Senokot. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) is a term used to describe a doctor who provides ongoing, comprehensive medical care for patients,",primary care physician,Correct
+PCP,"The medical team would like him to establish care with an endocrinologist at UMMC as he does not have an endocrinologist or PCP at this time. 3. Hypertension. Mr. _%#NAME#%_'s blood pressures were very elevated upon admission. Nephrology made the recommendation to increase labetalol to 400 mg t.i.d. He continued to have some elevated blood pressures, but the administration of his medications were erratic for the procedures that were being performed. In this sentence, PCP means:","
+
+* Primary Care Physician
+* Physician who is responsible for the patient's overall care
+
+4. Hyperlipidemia. Mr. _",primary care physician,Correct
+PCP,"Admits to alcohol intake.3 to 4 times weekly, to the point of intoxication. Denied other recent drug use. Urine tox screen positive or PCP. Incidental finding of trichomonas, for which she was given Flagyl. PAST MEDICAL HISTORY: 1. Bipolar disorder, as above. Details per Dr. _%#NAME#%_. In this sentence, PCP means:","
+
+A) Phencyclidine
+B) Phenobarbital
+C) Phenytoin
+D) PCP (Phencyclidine",phencyclidine,Correct
+PCP,"Her sutures are to be removed by her primary care physician between _%#MM#%_ _%#DD#%_, 2003, and _%#MM#%_ _%#DD#%_, 2003. 4. The patient is to return to Dr. _%#NAME#%_'s clinic in 4 weeks. 5. She should follow up with her PCP for suture removal. Her PCP is at Trinity Health in _%#CITY#%_. DISCHARGE MEDICATIONS: Percocet 1 to 2 tablets p.o. q.4-6h. p.r.n. In this sentence, PCP means:","
+
+Primary Care Physician
+
+The patient is to follow up with their primary care physician (PCP) for suture removal. The PCP",primary care physician,Correct
+PCP,"The patient was given a choice to be evaluated by orthopedic surgeon here, however, insists on continuing physical therapy for now and she will follow up with PCP. The patient has a history of fibromyalgia, however, husband had doubt that patient may have had Lyme disease for which she needed some investigation and which I have referred him to PCP again. DISCHARGE MEDICATIONS: 1. Home medications Elavil 50 mg p.o. each day at bed-time. In this sentence, PCP means:"," Primary Care Physician.
+
+Question:
+
+1. What is the patient’s primary diagnosis?
+
+Answer:
+
+The patient",primary care physician,Correct
+PCP,"Sodium 141, potassium 3.6, chloride 104, CO2 27, BUN 11, creatinine 0.6, calcium 9.8, total bilirubin 0.5, albumin 5.8, total protein 8.5, alkaline phosphatase 102, ALT 20, AST 21. Urinalysis was unremarkable. Drugs of abuse screen was negative for amphetamines, barbiturates, benzodiazepines, cannabis, cocaine, ethanol, opioids or PCP. Urine culture has thus far been negative, and a CT of the head was performed revealing no evidence of any acute abnormality and no convincing evidence for shunt malfunction, per the radiologist's report. In this sentence, PCP means:","
+
+* Phencyclidine, also known as PCP or ""supergrass,"" is a dissociative anesthetic drug that produces a range of effects,",phencyclidine,Correct
+PCP,"For this reason, he was given multi vitamins. There is no family history of early heart disease or sudden death. The patient smokes, average 1-3 packs per day for many years. Also does illegal drugs. He smokes cocaine, LSH, PCP, marijuana, hashish. The last time he used them was several months ago. PAST MEDICAL HISTORY: No previous heart failure or myocardial infarction. In this sentence, PCP means:","
+
+A: PCP stands for Phencyclidine, which is a powerful and highly addictive synthetic drug that acts as a dissociative anesthetic. It",phencyclidine,Correct
+PCP,"TSH was normal. CBC is remarkable for white count 14,900. Urinalysis revealed 3 WBCs, 3 RBCs. Urine tox screen was positive for amphetamines, THC, PCP, and was negative for opiates. In this sentence, PCP means:","
+
+Answer: Phencyclidine
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department with",phencyclidine,Correct
+PCP,"However, for the narcotic, he needed to see his primary physician and discuss a pain contract as we could not refill those except at predetermined times by his assigned PCP. He got very angry, said that he could never get in, that his next appt at Smiley's was more than a week away, and that he was going to cancel it and go somewhere else to get his medications. In this sentence, PCP means:"," Primary Care Physician.
+
+I told him that was fine, but he needed to understand that if he went elsewhere, he would not be able",primary care physician,Correct
+PCP,"ABDOMEN: Soft, nontender. SKIN: No rashes noted. NEUROLOGIC: Alert and oriented. Motor, sensory and coordination intact. LABORATORY DATA: Urine drug screen positive for opiates and PCP, white blood cell count 11.7. All other labs are essentially normal. ASSESSMENT: 1. Psychiatric conditions per Dr. _%#NAME#%_. 2. History of hypertension with elevated blood pressures on admission, patient agrees to start low dose antihypertensive medication. In this sentence, PCP means:", Paraphenicia del Perpetuus Carnicom (a pseudoscientific group that claims to be victims of chemical and electromagnetic poisoning),phencyclidine,Incorrect
+PCP,"His creatinine and potassium are okay on the first day after starting it but this will need to be rechecked in clinic. 7. PCP pneumonia. The patient developed PCP pneumonia was seen by infectious disease. He was started on Bactrim and his steroids were increased. In this sentence, PCP means:"," Pneumocystis jirovecii pneumonia, which is a type of pneumonia that can occur in people with weakened immune systems. 8. PCP",Pneumocystis jiroveci pneumonia,Correct
+PCP,"He is recovering from Pneumocystis pneumonia. PLAN: 1. We asked the patient to discontinue his clindamycin and Primaquine today. We will lower his Valganciclovir dosage to 400 mg b.i.d. We will prescribe atovaquone 750 mg b.i.d. and his PCP treatment and/or prophylaxis. 2. I gave him Librax 1 p.o. b.i.d. for gastrointestinal cramping. 3. We will put him on Vioxx 25 mg q.d. and an anti-inflammatory drug. In this sentence, PCP means:","
+
+* Primary Protozoal Cerebral Syndrome
+* Pneumocystis Carinii Prophylaxis
+* Pneumocystis",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"CHIEF COMPLAINT: Apparent life-threatening event early this evening. INFORMANT: Grandmother, nurse, Dr. _%#NAME#%_ _%#NAME#%_, PCP. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 5-1/2-year-old female known to me with history of non-accidental trauma at age 6, status post VP-shunt with severe cystic encephalomalacia, profound microcephaly, and developmental arrest, severe spasticity, episodes of shaking attributed to abnormal EEG, and treated with antiseizure medications without confirmation of events being seizures, and diffuse panhypopituitarism, morbid obesity with questionable compliance to diet, and recent onset of increased temperature and new onset apparent life-threatening event. In this sentence, PCP means:"," Primary Care Provider.
+
+V. MEDICAL HISTORY:
+
+* Severe cystic encephalomalacia, profound microcephaly, and",primary care physician,Correct
+PCP,"On _%#MMDD#%_, she has no recollection that any medication was substituted for her to take. She is uncertain if she is going to be on PCP prophylaxis. Review of her nursing home records also shows that her prednisone was increased on the 18th from 10 mg a day to 30 mg a day for three days and then to 20 mg a day until this week, it was switched on the _%#DD#%_ to 10 mg a day. In this sentence, PCP means:","
+
+* PCP: Prophylactic Penicillin
+
+The patient's prednisone was increased on the 18th from 10 mg a day",Pneumocystis jiroveci pneumonia,Incorrect
+PCP,"He will be provided with numbers of clinic prior to discharge. DISCHARGE TEACHING: The patient was instructed to call his PCP, Neurosurgery Clinic or go to the nearest emergency department, should he have fevers, chills, redness of his incision site, discharge from his incision site, intractable nausea and vomiting or aphasia, vision changes or right-sided weakness or numbness. In this sentence, PCP means:"," Primary Care Physician, Neurosurgery Clinic means: Neurosurgery Clinic where the patient was seen before discharge, and aphasia means: difficulty in speaking or",primary care physician,Correct
+PCP,"Due to a drop in _%#NAME#%_'s white blood cell count, her Bactrim was placed on hold and she has received pentamidine on _%#DDMM2007#%_ for PCP prophylaxis. We will continue to monitor her counts as an outpatient and instruct _%#NAME#%_ as to when to resume her prophylactic Bactrim, if her counts continued trending up and/or repeat a dose of pentamidine on _%#DDMM2007#%_. In this sentence, PCP means:","
+
+Pneumocystis carinii pneumonia
+
+In the following sentence, the term ""PCA"" refers to:
+
+Patient Care",Pneumocystis jiroveci pneumonia,Correct
+PCP,"This was most likely secondary to IV Solu-Medrol/steroid treatment. The patient was placed on hydralazine 10 mg p.o. t.i.d. on top of his home dose of lisinopril and Norvasc. The patient had good response to addition of hydralazine. The patient will have followup at PCP Clinic where his antihypertensive medication should be further optimized. DISCHARGE MEDICATIONS: 1. Hydralazine 10 mg p.o. t.i.d. 2. Aranesp 60 mcg subcutaneously every 2 weeks. In this sentence, PCP means:","
+
+Answer: Primary Care Provider
+
+
+Question: Sentence: The patient was started on IV Solu-Medrol 1000 mg every 8 hours",primary care physician,Correct
+PCP,"6. Multivitamin 1 tablet p.o. daily MEDICATIONS IN THE HOSPITAL: 1. Milk of Magnesia p.r.n. 2. Desyrel p.r.n. 3. Vicodin p.r.n. 4. PCP which has just been discontinued. ALLERGIES: No known drug allergies. FAMILY HISTORY: Mother has history of hypertension, arthritis and hyperlipidemia. In this sentence, PCP means:","
+
+A: PCP stands for Phencyclidine, which is a powerful and highly addictive central nervous system depressant that is often used as",phencyclidine,Correct
+PCP,"LABORATORY DATA: In the ER, she had the following laboratory studies done: She had a CBC which was entirely within normal limits with a white count of 9.2, hemoglobin 12.3, platelet count of 261,000, normal electrolytes, a BUN of 11, creatinine 0.89, normal liver function tests, Tylenol level of less than 10, a salicylate level of less than 1. She had a urine drug screen which was negative for amphetamines, metamphetamines, barbiturates, benzodiazepine, cannabinoids, cocaine, opiates, PCP and tricyclic antidepressants. She had a urine pregnancy test that was negative, a urinalysis that was unremarkable and an EKG that showed a normal sinus rhythm, and a TSH of 2.76. Her electrolytes were repeated in the morning and were normal. In this sentence, PCP means:","
+
+A: PCP stands for Pyrrolizidine Cotinine, which is not a commonly known substance and is not mentioned in the context",phencyclidine,Incorrect
+PCP,"Her Tylenol level on admission was 276, AST 60, ALT 91, alkaline phosphatase 74, total bilirubin 2.7. Urine tox screen was positive for PCP, benzodiazepines, opioids, and methamphetamine. ABG was negative at that time. She was also noted to have a prolonged QT. It should be noted that the mother did find the patient with multiple empty pill bottles beside her and there is also concern for a verapamil overdose in addition to alprazolam, Ambien, Equate PM. In this sentence, PCP means:","
+
+* Phencyclidine (PCP), also known as angel dust, is a dissociative drug that produces hallucinations, altered perception, and",phencyclidine,Correct
+PCP,"15. Lopressor 25 mg b.i.d. 16. Myfortic 360 mg p.o. b.i.d. 17. Protonix 40 mg once a day. Followup appointment with the PCP and with Dr. _%#NAME#%_ in a couple of weeks in clinic and he is to be followed by his coordinator and labs Monday, Wednesday and Friday for PT/INR keep it between 2 and 3 for Coumadin a total of 3 months and his labs we will watch on Monday, Wednesday and Friday until his creatinine normalizes. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP)
+
+SOLUTION: Yes, the sentence clearly states that the patient's Primary Care Phys",primary care physician,Correct
+PCP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 44-year-old white gentleman who about a week ago went on a camping trip and on _%#MMDD#%_ noticed an insect bite on the dorsum of the right foot which had turned into a papule, which he relates to a deer tick bite since he had noticed a tick inside his sock when he came back from the camping trip. The right foot dorsum started swelling and became red; the patient went to his PCP and was started on Augmentin. With no relief with Augmentin the patient came to the ER on _%#MMDD#%_, where Dr. _%#NAME#%_ _%#NAME#%_ saw the patient and started him on ciprofloxacin p.o. In this sentence, PCP means:","
+
+* Primary Care Physician
+
+The patient was started on ciprofloxacin and the symptoms improved. However, the patient noticed a red",primary care physician,Correct
+PCP,"12. Vicodin, 5/325 mg 1 q. 4 hours p.r.n. 13. Insulin sliding scale, low resistance. 14. Lantus, 2 units subcu q.a.m. Follow up with PCP at _%#CITY#%_ Care Center. The patient should have INR's checked periodically to keep the INR between 2-3 and adjustment of the Coumadin dose if needed and also check her potassium level since the patient is on Lasix and she has a chronic kidney disease. In this sentence, PCP means:","
+
+A: Primary Care Physician
+
+SOLUTION: PCP is an abbreviation for Primary Care Physician.
+
+PROBLE",primary care physician,Correct
+PCP,"11. The patient is advised not to take aspirin for next 10 days and then resume aspirin 81 mg p.o. daily. Follow with Dr. _%#NAME#%_ on _%#MMDD2007#%_. Follow with PCP in 2 weeks' time. In this sentence, PCP means:","
+
+A) Primary Care Physician
+B) Personal Computer
+C) Post-operative Care
+D) Physician's Assistant
+
+Answer",primary care physician,Correct
+PCP,"He reports tolerance, blackouts, history of seizures, legal problems, DUIs, financial problems, relationship problems, work problems. He also reports a period when he used marijuana, cocaine, barbiturates, PCP, LSD, crank, mushrooms, and cannabis. He reports that he preferred cocaine. Please refer to the adult chemical dependency evaluation done on _%#DDMM2007#%_ for further details about his substance use. In this sentence, PCP means:","
+
+A: Phencyclidine, also known as PCP or angel dust, is a powerful and dangerous hallucinogenic drug that can cause a",phencyclidine,Correct
+PCP,"The patient had been in heavy and progressive fatigue over 2 weeks prior to admission and was getting progressively worse. A week prior to admission, the patient was seen by her PCP. She was found to have a creatinine of 4.9. At that time, the patient's primary decided to just watch the creatinine level, however, on the day of admission, the patient was returned to a clinic and her creatinine was noted to be elevated to 5.6. The patient was also noting increased ileostomy output at that time as well. In this sentence, PCP means:","
+
+A. Primary Care Physician
+B. Primary Care Provider
+C. Primary Care Nurse
+D. Primary Care Unit
+
+Answer:",primary care physician,Correct
+PCP,"MENTAL STATUS: Is as noted above. PSYCHIATRICALLY: The patient was asked if he has any suicidal ideation and he denied such. LABORATORY STUDIES: At this time reflect a urine tox that was negative for amphetamines, methamphetamines, barbiturates, benzodiazepines, cannabinoids, cocaine, opiates, PCP or tricyclic antidepressants. His serum ethanol level was less than 0.01 grams per deciliter which is essentially negative. Electrolytes show a sodium of 145, potassium of 4.4, chloride of 108, bicarb was 20, BUN of 8, creatinine 0.68, glucose was 86, anion gap was calculated to be 16. In this sentence, PCP means:"," A powerful hallucinogenic drug that is derived from the plant, Avena fatua, also known as the ""stag beetle weed.""",phencyclidine,Incorrect
+PCP,"All blood cultures were negative. She had a positive throat culture for heavy growth of Candida albicans and nystatin was added to her antibiotic regimen. Bactrim was initiated for PCP prophylaxis prior to discharge. She also remains on fluconazole and acyclovir for antifungal and antiviral prophylaxis respectively. In this sentence, PCP means:","
+
+Answer: Pneumocystis pneumonia
+
+
+Question: The patient was diagnosed with a rare form of cancer, and she was referred to a",Pneumocystis jiroveci pneumonia,Correct
+PCP,"3. Hypothyroidism, controlled. Continue with prescribed meds. Follow- up with PCP on a p.r.n. basis. 4. Chronic Lyme disease. Follow-up with specialists in an outpatient setting. 5. Asthma control via meds. Follow-up with PCP on a p.r.n. basis. 6. Torn right toenail. Podiatrist consult to evaluate foot. Continue re- bandaging and changing dressing daily. In this sentence, PCP means:","
+
+A: Primary Care Physician (PCP) means a doctor who acts as the primary point of contact for a patient's medical care,",primary care physician,Correct
+PCP,"4. Right Kidney mass. The patient was notified of this finding. This was an incidental finding and thus he was discharged with follow-up with his PCP to discuss the future evaluation of this. 35 minutes spent in discharge planning time today. In this sentence, PCP means:"," Primary Care Physician.
+
+The patient was notified of this finding. This was an incidental finding and thus he was discharged with follow-up with",primary care physician,Correct
+PCP,"GI was consulted and they considered that this patient had been studied completely during this hospitalization and should be followed in case it was necessary as an outpatient, but they considered him to be more of a surgery candidate. 3. ID: He continued on his Bactrim Double Strength 1 tablet p.o. b.i.d. Mondays and Tuesdays for PCP prophylaxis. He also was given ganciclovir 350 mg IV Monday through Friday for his CMV viremia. He was started on fluconazole for prophylaxis on Candida albicans at 200 mg p.o. daily. In this sentence, PCP means:"," Pneumocystis pneumonia, Bactrim Double Strength is a brand name for trimethoprim-sulfamethoxazole, and flucon",Pneumocystis jiroveci pneumonia,Correct
+PCP,"ACTIVITY: As tolerated. FOLLOW UP: He has an appointment with primary care physician on _%#MM#%_ _%#DD#%_, 2005. The patient was given information about necessity of hemodialysis. He will be discussing this option with his PCP. ADVANCED DIRECTIVES: The patient wants to be a full code. In this sentence, PCP means:","
+
+A: Primary Care Physician
+****
+Q: SENTENCE: The patient's mother is concerned about the patient's ability to attend",primary care physician,Correct

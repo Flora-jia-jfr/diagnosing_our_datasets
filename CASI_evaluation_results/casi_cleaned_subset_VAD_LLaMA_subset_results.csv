@@ -1,0 +1,343 @@
+sf,input_text,generated_output,ground_truth,judgement
+VAD,"There is no sign of systemic hypoperfusion. There have been no trouble with his ventricular assistive device reads. He is on appropriate medications, and is on low dose anticoagulation therapy secondary to his VAD. He has a goal INR of 1.5-2.0. PROBLEM #2: Respiratory: Stable at the time of discharge. In this sentence, VAD means:","Ventricular assistive device.
+There is no sign of systemic hypoperfusion. There have been no trouble with his ventricular",ventricular assist device,Correct
+VAD,"The patient's symptoms resolved. 4. Positive blood cultures: The patient grew ou coagulase-negative Staphylococcus sensitive only to vancomycin. Due to the presence of VAD in line, we put her on vancomycin. Dr. _%#NAME#%_ was notified of this patient's discharge. Dr. _%#NAME#%_ on service during this patient's admission. In this sentence, VAD means:",1. Vancomycin-resistant enterococci 2. Vancomycin-resistant Staphylococcus,vascular access device,Incorrect
+VAD,"His troponins were noted to be 2.1 and his creatinine was 3.3. He had a stent placement done for his right coronary artery 100% stenosis, then he had a temporary pacemaker for bradycardia and was transferred to the University of Minnesota Medical Center, Fairview, on _%#MMDD#%_ in critical care. He had a right VAD placed on _%#MMDD#%_ and on _%#MMDD2007#%_he had explantation of VAD. While in the hospital, he had hemoptysis and that was worked up. He also developed gangrene of the toes, left side more than right due to questionable embolic phenomena. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist",ventricular assist device,Correct
+VAD,"During this hospitalization, the patient was started on dobutamine and nitroglycerin drips. He was transferred to Fairview University Medical Center for evaluation for VAD or transplant. At the time of admission, the patient was feeling very well with minimal dyspnea and no chest pain symptoms. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. Ventricular assist device (VAD) is a mechanical pump",ventricular assist device,Correct
+VAD,"He had no urine protein. He had gotten four cycles of VAD beginning in _%#MM2002#%_, and the last one was in _%#MM2003#%_. He got monthly Zometa. In _%#MM2003#%_, he had PCP pneumonia after his fourth cycle of VAD, and that was diagnosed by bronchial lavage. He was started on Bactrim but had switched to atovaquone because of nausea and vomiting. In this sentence, VAD means:","
+VAD is a chemotherapy drug that is used to treat multiple myeloma.
+VAD is a chemotherapy drug that is",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"The patient had UPEP with 6 grams of lambda light chain. According to his treatment plan, he is to undergo 4 cycles of VAD chemotherapy followed by allogeneic sibling bone marrow transplant. The patient was currently undergoing second cycle of VAD chemotherapy. He was 18 hours into the cycle. The patient had Hickman catheter placed 4 weeks ago. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy followed by allogeneic sibling bone marrow transplant
+VAD chem",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"His IgG level was 4593. He had an M-protein level of 4.7. His beta 2 microglobulin level was 4.78. His creatinine 1.5. A bone marrow biopsy revealed 12% plasma cells. Bone survey was unremarkable. He was diagnosed with IgG kappa myeloma. Mr. _%#NAME#%_ received four cycles of VAD chemotherapy ending _%#MM2003#%_. He had a very good response. He had resolution of bone pain after his first cycle. After his second cycle, his IgG dropped from 4593 to 256. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, and Dexamethasone
+VAD = Vincristine,",vincristine adriamycin and dexamethasone,Correct
+VAD,"Follow-up tests, CBC next week and twice a week until AMC over 10,000. HISTORY: This patient is a 61-year-old female with multiple myeloma who had VAD treatment a month ago and admitted here for another course of VAD. She has done well and being discharged today to follow up as an outpatient for additional treatments. In this sentence, VAD means:","
+VAD is a treatment for multiple myeloma.
+VAD is a treatment for a disease called multiple myeloma.
+VAD",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Her beta2- microglobulin was 8.3, hemoglobin 9.4, creatinine 1.6. Mrs. _%#NAME#%_ received three cycles of VAD chemotherapy ending in _%#MM#%_, 2002. The VAD was tolerated well and her follow-up urine protein was normal. She was referred to the Fairview University Medical Center where she saw Dr. _%#NAME#%_ _%#NAME#%_ who recommended an autologous peripheral blood stem cell transplant after she had received an additional cycle of VAD. In this sentence, VAD means:","
+VAD is an abbreviation for:
+VAD is a type of:
+VAD is a type of chemotherapy.
+V",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"I have discussed the risk of these procedures and devices and also discussed the possible benefits. She wants to meet with the VAD coordinator, see the devices, and be prepared for whatever is needed. Thank you for asking us to see this patient in consultation. In this sentence, VAD means:",".
+The patient is a 55 year old woman with a history of hypertension, hyperlipidemia, and diabetes",ventricular assist device,Incorrect
+VAD,"The patient initially had blood cultures drawn upon arrival in the ER, and the blood culture from _%#MM#%_ _%#DD#%_, 2006, from his VAD, did grow coag-negative Staphylococcus which is susceptible to vancomycin. The patient's primary care physician, Dr. _%#NAME#%_ _%#NAME#%_, was consulted, as well as infectious disease here, to get their opinions as to how to manage this bacteremia. In this sentence, VAD means:","
+Vascular access device
+Vascular access device (VAD)
+Vascular access device (VAD) (VAD)",vascular access device,Correct
+VAD,"He was diagnosed as class IV heart failure at that time and was known to be candidate for destination therapy LVAD placement. The patient underwent the appropriate workup for VAD placement, which included a right heart catheterization as well as an echocardiogram. He was started on Lasix drip in an attempt to maximize his cardiac function and fluid status. In this sentence, VAD means:","Ventricular Assist Device.
+The patient was started on Lasix drip in an attempt to maximize his cardiac function and fluid status",ventricular assist device,Correct
+VAD,"Despite maximum use of medications, biventricular pacing and ICD therapy, it was felt that an L- VAD would be necessary to support him. His ejection fraction pre-L- VAD placement was less than 15%. He tolerated L-VAD placement without significant difficulty. His prolonged hospital course included episodes of low-grade fever. In this sentence, VAD means:","
+A. Ventricular assist device
+B. Ventricular assist device
+C. Ventricular assist device
+D. Ventricular",ventricular assist device,Correct
+VAD,"The patient reports no confusion. PAST MEDICAL HISTORY: 1. Multiple myeloma, status post stem cell transplant and radiation treatment with three cycles of VAD, diagnosed in _%#MM#%_ of 2000 following plasmacytoma of the spine. 2. Status post cervical spine fusion after plasmacytoma. 3. Status post hysterectomy. In this sentence, VAD means:","
+A. VAD is a drug used to treat multiple myeloma.
+B. VAD is a drug used to treat plasmac",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"The patient was initially diagnosed in _%#MM#%_ 2000 with IgG multiple myeloma. At that time, he received 6 cycles of VAD followed by an auto stem cell transplant on _%#MMDD2001#%_. The patient did well and was in remission until _%#MMDD2005#%_, when he had a bone marrow biopsy, which showed recurrent disease with 4% plasma cells and a total protein of 8.6. At that time, he was started on salvage chemotherapy with dexamethasone and thalidomide. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, and Dexamethasone
+VAD = Vincristine,",vincristine adriamycin and dexamethasone,Correct
+VAD,"Her course was complicated by cardiogenic shock requiring persistent leaving open of the sternum and subsequent transfer to us for consideration of VAD insertion. Fortunately, she did not require this after a long, slow convalescence in the hospital, and was able to be stabilized and discharged. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. This is a mechanical pump that is implanted in the chest",ventricular assist device,Correct
+VAD,"_%#NAME#%_ _%#NAME#%_ is a 61-year-old with multiple myeloma, admitted to the hospital to begin chemotherapy with VAD. She did have lab work that showed a white count of 2900, hemoglobin 9.8 and platelet count of 101,000. She had a 24-hour urine protein excretion of 4 gm% which had increased rather markedly in the last 2-3 weeks. In this sentence, VAD means:","
+VAD is a 61-year-old with multiple myeloma, admitted to the hospital to begin chemotherapy with VAD",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Upon arriving to the surgical ward, the patient continued to have reimplantation as well as education on the device's working. The patient continued to improve clinically each day and upon discharge, the patient was ambulating freely tolerating diet and was well versed with the operation and function of the VAD device and was given instruction on proper wound care and management. Follow-up appointments were scheduled with the patient including Coumadin clinic as well as follow up with the heart failure and surgical services. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist",ventricular assist device,Correct
+VAD,"PROCEDURE: Laparoscopic repair of diaphragmatic hernia. HISTORY OF PRESENT ILLNESS: The patient is a 56-year-old male who has had a previous VAD and a heart transplant and subsequent to these procedures developed a hernia through his diaphragm which is a known complication with the VAD procedure. The hernia has become significant and extensive occupying over half of his left chest and leading to symptoms of discomfort in his left chest and abdomen. In this sentence, VAD means:","VAD is an acronym for ventricular assist device.
+The patient has been on a waiting list for a new heart for several months",ventricular assist device,Correct
+VAD,"He has no thyromegaly. LUNGS: He has mildly diminished breath sounds on the left and otherwise clear auscultation. HEART: Heart sounds are faint. The ventricular assist device is heard. ABDOMEN: Soft, nontender, nondistended. His VAD drive line is bandaged. EXTREMITIES: He has 2+ bilateral lower extremity edema. NEUROLOGIC: The patient is intact without any focal deficits. In this sentence, VAD means:","Ventricular assist device.
+He has no thyromegaly. LUNGS: He has mildly diminished breath sounds on the",ventricular assist device,Correct
+VAD,"Mr. _%#NAME#%_ was then treated with thalidomide and dexamethasone that was complicated with a deep vein thrombosis on the right. He then was switched to 4 cycles of VAD chemotherapy with response. He was ini8tially seen in our department in _%#MM#%_ of 2004 to determine his eligibility for 990 cGy total body irradiation prior to an autologous bone marrow transplant per protocol _%#PROTOCOL#%_. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, Daunorubicin
+VAD = Vincristine, Adri",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"PERTINENT LABORATORY TESTS: 1. _%#MMDD2004#%_, anaerobic, fungal, Gram's stain and peritoneal cultures are still in the preliminary report phase from the ascites fluid. 2. _%#MMDD2004#%_, ammonia 24. 3. _%#MMDD2004#%_, blood cultures in the left arm and a VAD collection were negative. 4. _%#MMDD2004#%_, total bilirubin 1.9, albumin 2.7, protein 5.8, alkaline phosphatase 88, ALT 41, AST 71. 5. _%#MMDD2004#%_, WBC 8.6, hemoglobin 11.3, platelet count 159,000. In this sentence, VAD means:","Venous Access Device.
+The patient is a 50-year-old male with a history of alcohol abuse, who presented to",vascular access device,Correct
+VAD,"He was treated initially with thalidomide which was complicated by lower extremity thrombosis. In _%#MM#%_ 2005, he transferred his care to the University of Minnesota Medical Center. In _%#MM#%_, he was started on VAD chemotherapy since he had achieved maximum benefit from thalidomide and dexamethasone. He received a total of 3 cycles of VAD chemotherapy which was effective at reducing his urine protein level. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy is a treatment for multiple myeloma.
+In _%#MM#%_,",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He was diagnosed with IgG kappa myeloma. Initial workup revealed an IgG of 4593, an M protein of 4.7 and a beta 2 microglobulin of 4.7. A bone marrow biopsy at the time of diagnosis revealed 12% plasma cells. He received four cycles of VAD chemotherapy ending in _%#MM#%_ 2003. After his second cycle, his IgG had dropped to 256, beta 2 down to 2.43, and he had resolution of his bone pain. In this sentence, VAD means:","
+V: Vincristine
+A: Adriamycin
+D: Dexamethasone
+The patient was then started on",vincristine adriamycin and dexamethasone,Correct
+VAD,"HISTORY OF PRESENT ILLNESS: Mrs. _%#NAME#%_ is a 35-year-old Caucasian female with a difficult story of severe congestive heart failure status of undetermined etiology, question postpartum versus post mitral valve repair with biventricular failure who was transferred to the University of Minnesota Medical Center, Fairview, on _%#MMDD2007#%_ where she underwent BI VAD placement. This was complicated by respiratory failure presumably due to the congestive heart failure with chronic vent dependence, now status post tracheostomy. In this sentence, VAD means:","
+Ventricular Assist Device.
+BI VAD means:
+Bi-Ventricular Assist Device.
+The patient was",ventricular assist device,Correct
+VAD,"He was treated with the M2 protocol and had a good partial response. His disease progressed in 2000. He was treated with 4 cycles of VAD chemotherapy. Mr. _%#NAME#%_ then underwent an autologous peripheral blood stem cell transplant in 2001 at the University of Wisconsin _%#CITY#%_ with a chemotherapy only preparative regimen. In this sentence, VAD means:","Vincristine, Adriamycin, and Daunorubicin.
+Mr. _%#NAME#%_ was treated",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He was transferred for evaluation for VAD. At this time, his chest pain symptoms seem to be improved and controlled with beta-blocker and ACE inhibitor therapy, as well as oxygen and transfusion to correct his anemia. The patient's BMP on admission was 315, and he remained well compensated throughout his hospital course. Initial VAD evaluation was initiated. Further VAD workup will depend on his overall prognosis given his history of Pancoast tumor. The thoracic surgery service was consulted on this patient. The patient's oncologic records will also be faxed from _%#CITY#%_ _%#CITY#%_ to evaluate for his prognosis. In this sentence, VAD means:","
+A. Vascular access device
+B. Vascular access device
+C. Vascular access device
+D. Vascular",ventricular assist device,Incorrect
+VAD,"X-ray of this area revealed a lytic lesion. Biopsy at that time revealed a plasmacytoma. He was also found to have a serum IgG of 7.8 gm. Bone marrow biopsy revealed 50% plasma cells. The patient received VAD x 4-6 cycles. After the fourth cycle, his total IgG level dropped to 1.1 gm and remained stable after 6 cycles. The plasmacytoma did decrease significantly in size and stabilized after six cycles of VAD. In this sentence, VAD means:","
+VAD is a chemotherapy regimen that includes the drugs vincristine, doxorubicin, and dac",vincristine adriamycin and dexamethasone,Correct
+VAD,"He unfortunately relapsed in 2003 with plasmacytoma on his tongue and GI tract, also with cord compression. He is currently status post XRT and has received one cycle VAD, that is that he received one cycle of vincristine, adriamycin, and dexamethasone. He is now admitted for his second cycle. PHYSICAL EXAM ON DISCHARGE: VITAL SIGNS: Blood pressure 143/78, pulse 78, temperature 97.8, respirations 16, satting 94% on room air. In this sentence, VAD means:","Vincristine, Adriamycin, and Dexamethasone.
+He is currently status post XRT and has received one",vincristine adriamycin and dexamethasone,Correct
+VAD,"The patient was subsequently found to have plasmacytoma in the left iliac region. This was needle biopsied, and shown to be 100% plasma cells. The patient underwent VAD chemotherapy, with quick response in terms of pain. The patient is a non-secretor/minimal secretor. She has a trace lambda light chain expression. In this sentence, VAD means:","Vincristine, Adriamycin, and Daunorubicin.
+The patient was subsequently found to have plasmacyt",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"ADMITTING DIAGNOSIS: Severe heart failure with ischemic and valvular cardiomyopathy DISCHARGE DIAGNOSIS: Severe heart failure with ischemic and valvular cardiomyopathy, status post VAD placement. PROCEDURES: On _%#MMDD2007#%_, the patient underwent a heart catheterization with intraaortic balloon pump on _%#MMDD2007#%_. In this sentence, VAD means:","ventricular assist device.
+The patient was admitted to the hospital with a diagnosis of severe heart failure with ischemic and valvular",vascular access device,Incorrect
+VAD,"I was asked by Dr. _%#NAME#%_ to see Mr. _%#NAME#%_ in consultation for the evaluation and treatment of a loculated right pleural effusion and an intraparenchymal fluid collection. Mr. _%#NAME#%_ is a 67-year-old male with a complex medical history who has recently undergone a left VAD placement and has had multiple pulmonary complications. He initially had a left hemothorax, which I evacuated and now has developed right pleural effusions, a large intraparenchymal air fluid collection, and respiratory failure. In this sentence, VAD means:","
+Ventricular assist device.
+Vascular access device.
+Vascular access device.
+Vascular access device.
+",ventricular assist device,Correct
+VAD,"I think there is no question that given his young age and the family's wishing to move ahead, we should place Levitronix ventricular assist devices in him, and then evaluate his neurological status, renal function and determine whether he could be a transplant candidate or a permanent VAD candidate. We will proceed on an emergent basis immediately. Thank you for asking us to see this patient in consultation . In this sentence, VAD means:","ventricular assist device.
+I think there is no question that given his young age and the family's wishing to move ahead, we",ventricular assist device,Correct
+VAD,"The patient's primary care physician, Dr. _%#NAME#%_ _%#NAME#%_, was consulted, as well as infectious disease here, to get their opinions as to how to manage this bacteremia. The patient adamantly refuses to have the VAD port removed, so the patient was placed on vancomycin IV 1 g b.i.d. set up by home infusion, as well as an IV vancomycin lock for 12 hours on and 12 hours off per day. In this sentence, VAD means:","
+Vascular access device.
+Vancomycin-resistant enterococcus.
+Vancomycin-associated",vascular access device,Correct
+VAD,"2. Hypertension. 3. Chronic renal failure, improved post-chemotherapy. 4. Cough without evidence of respiratory infection. 5. Anemia, associated with myeloma. PLAN: Mr. _%#NAME#%_ will be admitted to Oncology floor and started on chemotherapy with VAD regimen. I will obtain a protein electrophoresis to follow up on his myeloma protein and will start him on IV fluids and monitor electrolytes. In this sentence, VAD means:","1. Vincristine 2. Adriamycin 3. Dacarbazine 4. Vincristine,",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"A 24-hour urine protein electrophoresis, as well as serum electrophoresis and quantitative immunoglobulins are pending. IMPRESSION: 1. Multiple myeloma, status post one cycle of VAD which was well- tolerated. The patient will be re-admitted on _%#MMDD2003#%_ for cycle #2. He did experience some constipation with chemotherapy and we will use Senokot-S on a prophylactic basis. In this sentence, VAD means:","
+A. VAD is the abbreviation for the drug Velcade.
+B. VAD is the abbreviation for the drug Velasone",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He is not to drive for 4 weeks after surgery. Avoid any strenuous activities. At the time of discharge, the patient had no questions about his VAD, felt he was adequately trained in troubleshooting the care and management of issues that might arise while he is at home. He also was informed about signs and symptoms to warrant further followup. In this sentence, VAD means:","
+A. Ventricular assist device
+B. Ventricular assist device
+C. Ventricular assist device
+D. Ventricular",ventricular assist device,Correct
+VAD,"She has 5 siblings who are not HLA compatible. Therefore, she will be receiving tandem autologous transplants. Since her visit with Dr. _%#NAME#%_, Ms. _%#NAME#%_ indicates that she received 2 cycles of VAD chemotherapy ending in _%#MM#%_ 2006, and she had a good response. She was told that her urinary protein decreased to a range of 2000 after a peak of 5000 early in symptoms. In this sentence, VAD means:","
+VAD is a chemotherapy regimen that is used to treat lymphoma.
+VAD is a chemotherapy regimen",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"PROCEDURES: On _%#MMDD2007#%_, the patient underwent the following procedures by Dr. _%#NAME#%_ _%#NAME#%_: 1. Laparoscopic lysis of adhesions. 2. Laparoscopic diaphragm fundoplication. 3. Left VAD. For details regarding these procedures, please refer to Dr. _%#NAME#%_'s dictation located in Allscripts. In this sentence, VAD means:","Vagus nerve stimulation.
+PROCEDURES: On _%#MMDD2007#%_, the",ventricular assist device,Incorrect
+VAD,"He is tolerating a regular diet, voiding, ambulating, stooling and participating in therapy and daily cares as he is able. His discharge creatinine is 1.68, which is at or below his presenting baseline. The flows on his VAD has been stable throughout his hospitalization. The patient has excellent rehabilitation potential at this time. DISCHARGE MEDICATIONS: 1. Amiodarone 200 mg twice daily. 2. Aspirin 81 mg daily. In this sentence, VAD means:",1. Ventricular assist device 2. Vascular access device 3. Vascular access device 4. Vascular,ventricular assist device,Correct
+VAD,"One could argue that the chance of HIT is great enough that a period of anticoagulation with fonduparinux (pentasaccaride) would be reasonable; one might even consider doing that solely on the basis of the past history of thrombosis with previous VAD devices. I do not think we have the evidence in hand that would say such anticoagulation is mandatory, however, so I leave that decision to the physicians directly caring for him. In this sentence, VAD means:","
+ventricular assist device.
+I think the best way to approach this is to consider the risk of thrombosis in the context of",ventricular assist device,Correct
+VAD,"We did keep him one extra day until his potassium had resumed to 3.8, and we will be rechecking it in the clinic tomorrow. GI-wise, he has had a bowel movement. He is 100% ventricularly paced with occasional PVCs. His VAD flows on the day of discharge have been running approximately 4.8. He has a fixed RPM set at 90 to 100 RMPs. His incisions are dry and intact, and his drive line line site is healing appropriately. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist",ventricular assist device,Correct
+VAD,"I was asked by Dr. _%#NAME#%_ _%#NAME#%_ of Cardiac Surgery to see Mr. _%#NAME#%_ in consultation for a possible necrotic lung and intrapulmonary abscess. Mr. _%#NAME#%_ is a gentleman who underwent VAD implantation for heart failure and has done well, but has had persistent intermittent septicemia with enterobacter in the blood. In this sentence, VAD means:","
+Ventricular Assist Device.
+Ventricular Assist Device.
+Ventricular Assist Device.
+Vent",ventricular assist device,Correct
+VAD,"Over the last 24-hours her pressor requirements have slightly improved and she is currently only on 0.2 of epinephrine however if her pressor requirements worsen and her hemodynamics worsen one last resort is to place a right VAD. I have discussed this plan of option with Dr _%#NAME#%_ _%#NAME#%_ who is in agreement with this. I have spent a total of 1 hour with the patient which included reviewing investigations, examined the patient and 20 minutes just spent on coordination of care and discussion with the heart failure service. In this sentence, VAD means:","ventricular assist device.
+The patient is a 65-year-old female who was admitted to the hospital with a diagnosis of",ventricular assist device,Correct
+VAD,"HISTORY: _%#NAME#%_ _%#NAME#%_ is a 64-year-old white male admitted on _%#MM#%_ _%#DD#%_ after presenting with fever, cough and hypoxia to Dr. _%#NAME#%_'s office. He has a history of multiple myeloma, was treated with VAD and ultimately autologous stem cell transplant in _%#MM#%_ of this year. He is now considered to be in remission. As his chest x-ray was relatively clear, thought turned to the possibility of a pulmonary embolus. In this sentence, VAD means:","
+VAD: _%#NAME#%_ _%#NAME#%_ is a 64-year-old white male admitted",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"The patient was having very little ectopy at the time of discharge. Throughout the rest of the hospital stay, the patient was anticoagulated with Coumadin. His VAD teaching was finished and he continued to progress. At the time of discharge, the patient was ambulating, voiding without difficulty, and having bowel movements. In this sentence, VAD means:","
+Ventricular assist device.
+Vascular access device.
+Vascular access device. VAD is an acronym for",ventricular assist device,Correct
+VAD,"We will also begin the patient on a heparin drip today as a low-intensity protocol without any heparin bolus. We will continue with the rehab program and L- VAD teaching for both him and his wife. In this sentence, VAD means:","
+Ventricular Assist Device.
+The patient will be discharged to a skilled nursing facility for further rehabil",ventricular assist device,Correct
+VAD,"These appointments have been made and the patient will be given appropriate information regarding the time and place. DISCHARGE INSTRUCTIONS: 1. Regular diet as tolerated. 2. Call the Transplant Center or VAD coordinator or seek medical advice if there is any complaint of chest pain, shortness of breath, dizziness, or persistent nausea or vomiting. In this sentence, VAD means:",3. VAD means: 4. VAD means: 5. VAD means: 6. VAD means: 7,ventricular assist device,Incorrect
+VAD,"DATE OF DEATH: _%#MMDD2004#%_. This is a 74-year-old male with ischemic cardiomyopathy who under prior rematch was randomized to VAD therapy, which was originally implanted for this patient's disease in _%#MM#%_ of 2001, and was later exchanged in _%#MM#%_ of 2003. The patient was admitted on _%#MMDD2004#%_ to the Cardiology Service with a 10 day history of fatigue, unrecognizable grinding noise in the VAD, and the patient was found to have a mechanically failing left ventricular assist device, although he was stable on pneumatic pump. In this sentence, VAD means:","
+Ventricular assist device
+Ventricular assist device
+Ventricular assist device
+Ventricular assist device
+V",ventricular assist device,Correct
+VAD,"FINAL DIAGNOSES: 1. Multiple myeloma, status post VAD chemotherapy. 2. History of MRSA pneumonia. 3. Clotted PICC line removed during this admission for infection control. DISCHARGE MEDICATIONS: 1. Decadron 40 mg q.d. x4 days, to repeat four days on, four days off, to start three days from now. In this sentence, VAD means:",1. Veno-arterial 2. Venous access device 3. Vascular access device 4. Vascular access,vincristine adriamycin and dexamethasone,Incorrect
+VAD,"4. Mucositis. 5. Neutropenic fevers. HISTORY OF PRESENT ILLNESS: The patient is a 46-year-old female with IgA multiple myeloma diagnosed in _%#MM#%_ 2001 with an IgA spike of 2.7, 5% plasma cells, kappa light chain restricted, normal creatinine and no bone lesions. That is Stage 1A disease. The patient was treated with four cycles of VAD with good response with a decrease in the IgA spike to 1.2 and 2% plasma cells in the bone marrow. The patient's pretransplant workup showed a normal SPEP with normal clonal spike in _%#MM#%_ 2002 and 5% atypical plasma cells in the bone marrow. In this sentence, VAD means:",1. VAD = VAD (VAD) 2. VAD = VAD (VAD) 3. VAD =,vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Please keep saturations above 93% and use nasal cannula oxygen as needed. For her chest, please perform daily dressing changes to VAD drive line per protocol and then for her right lower extremity, please apply Xeroform, Adaptic over top of right foot, use Telfa between toes and saline cream to toes when dry, wrap the right foot with Kerlix and then two 4 x 4s under the foot every day. In this sentence, VAD means:","Vascular Access Device.
+Please keep saturations above 93% and use nasal cannula oxygen as needed. For",ventricular assist device,Incorrect
+VAD,"The patient presented with well- compensated CHF. His outpatient medications remained the same during the course of his hospitalization. His VAD rates will remain the same. DISCHARGE MEDICATIONS: 1. Vancomycin 1 g IV daily times 14 days. 2. Amiodarone 200 mg p.o. q. day. In this sentence, VAD means:","a. ventricular assist device b. ventricular assist device c. ventricular assist device d. ventricular assist device
+The",ventricular assist device,Correct
+VAD,"No laboratories were available today but the CBC performed yesterday on _%#MMDD2004#%_ revealed a normal white blood cell count of 3700, a hemoglobin of 9.4 with an MCV of 96, platelets of 155,000. IMPRESSION: A 72-year-old white male with multiple myeloma, status post his first cycle of VAD systemic chemotherapy. PLAN: 1) Discharge to home today on routine outpatient medications. In this sentence, VAD means:",2) VAD is an abbreviation for: 3) VAD is a treatment for: 4) VAD is a treatment for,vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He had VAD x4 cycles beginning in _%#MM#%_ of 2002, last in _%#MM#%_ of 2003. He was getting monthly Zometa. In _%#MM#%_ 2003 with his last cycle of VAD he developed pneumochysis cornea pneumonia which was diagnosed on bronchial lavage. He had Bactrim which caused nausea and vomiting. He was switched to atovaquone. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, Daunorubicin
+VAD = Vincristine, Adri",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"The patient's BMP on admission was 315, and he remained well compensated throughout his hospital course. Initial VAD evaluation was initiated. Further VAD workup will depend on his overall prognosis given his history of Pancoast tumor. The thoracic surgery service was consulted on this patient. The patient's oncologic records will also be faxed from _%#CITY#%_ _%#CITY#%_ to evaluate for his prognosis. In this sentence, VAD means:","
+A. ventilator-associated pneumonia
+B. ventilator-associated disease
+C. ventilator-associ",ventricular assist device,Incorrect
+VAD,"16. Octreotide infusion. 17. Isordil. 18. ........ 19. Lexapro. 20. Bumex. 21. Bacitracin ointment. 22. TPN. PAST MEDICAL HISTORY: 1. CHF with BI VAD as outlined in HPI. 2. History of SVT. 3. History of severe mitral regurgitation, status post mitral valve repair. In this sentence, VAD means:",1. Ventricular assist device. 2. Vascular access device. 3. Vascular access device. 4.,ventricular assist device,Correct
+VAD,"The patient presented with 4.9 gm of monoclonal protein and a beta-2 microglobulin level of 9.3. She had no bony disease. She received six courses of VAD, which resulted in a drop in her M spike to 2.2 gm, and a drop in her beta-2 microglobulin to 4.2. The patient's other medical problems include adult onset diabetes mellitus, treated with glyburide. In this sentence, VAD means:","
+VAD is a treatment for multiple myeloma.
+VAD is a treatment for vasculitis.
+VAD is a treatment for",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Mr. _%#NAME#%_ _%#NAME#%_ is a very pleasant 46-year-old individual with a diagnosis of Burkitt's non-Hodgkin's lymphoma involving the gastric region. He is on hyper-C VAD chemotherapy. I am asked to see the patient for dialysis of his current CNS status. In reviewing the patient's situation, it does not appear that he has had definite CNS symptoms with the exception, however, of headaches which have been intermittent over this last month or so. In this sentence, VAD means:","
+Vascular access device
+Vascular access device.
+Vascular access device.
+Vascular access device. Vascular",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Mr. _%#NAME#%_ received two cycles of VAD chemotherapy. His interferon was held during that therapy, unfortunately, the chest wall mass has begun to enlarge. The interferon was recently restarted. The VAD was complicated with pneumococcal pneumonia for which he has recovered. He has had a good response to the VAD per the patient's wife. In this sentence, VAD means:","
+VAD = Veno-Arterial Dialysis
+VAD = Vascular Access Device
+VAD = Vascular Access",vascular access device,Incorrect
+VAD,"IMPRESSION: The patient is a 62-year-old male with multiple myeloma, status post third cycle of VAD, in preparation for an autologous bone marrow transplant. The patient did well during this hospitalization for VAD chemotherapy. He finished his chemotherapy on _%#MMDD2003#%_, and was sent home with a prescription for prednisone (see discharge medications). In this sentence, VAD means:","
+VAD = VAD chemotherapy
+VAD = VAD chemotherapy (VAD = VAD chemotherapy)
+V",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He then was treated with amprednisone with restaging in _%#MM2003#%_ showing decreased beta 2 microglobulin and IgG. He subsequently received four cycles of VAD through _%#MM2003#%_, which he tolerated well. A bone marrow biopsy from _%#MMDD2004#%_ showed slightly hypocellular marrow with no evidence of myeloma. In this sentence, VAD means:","
+VAD = VAD
+VAD = VAD
+VAD = VAD
+VAD = VAD
+VAD = VAD",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"His BP is stable with a MAP arounf 65-68 mmHg. His metabolic profile has improved, and his CK levels are considerably decreased. The VAD flows are stable. He follows commands. He continues to be sedated with Propofol. He requires minimal ventilatory support. He is V-paced at a rate of 79 bpm with a large QRS complex. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. Ventricular assist device.
+Ventricular assist device.",ventricular assist device,Correct
+VAD,"Myeloma is an IgG kappa. Bone marrow biopsy at that time showed 30% kappa-restricted plasma cells. She then had 4 cycles of Revlimid and dexamethasone which caused a partial remission, followed by 2 cycles of VAD which ended in _%#MM#%_ 2006. She was referred to the University of Minnesota for evaluation for possible transplant and a tandem autologous transplant course was decided on, on the CT and protocol. In this sentence, VAD means:","Vincristine, Adriamycin, and dexamethasone.
+She had a good response to the first cycle of V",vincristine adriamycin and dexamethasone,Correct
+VAD,"ADMISSION DIAGNOSIS: Diaphragmatic hernia. DISCHARGE DIAGNOSIS: Diaphragmatic hernia status post repair, history of heart transplant. PROCEDURE: Laparoscopic repair of diaphragmatic hernia. HISTORY OF PRESENT ILLNESS: The patient is a 56-year-old male who has had a previous VAD and a heart transplant and subsequent to these procedures developed a hernia through his diaphragm which is a known complication with the VAD procedure. In this sentence, VAD means:",VAD is an acronym for ventricular assist device. The patient was seen in the office and was found to have a hernia,ventricular assist device,Correct
+VAD,"He had an increase in his paraprotein to approximately 4 grams. He was anemic. He had normal creatinine and calcium. His pain required narcotics. Mr. _%#NAME#%_ was treated with VAD chemotherapy. He received four cycles, ending in _%#MM2003#%_. After two cycles, he was referred to the Fairview-University Medical Center where he saw Dr. _%#NAME#%_ _%#NAME#%_ on _%#MMDD2002#%_. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy is a treatment for multiple myeloma.
+VAD chemotherapy is a treatment",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"On _%#MM#%_ _%#DD#%_, 2005, the patient was found to have slight serous drainage around his drive line from his VAD. The dressing around the drive line is now being changed 3 to 4 times a day to assess the fluid volume and character. In this sentence, VAD means:","
+ventricular assist device.
+ventricular assist device.
+ventricular assist device.
+ventricular assist device.
+The",ventricular assist device,Correct
+VAD,"A bone marrow biopsy revealed 50% plasma cells. Mrs. _%#NAME#%_ underwent a vertebroplasty of L5 and then received four cycles of VAD chemotherapy, ending in _%#MM#%_ 2003. She has also received monthly Zometa. Chemotherapy was complicated with nausea and vomiting. Creatinine has returned to normal. By patient report, there has not been a followup bone marrow biopsy or urine protein evaluation until this week, while she is undergoing a bone marrow transplant workup. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy, ending in 2003
+VAD chemotherapy, ending in ",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"She is quite debilitated. HEAD AND NECK: No scleral icterus noted. LUNGS: Crackles bilaterally. HEART: Tachycardia. ABDOMEN: The patient does have the BI VAD through the abdomen. It is soft with the presence of BI VAD. EXTREMITIES: There is some 1-2+ lower extremity edema. In this sentence, VAD means:","Venous Access Device.
+The patient is a 60-year-old male with a history of hypertension, hyperlipidem",ventricular assist device,Incorrect
+VAD,"He was transferred to University of Minnesota Medical Center, Fairview, on _%#MM#%_ _%#DD#%_, 2006, after spending 1 month in the intensive care unit of an outside facility. He was transferred for potential VAD workup and for possible transplantation. However, the patient was not a good transplant candidate given his poor lack of social support. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. Ventricular assist device.
+Ventricular assist device.",ventricular assist device,Correct
+VAD,"6. End stage renal failure secondary to congenital urologic disease. PROCEDURES: Hemodialysis. VAD insertion. _%#NAME#%_ _%#NAME#%_ is a 29-year-old chronic dialysis patient was transferred from Fairview Ridges Hospital for placement of a dialysis access. In this sentence, VAD means:",_%#NAME#%_ _%#NAME#%_ is a 29-year-old chronic dialysis patient was,vascular access device,Incorrect
+VAD,"Upon arriving to the surgical ward, the patient continued to have reimplantation as well as education on the device's working. The patient continued to improve clinically each day and upon discharge, the patient was ambulating freely tolerating diet and was well versed with the operation and function of the VAD device and was given instruction on proper wound care and management. Follow-up appointments were scheduled with the patient including Coumadin clinic as well as follow up with the heart failure and surgical services. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist",vascular access device,Incorrect
+VAD,"1. Decadron taper as follows: Decadron 6 mg p.o. q.i.d. continuing through _%#MM#%_ _%#DD#%_, 2007, then decrease to Decadron 6 mg p.o. t.i.d. through _%#MM#%_ _%#DD#%_, 2007, and then decrease the Decadron 6 mg p.o. b.i.d. indefinitely until seen by Dr. _%#NAME#%_. 2. Senokot S 2 tablets p.o. daily, hold for loose stools. 3. Lidocaine 1% for VAD protocol p.r.n. when accessing port. 4. Dulcolax suppository 10 mg per rectum q. 48 hours p.r.n. constipation. 5. Protonix 40 mg p.o. daily. 6. MiraLax 17 g p.o. daily in 8 ounces of fluid. In this sentence, VAD means:",7. Vascular access device. 8. Vascular access device. 9. Vascular access device. 10,vascular access device,Correct
+VAD,"PHYSICAL EXAMINATION: GENERAL: 70-year-old woman who is unconscious (sedated) on a ventilator in the ICU. VITAL SIGNS: Blood pressure 114/40 with vasopressin, norepinephrine, epinephrine and the VAD device. HEENT: There is no obvious scleral icterus. Pupils are 3 mm and slow to react. NECK: No obvious JVD, difficult to assess. LUNGS: Few rhonchi bilaterally. In this sentence, VAD means:","
+A. Ventricular assist device
+B. Ventricular assist device
+C. Ventricular assist device
+D. Ventricular",ventricular assist device,Correct
+VAD,"Due to the patient's comorbidities including diabetes, he was considered not an excellent transplant candidate, but a very good candidate for VAD as destination therapy. This workup was initiated. Bilateral carotid ultrasound and screening labs were obtained. Cardiopulmonary stress testing and neuropsychiatric evaluation are pending. The patient received some VAD education. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. The patient received some VAD education.
+Ventricular assist",ventricular assist device,Correct
+VAD,"His BP is stable and has required NTG for better control. His metabolic profile has improved, and his CK levels are considerably decreased. The VAD flows are stable. Per nursing report, he appears to follow commands. This morning he is sedated with Propofol. A/P: 1. S/p cardiac arrest In this sentence, VAD means:","Ventricular Assist Device.
+A/P: 2. S/p cardiac arrest In this sentence, VAD means: Vent",ventricular assist device,Correct
+VAD,"Mr. _%#NAME#%_ is a 74-year-old gentleman status post HeartMate XV L- VAD. He is doing well. He is tolerating his current rehab therapy. He is also started a regular diet. MEDICATIONS: 1. Aspirin. In this sentence, VAD means:",2. Heparin. 3. Coumadin. 4. Warfarin. 5. Plavix. 6,ventricular assist device,Incorrect
+VAD,"1. Multiple myeloma which was diagnosed in _%#MM#%_ 2001, with an SPEP revealing an M-spike and a bone marrow biopsy which revealed hypercellular marrow with 70% to 90% plasma cells. He has undergone two cycles of VAD chemotherapy, with the last being _%#MM#%_ _%#DD#%_, 2002, to _%#MM#%_ _%#DD#%_, 2002. He is followed by Dr. _%#NAME#%_ as an outpatient and the plan is for him to possibly undergo bone marrow transplant in the future. In this sentence, VAD means:","
+2. The patient has been diagnosed with multiple myeloma, which is a malignancy of the plasma cells. The patient has",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"In _%#MM#%_, he was started on VAD chemotherapy since he had achieved maximum benefit from thalidomide and dexamethasone. He received a total of 3 cycles of VAD chemotherapy which was effective at reducing his urine protein level. Chemotherapy was complicated with gastrointestinal discomfort and peripheral neuropathy. He is now ready to proceed to an autologous peripheral blood stem cell transplant. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy was started
+VAD chemotherapy was started in
+VAD chemotherapy was",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"I also briefly discussed possible need for left ventricular assist device (VAD) if his pulmonary artery pressures remain high. I discussed risks and benefits of VAD implantation, including the risk of death, bleeding, stroke wound infection, renal failure. I also discussed that the LVAD will be used as a bridge to transplantation. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device (VAD) is a mechanical pump that is implanted in the",ventricular assist device,Correct
+VAD,"This is going to be per her VAD coordinator, who was going to call her at home, this message was relayed to her. The VAD coordinator is _____. /> In this sentence, VAD means:","
+A. Vascular Access Device
+B. Vascular Access Device
+C. Vascular Access Device
+D. Vascular",ventricular assist device,Incorrect
+VAD,"Cardiac Function: We performed serial ECHO studies and found no significant changes of bothe LV and RV function. The LVEF is about 2o% on VAD support. A coronary artery angiogram was performed which showed patent coronary artery. Hematology: _%#NAME#%_ had a history of HIT. She also has a PRA of over 90%. In this sentence, VAD means:","______________________________________________________________________________
+Cardiac Function: We performed serial ECHO studies and found no significant changes of bothe LV",ventricular assist device,Incorrect
+VAD,"A bone marrow biopsy that was performed revealed 50% plasma cells, and a diagnosis of myeloma was made. She proceeded to receive chemotherapy with 4 cycles VAD which was completely in _%#MM#%_ of 2003. She began her chemotherapy priming in early _%#MM#%_, and she was admitted on _%#MM#%_ _%#DD#%_, 2003, for autologous peripheral stem cell transplantation. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, and Daunorubicin
+VAD = Vincristine,",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"His admission lab work was significant for an ionized calcium of 6.6 and creatinine of 2.41. HOSPITAL COURSE: PROBLEM #1: Multiple myeloma. Given his relapsed disease, we opted to start him on his first cycle of VAD (vincristine, adriamycin and dexamethasone). Prior to the initiation of chemotherapy, he had a MUGA, which showed a left ventricular ejection fraction of 59.9%. He tolerated the chemotherapy well. In this sentence, VAD means:","vincristine, adriamycin and dexamethasone.
+PROBLEM #2: He was admitted to",vincristine adriamycin and dexamethasone,Correct
+VAD,"A chest x-ray was performed as well, which showed no acute airspace disease. She had her PICC line discontinued. She does have VAD port in her right upper chest, through which she can have further treatment if needed. At the present time the patient states that she is feeling fine and once again stated she wants to go home. In this sentence, VAD means:","
+Vascular access device.
+Vascular access device. Vascular access device (VAD) is a medical device that provides a",vascular access device,Correct
+VAD,"He also had herpes simplex of his lower lip which was treated adequately. His response to two cycles of VAD was supplemented by a beta-2 microglobulin that went down from 1.75 to less than 0.22 and an IgG level that went down from 4.4-g to 1.1-g which is normal. In this sentence, VAD means:","
+Vitamin A, D, and E
+Vitamin A, D, and E, and Beta-2 microglobulin",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Bone marrow biopsy performed and showed an aspirate with 64% plasma cells and nearly 100% plasma cell bone marrow biopsy. VAD chosen to preserve option of BMT at later time, without apparent complications. 2. Hyperviscosity syndrome. Patient developed chest pain on the night of admission, viscosity index was elevated. In this sentence, VAD means:",1. Viscosity-adjusted dose. 2. Viscosity-adjusted dose. 3. Vis,vascular access device,Incorrect
+VAD,"Mr. _%#NAME#%_ was initially observed, but his IgG increased to approximately 7500 and his hemoglobin dropped to 10.7. He then received three cycles of VAD chemotherapy. Follow up evaluation of IgG was 4000. In _%#MM#%_ of 2002 Mr. _%#NAME#%_ was referred to Fairview-University Medical Center to discuss treatment options. In this sentence, VAD means:","
+VAD chemotherapy
+VAD chemotherapy is a treatment for acute leukemia.
+In this sentence, VAD means",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"HEENT: pupils equal, round, react to light and accommodation; extraocular muscles were intact; anicteric sclerae. NECK: supple, non-tender. Bruits were not auscultated. LUNGS: clear to auscultation bilaterally. HEART: regular rate and rhythm with VAD sounds. ABDOMEN: soft, non-tender, non-distended, no masses, no hepatosplenomegaly. EXTREMITIES: No cyanosis, clubbing, or edema. Extremities had 1+ bilateral edema. In this sentence, VAD means:","Venous Aortic Doppler.
+MUSCLES: Tone was 4/5 bilaterally. Deep tendon ref",ventricular assist device,Incorrect
+VAD,"HISTORY/HOSPITAL COURSE: _%#NAME#%_ _%#NAME#%_ is a very pleasant 48-year-old woman with multiple myeloma. She has had multiple myeloma since _%#MM#%_ 1999. She has undergone chemotherapy with VAD followed by stem cell transplantation in _%#MM#%_ 2000. She has since relapsed and has required additional treatment with thalidomide, Velcade, Melphalan, and had an autotransplantation as well as another bone marrow transplantation with a matched donor. In this sentence, VAD means:",_%#VAD#%_ _%#VAD#%_ _%#VAD#%_ _%#VAD#,vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He was evaluated here for an autotransplant in _%#MM2003#%_, but was found to have transformed to a plasma cell leukemia; therefore, the transplant was delayed and since then, he has received VAD x2, and it is unclear if he has responded yet. This will be determined this week with marrows and scans. His sister is an HLA- match. In the interval since we last saw him, there are no new medical problems. In this sentence, VAD means:","
+VAD = Veno-Ascites Drainage
+VAD = Veno-Ascites Drainage.
+VAD",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Given this, the patient received the melphalan/prednisone chemotherapy in _%#MM#%_, but had disease progression through treatment at the end of two cycles. He was admitted for his first cycle of chemotherapy with VAD. REVIEW OF SYSTEMS: The review of systems is significant for a history of easy fatigability, decreased appetite, and a weight loss of about 5-10 pounds. In this sentence, VAD means:","
+The patient was admitted for his first cycle of chemotherapy with VAD.
+The patient was admitted for his first cycle of chemotherapy",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"BRIEF HISTORY OF PRESENT ILLNESS: The patient is a 77-year- old female with a history of multiple myeloma diagnosed in 2003, initially presenting with a hyperviscosity. The multiple myeloma was found to be an IgG kappa and required emergent plasmapheresis. Initially, this was treated with VAD followed by 4 cycles of melphalan and prednisone. Initial hospital course was complicated by diverticulitis. In the spring of 2004, the melphalan and prednisone were held due to leukopenia, treatment was resumed in _%#MM#%_ 2004 until _%#MM#%_ 2004. In this sentence, VAD means:","_%#MM#%_ 2004. In this sentence, MM means: _%#MM#%_ 20",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"We plan to continue with Bumex today. 3. Neurological: The patient remains intubated and sedated and at least for the next 24 hours we do not plan to assess his neurological function. 4. Hepatic: His liver enzymes are resolving, which is suggestive of hepatic recovery. 5. Hematological: Because of excellent VAD flows, we will hold heparin for another 24 hours. We will check ACT and if it is less than 160, we will start him on low dose heparin. In this sentence, VAD means:","veno-arterial extracorporeal membrane oxygenation.
+The patient is still intubated and sedated. He is",ventricular assist device,Incorrect
+VAD,"This has led to a sense of needing to vomit and vomiting, and ungulates, but does occur with any type of eating. Radiographic evaluation here has shown that he has a left diaphragmatic hernia which is related to the previous hole in the diaphragm for the VAD procedure. I spent a total of 45 minutes in counseling and coordination and care reviewing his history and his radiographic evaluations. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist device.
+Ventricular assist",ventricular assist device,Correct
+VAD,"There is no bleeding from his nose, lips. There is obvious blood in his chest tube and Foley catheter. No bleeding from IV sites. LUNGS: Clear. CARDIAC: Mechanical sound of the VAD. EXTREMITIES: There is no discoloration, whiteness, or tenderness of the fingers or toes. No sign of any ischemic skin anywhere. LABORATORY DATA: White count 4700, platelets 76,000, hemoglobin 9.5, hematocrit 27.1, INR 1.46, PTT 67. In this sentence, VAD means:","ventricular assist device.
+There is no bleeding from his nose, lips. There is obvious blood in his chest tube and F",ventricular assist device,Correct
+VAD,"2. Possible sepsis. 3. Fever and neutropenia. DISCHARGE DIAGNOSES: 1. Gamma-delta T-cell lymphoma, recurrent after bone marrow transplant. 2. Coag-negative Staph sepsis due to infected VAD. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 12-year-old Caucasian male with hepatosplenic gamma-delta T-cell non-Hodgkin's lymphoma which was treated with bone marrow transplant on _%#MM#%_ _%#DD#%_, 2006, at Memorial Sloan-Kettering Cancer Center in _%#CITY#%_ _%#CITY#%_. In this sentence, VAD means:",1. Vascular access device. 2. Venous access device. 3. Vascular access device. 4. Ven,vascular access device,Correct
+VAD,"He had 2 additional cycles of melphalan and prednisone, with only limited response. Currently, he is admitted for cycle #2 of VAD chemotherapy. He was noted to have a good response with a previous dose that was given between _%#MMDD2002#%_ and _%#MMDD2002#%_. In this sentence, VAD means:","Vincristine, Adriamycin, and Daunorubicin.
+The patient was admitted to the hospital for a second cycle",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Electrolytes within normal limits. Creatinine 1.1, which is decreased. BUN 37. ASSESSMENT/PLAN: 58-year-old woman, status post DeBakey L- VAD doing better. She has decreased the amount of lower GI bleeding. Hemoglobin has also remained stable over the last 24 hours. Her heparin is on hold, as we are awaiting upper GI endoscopy by the GI service. In this sentence, VAD means:","
+Ventricular assist device.
+Vascular access device.
+Vascular access device.
+Vascular access device. V",ventricular assist device,Correct
+VAD,"He had a serum protein electrophoresis with a protein of 10.3. Bone survey was negative. Bone biopsy was 50% infiltrated plasma cells. He was given VBMCP x 1 and Zometa followed by VAD x 5. He had chemotherapy priming on _%#MMDD2003#%_ with Cytoxan, mitoxantrone, and dexamethasone. PAST MEDICAL HISTORY: 1. Childhood asthma, resolved. 2. Sleep apnea with CPAP. In this sentence, VAD means:",A. VAD is a drug that is used to treat bone metastases. B. VAD is a drug that is used to treat,vincristine adriamycin and dexamethasone,Incorrect
+VAD,"HISTORY: This patient is a 61-year-old female with multiple myeloma who had VAD treatment a month ago and admitted here for another course of VAD. She has done well and being discharged today to follow up as an outpatient for additional treatments. In this sentence, VAD means:","
+VAD = Veno-Arterial Dialysis
+VAD is a treatment for patients with end-stage renal disease. It",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Labs at that time included total IgA of 2.02 g and beta microglobulin of 3.3. Her bone marrow at diagnosis showed 20 to 30% plasma cells with complex stereotyping. She had loss of chromosome #4, 8, 10, 13, 15 and .... ........ .........?? At that time she received VAD therapy with a side effect of lower extremity neuropathy. The patient then had delay in treatment because of insurance issues, and was found to have progressed. In this sentence, VAD means:","
+VAD therapy
+VAD treatment
+VAD treatment was given
+VAD treatment was given
+VAD treatment was given to her
+",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"She also required fasciotomy for the right upper extremity for compartment syndrome. Currently, she needs dialysis for her renal insufficiency. She underwent VAD explant on _%#MMDD2006#%_ for her cardiac support and a skin graft for her right arm fasciotomy. Her hospital course has been significant for mental status changes, including confusion and agitation, and she has required the need of a sitter until today. In this sentence, VAD means:","
+Ventricular assist device.
+Ventricular assist device. Ventricular assist device. Ventricular assist device. Ventric",ventricular assist device,Correct
+VAD,"4. Celexa 5. Synthroid 6. Nexium 7. Torsemide 8. Vitamins 9. Potassium chloride supplement HOSPITAL COURSE: PROBLEM #1: Status post orthotopic heart transplant. Status post explantation of VAD and AICD. The patient did exceptionally well postoperatively. He was randomized to the Fuji (?) study and also CellCept and cyclosporin. In this sentence, VAD means:",1. Ventricular assist device 2. Vascular access device 3. Vascular access device 4. Ventricular,ventricular assist device,Correct
+VAD,"INR 1.74. Electrolytes within normal limits. Creatinine 0.8. ASSESSMENT AND PLAN: The patient is a 55-year-old female, status post Heart Mate II VAD, is doing well on the floor. We will increase her Coumadin to maintain a therapeutic INR between 2 to 3. We will also remove her chest tube that was used to drain a left pleural effusion. In this sentence, VAD means:","Ventricular Assist Device.
+The patient is a 55-year-old female, status post Heart Mate II VAD, is",ventricular assist device,Correct
+VAD,"LDH 627. ALP normal at 65. ALK and AST normal. Total bili .5. HOSPITAL COURSE: 1. Relapsed IgG multiple myeloma. Between _%#MMDD2002#%_ and _%#MMDD2002#%_, patient received a third cycle of VAD. Patient received vincristine .4 mg per day by continuous IV infusion q day, days #1 through day #4 to a total cycle dose of 1.6 mg. In this sentence, VAD means:","
+A. VAD is the abbreviation for vinblastine, doxorubicin, and dacarbazine.
+B",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"Despite her impulsivity, the patient is an appropriate candidate for discharge, as she has been able to tolerate all of her Coumadin and VAD teaching. She has undergone the appropriate VAD education, has taken a test and passed it without complications. Prior to discharge, the patient has been home on 2 passes, first for 4 hours and the second for 8 hours, which she tolerated well. In this sentence, VAD means:","
+Ventricular assist device.
+Vascular access device.
+Vascular access device. VAD is an abbreviation for v",ventricular assist device,Correct
+VAD,"Of note, the patient has history of multiple myeloma. He was diagnosed in _%#MM2003#%_, and he has subsequently undergone four cycles of VAD chemotherapy, and is being prepped for an autotransplantation at this time. He had been admitted to the hospital on _%#MMDD2003#%_ for priming at which time he received Cytoxan, mesna, mitoxantrone, and dexamethasone. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, and dexamethasone
+The patient has been admitted to the hospital",vincristine adriamycin and dexamethasone,Correct
+VAD,"A PET scan showed disease in the porta hepatis and celiac nodes, as well as liver. She has been receiving chemotherapy, first with VAD and more recently with thalidomide, with excellent response with shrinkage of this liver mass. She is referred now for discussion regarding consolidative radiotherapy to the initial sites of disease in preparation for an autologous and allogeneic tandem transplant. In this sentence, VAD means:","
+VAD = Vincristine, Adriamycin, and Daunorubicin
+VAD is a chemotherapy reg",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"1. The patient has a known diagnosis of multiple myeloma. Again she had recent evidence of disease progression and was therefore started on systemic chemotherapy receiving VAD chemotherapy. She has now completed three cycles and is being admitted for cycle #4. We will continue to follow her clinical status as well as her serum protein electrophoresis to evaluate her overall response. In this sentence, VAD means:","
+a. VAD chemotherapy
+b. VAD chemotherapy and radiation
+c. VAD chemotherapy and radiation and surg",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"The patient had increased beta 2 microglobulin. A bone survey revealed diffuse lytic lesions throughout, especially the skull and pelvis. The patient received three cycles of VAD with immediate relief of the pain in the left hip and the leg area, however she continued to have right groin pain, as well as right leg pain which required a fentanyl patch of 25 mcg with some break-through pain medication. In this sentence, VAD means:","
+A. Vincristine, Adriamycin, and Daunorubicin
+B. Vincristine, Adriam",vincristine adriamycin and dexamethasone,Incorrect
+VAD,"He has issues of secondary pulmonary hypertension and those became much less in the immediate postoperative period after placement of the VAD. He was started on remodulin therapy during this time period as well, very slowly turned around and was extubated and improved to the point where he will be transferred to the floor as he stabilized in rehab nicely and once all the pieces were in place, he was discharged home with his family after all the instruction had been carried out. In this sentence, VAD means:","ventricular assist device.
+The patient was a 62-year-old male with a history of hypertension, hyperlipide",vascular access device,Incorrect
+VAD,"A lymph node biopsy revealed nodular sclerosing Hodgkin's disease. A CT scan revealed large mediastinal mass without disease below the diaphragm. The bone marrow pathology was negative at that time. He received VAD x 4 cycles, followed by mediastinal radiation through _%#MM1996#%_. He did well for a year, and then presented with right axillary node enlargement. In this sentence, VAD means:","
+Vinblastine, Adriamycin, and Dacarbazine
+Vinblastine, Adriamycin, and D",vincristine adriamycin and dexamethasone,Incorrect

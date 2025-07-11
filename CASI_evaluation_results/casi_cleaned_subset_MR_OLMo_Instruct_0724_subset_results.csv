@@ -1,0 +1,553 @@
+sf,input_text,generated_output,ground_truth,judgement
+MR,"SUMMARY: We have a woman who may have had a TIA or seizure last night causing decreased level of consciousness. We will get an MRI of her brain and an MR angiogram of the circle of Willis. Will check an EEG. We will follow up with her after she has had a chance to have these tests performed. In this sentence, MR means:","
+
+* A magnetic resonance imaging machine
+* Magnetic resonance angiography
+* Magnetic resonance spectroscopy
+
+The answer is: A magnetic resonance imaging machine and",magnetic resonance,Incorrect
+MR,"She also had bilateral carotid Dopplers which showed less than 50% diameter stenosis of both internal carotid arteries and an echocardiogram done during this admission was also within normal limits with a normal ejection fraction of 60-65%, trace to mild AI with minimally sclerotic valves, trace MR, trace TR and trace PR. No clots were noted within the atrial chamber. The right ventricular systolic pressure was slightly elevated consistent with mild pulmonary hypertension. In this sentence, MR means:"," Mitral Regurgitation, TR means: Tricuspid Regurgitation, PR means: Pulmonary Venous Pressure, AI means: At",mitral regurgitation,Correct
+MR,"He was discharged with the following impressions. IMPRESSION: 1. Progressive left heart failure improved within 48 hours. 2. Underlying ischemic cardiomyopathy. 3. No evidence of myocardial infarction. 4. LVEF around 30%. 5. Moderate MR. 6. Moderate TR with mild pulmonary hypertension. 7. Orthostatic hypotension. Complex combination of deconditioning, diminished LV function and heart failure - vasodilator therapy. In this sentence, MR means:"," Moderate Mitral Regurgitation.
+
+Answer: The patient's impression included Moderate Mitral Regurgitation (MR). This is a",mitral regurgitation,Correct
+MR,"An MRI scan of the head done _%#MMDD2004#%_ revealed an old right frontal cerebrovascular infarct with encephalomalacia and there was significant high signal changes in both hemispheres. MR angiogram was negative for any significant carotid, vertebral, or basilar artery stenosis. Glucose 118 and creatinine 1.63. IMPRESSION: 1. Syncopal episode yesterday. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Magnetic Resonance Imaging
+* Magnetic Resonance Spectroscopy
+* Magnetic Resonance Angiography
+
+",magnetic resonance,Correct
+MR,"PAST MEDICAL HISTORY: 1. Hyperlipidemia with hypertriglyceridemia. 2. Hypertension 3. atrial fibrillation and flutter with previous cardioversion as above. 4. Mitral valve prolapse with MR. 5. Cataract surgery SOCIAL HISTORY: She lives alone but her daughter is here with here. In this sentence, MR means:","
+
+1. Mitral regurgitation (MR)
+2. Hypertension
+3. Atrial fibrillation and flutter with previous cardio",mitral regurgitation,Correct
+MR,"He was seen by orthopedics and they did an open reduction and internal fixation and casted him and he is now nonweightbearing for a while. He was also seen by Dr. _%#NAME#%_ _%#NAME#%_ from neurology for consultation regarding the radiculopathy. Of note, he had an MR scan to clear him of any disc, metastases or osteomyelitis or other disc space- occupying lesions before this. She agreed that this was a motor involvement with zoster and agreed with steroids. In this sentence, MR means:","
+
+Answer: Magnetic Resonance Imaging
+
+
+Question: Context: 'OK, I understand. I will make sure to document the conversation with Dr",magnetic resonance,Correct
+MR,"She obviously has respiratory troubles. She has been coughing somewhat. She has chronically had severe contractures of her musculature and severe MR complicating assessment of her neurological and cognitive states since birth. No known abnormalities from ER evaluation of fluids and metabolites besides glucose metabolism and acid base status. In this sentence, MR means:","
+
+* Magnetic Resonance Imaging
+
+The child has had MR imaging of her brain, which has shown severe MR. The MR imaging has shown",mental retardation,Incorrect
+MR,"I am going to ask in he morning to have Women's Imaging specialist review her _%#MM#%_ pelvic CT. I think it might be reasonable to consider a pelvic MR scan to clarify if she still has extensive clot in pelvic veins, which would be the likely source of her embolisms. In this sentence, MR means:","
+
+* Magnetic Resonance Imaging
+
+The sentence is:
+
+""I am going to ask in the morning to have Women's Imaging specialist",magnetic resonance,Correct
+MR,"Subsequent MRA of the brain shows large nonhemorrhagic right middle cerebral artery territory infarct, cerebral atrophy, and old right cerebellar infarct. MR angiogram of the neck. Chest x-ray shows infiltrate in the mid and lower lung fields on the left with leftward shift mediastinum. In this sentence, MR means:","
+
+Answer: magnetic resonance
+
+
+Question: The patient is a 60-year-old man who presented with a 2-week history of fever",magnetic resonance,Correct
+MR,"Lungs are clear. 2. Transthoracic echocardiogram done on _%#MMDD2007#%_, shows an LV function of 20%, severely reduced. LV is mildly dilated. Mild aortic root dilatation. Trace AR. Moderate-to-severe MR. RV systolic function is mildly reduced. Severe left atrial enlargement. Right atrium moderate-to-severely dilated. RV systolic pressure of 23 plus right atrial pressure. In this sentence, MR means:","
+
+Answer: Mitral Regurgitation
+
+
+Question: Paragraph- Sent 1: The National Security Act of 1947 split the CIA's parent",mitral regurgitation,Correct
+MR,"FINAL DISCHARGE DIAGNOSES: 1. Two small strokes in right cerebellum, one measuring 1.5 cm and the other measuring 8.0 mm. A. MR angiogram shows short segment high-grade stenosis over a 7 mm length with maximum stenosis in the 80% range. All other blood vessels in the circle of Willis and in the extracranial circulation were normal on MRA scanning. In this sentence, MR means:","
+
+(a) Magnetic resonance angiography
+(b) Magnetic resonance imaging
+(c) Magnetic resonance spectroscopy
+(d) Magnetic resonance imaging and",magnetic resonance,Correct
+MR,"_%#NAME#%_'s cardiac ECHO during this hospital course showed moderate LV dilatations, severe decreased LV function with an ejection fraction of 25%, severe left atrial enlargement, severe mitral regurg, trace aortic regurg, mild right ventricular dilatation, mildly decreased right ventricular function, moderate right atrial dilation, severe tricuspid regurg, right ventricular systolic pressure moderately increased at 46 mmHg, small pericardial effusion compared to the previous study of _%#MM#%_ 2001, the right ventricular size is increased, function is decreased. MR on TR have worsened. We should consider repeating this ECHO after about 6-9 months. Creatinine was 1.42 on the day of discharge. Appropriate nutrition was strongly advised for the patient. In this sentence, MR means:","
+
+* Mitral regurgitation
+
+In the sentence:
+
+* The patient's _%#MM#%_ was _%",mitral regurgitation,Correct
+MR,"Further stroke work-up was done including carotid ultrasound which showed minimal plaque disease at both carotid bifurcations. She also underwent an echocardiogram which showed left ventricular systolic function which was normal. She had mild MR and mild TR. She had some early diastolic dysfunction as well as biatrial enlargement. The patient was seen by physical therapy and had slow improvement and strength in her right lower extremity. In this sentence, MR means:","
+
+Answer: Mitral regurgitation
+
+
+Question: Context: The patient is a 70-year-old male who presented to the emergency",mitral regurgitation,Correct
+MR,"2. He was followed up with cardiology as per arranged. His last echo had been on _%#MMDD2007#%_ and showed mild AI and mild MR. It has been a pleasure to be involved in the care of this patient. In this sentence, MR means:","
+
+Answer: Mitral Regurgitation
+
+
+Question: A patient with a history of hypertension and hyperlipidemia presented with a 2-month history",mitral regurgitation,Correct
+MR,"On the time of stay, a CT scan of the head was done, and it was not suggestive of a hemorrhagic stroke. An MRA and MRI were done. The impression on the MRA is moderate-sized area of recent infarction in inferior-posterior left occipital lobe and a small second area of recent infarct in the anteromedial portion of the left occipital lobe; high-grade short-segment stenosis, left posterior cerebral artery P1 segment; and the last one is marginal quality of MR angiogram of the neck vessels due to the patient motion but no evidence for high-grade stenosis of either carotid bifurcation. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Magnetic Resonance Angiography
+* Magnetic Resonance Imaging
+
+The answer is: Magnetic Resonance Imaging",magnetic resonance,Correct
+MR,"OPERATIONS/PROCEDURES PERFORMED: 1. Transthoracic echo was performed on _%#MM#%_ _%#DD#%_, 2005, which showed severely decreased LV function with visually estimated EF of 10%. Severe LV dilation. Severe MR. RV systolic pressure was 41 above right atrial pressure. Severe TR. Moderate pulmonary regurgitation. Small pericardial effusion. 2. Right heart catheterization performed on the _%#MM#%_ _%#DD#%_, 2005, showed elevated RA, RV, PA, and pulmonary capillary wedge pressure. In this sentence, MR means:","
+
+
+* Mitral regurgitation
+* Myocardial rupture
+* Mitral stenosis
+* Myocardial infarction
+* Mitral insufficiency
+
+",mitral regurgitation,Correct
+MR,"2. Brain MRI done _%#MMDD2007#%_. Formal reading is pending. Preliminary review by me revealed small T2 white matter hyperintensities, but no diffusion abnormality and no abnormality by MR angiography of the carotid, vertebral, or Circle of Willis vessels. 3. Transthoracic echocardiogram performed. Results are pending. 43. Chest x-ray on _%#MMDD2007#%_: Negative. In this sentence, MR means:", 1. Magnetic Resonance 2. Magnetic Resonance Imaging 3. Magnetic Resonance Angiography 44. The patient was started on _%#M,magnetic resonance,Correct
+MR,"All of these are small. The lesions are present not only in the watershed areas, but within the distributions of the major arteries. Cervical and intracranial MR angiography is unremarkable. The lesions are most suggestive of an embolic process. In this sentence, MR means:"," Magnetic Resonance, and angiography is a medical imaging technique used to visualize blood vessels.
+
+A: The sentence you've provided is a medical report",magnetic resonance,Correct
+MR,"Findings demonstrates a previous ASD which had been repaired. Status post VSD repair. There is a repair of the left cleft of the mitral valve. There is no residual shunt appreciated. There is moderate MR with mild MS. The mean gradient across the mitral valve is 4 mm of mercury. RV systolic pressures estimated at 25 plus RA. There is no thrombus appreciated. In this sentence, MR means:","
+
+* Mitral Regurgitation (MR)
+
+* Mitral Stenosis (MS)
+
+* Mean gradient across the mitral",mitral regurgitation,Correct
+MR,"The study shows areas of restricted diffusion in the watershed zone between the superficial distributions of the left middle anterior, and posterior cerebral arteries. MR angiogram demonstrated a highly stenotic or occluded left internal carotid artery as well as irregular narrowing of the right internal carotid artery at the origin. In this sentence, MR means:","
+
+* Magnetic Resonance
+
+The study shows that there are areas of restricted diffusion in the watershed zone between the superficial distributions of the left middle",magnetic resonance,Correct
+MR,"TSH was borderline low. Free T4 and Free T3's are pending at the time of dictation. The patient underwent a cardiac echo which showed a mild sclerotic aortic valve and borderline LVH and trace MR. This was otherwise unremarkable with an ejection fraction of 55-60%. No shunts or clots were seen. The patient was initially rate controlled with Cardizem drip and was given digoxin 0.5 mg. In this sentence, MR means:","
+
+* Mitral regurgitation (MR)
+
+The patient was initially rate controlled with Cardizem drip and was given digoxin",mitral regurgitation,Correct
+MR,"IMPRESSION/RECOMMENDATIONS: The patient is a pleasant 44-year-old lady who presented with decreased exercise tolerance, along with palpitations and symptoms of thyrotoxicosis. She is noted to have atrial fibrillation with a rapid ventricular response. The patient does have severe valvular disease including severe MR and TR with subvalvular restriction likely from rheumatic valvular disease. It is likely the atrial fibrillation is from the MR and thyrotoxicosis and appeared to be chronic. In this sentence, MR means:","
+
+* Mitral Regurgitation (MR)
+
+IMPRESSION/RECOMMENDATIONS: The patient is a pleasant 44-year",mitral regurgitation,Correct
+MR,"HOSPITAL COURSE: The patient's laboratory studies revealed no evidence of a myocardial infarction, no evidence of pulmonary emboli, no evidence of pneumonia or pleural effusion, no evidence of mass in the chest and no evidence of constrictive pericarditis. Significant laboratory values on _%#MMDD2003#%_, a 2-D echo revealed ejection fraction of 60%, trace MR, TR, no shunts, no clots. _%#MMDD2003#%_ a chest x-ray revealed no PE, left deviation of left ventricle, lungs clear, no pleural effusion. In this sentence, MR means:","
+
+* Mitral regurgitation
+* Myocardial infarction
+* Myocardial fibrosis
+* Mitral stenosis
+
+The answer is: Mit",mitral regurgitation,Correct
+MR,"I believe that she should stay on aspirin. MRI scan of the brain has been scheduled and will hopefully provide some additional information as to the nature of her left frontal slowing on the EEG, as well as the questionable subdural hematoma in the frontal region. In addition, MR angiogram of the circle of Willis will be obtained looking for evidence of intracranial occlusion. Further management depends on the outcome of the above studies. In this sentence, MR means:","
+
+* A magnetic resonance imaging scan
+
+* A magnetic resonance angiography scan
+
+* A magnetic resonance spectroscopy scan
+
+* A magnetic resonance",magnetic resonance,Correct
+MR,"The left ventricular function showed an ejection fraction of approximately 60-65% with normal response to dobutamine infusion with increased in EF of approximately 80%. Mild to moderate MR was noted on routine screening carotid Doppler. Pulmonary artery systolic pressure was 33 mm of Mercury right radial pressure. The patient was in addition evaluated by the EP Study and since the patient had had a prolonged QT on admission and the patient had a history of near syncope; however, the patient's QTC corrected with replacement of Potassium and it was felt that the patient did not need EP Study at this point. In this sentence, MR means:"," Mit. Regurgitation, and Pulmonary artery systolic pressure means: The pressure in the pulmonary artery when the heart is contracting (systole).",mitral regurgitation,Correct
+MR,"We will reverse her anticoagulation with 4 units of FFP and IV vitamin K, which was given in the Emergency Room. The patient will be monitored in the ICU because of her critical AS and her severe MR to help monitor her volume status very closely. I suspect her bleeding source is likely upper considering her previous EGDs. In this sentence, MR means:","
+
+MR: Mitral stenosis (MS) is a type of mitral valve stenosis, which is a narrowing of the mitral valve orifice, leading",mitral regurgitation,Incorrect
+MR,"2. Hyperlipidemia. 3. Acid reflux disease. 4. Status post right total knee arthroplasty in 2001. DISCHARGE PLANS: 1. Repeat MRI brain and MR angiogram of circle of Willis on _%#MMDD2005#%_ at Fairview Southdale Hospital. 2. Follow up with Dr. _%#NAME#%_ _%#MMDD2005#%_. 3. Follow up at primary-care clinic in about two weeks In this sentence, MR means:","
+
+A: MRI (Magnetic Resonance Imaging) is mentioned in the sentence.",magnetic resonance,Correct
+MR,"This biopsy demonstrates metastatic adenocarcinoma of the prostate. The patient has had elevated prostate specific antigen value of 14,364 on _%#MMDD2005#%_. The patient has had right leg weakness. This was evaluated with MR scan of the spine being carried out earlier today. This demonstrates spinal cord impingement at the T6 vertebral body level with additional lesion at T8. In this sentence, MR means:","
+
+A. Magnetic Resonance
+B. Magnetic Resonance Imaging
+C. Magnetic Resonance Spectroscopy
+D. Magnetic Resonance Spect",magnetic resonance,Correct
+MR,"As part of her evaluation, she was seen by Dr. _%#NAME#%_ from Cardiology who recommended echocardiogram, which revealed ejection fraction of 45- 50%, regional wall motion abnormalities and severe hypokinetic basilar inferior wall. Mild MR. It was recommended that the patient take scheduled nitrates and other cardiac medications as prescribed. The patient was also seen by Dr. _%#NAME#%_ of Oxboro Internal Medicine. In this sentence, MR means:","
+
+* Mild mitral regurgitation
+* Myocardial infarction
+* Mitral stenosis
+* Myocardial rupture
+
+The answer is: Mild",mitral regurgitation,Correct
+MR,"Multiple other problems noted as outlined above. He has a very large common bile duct on CT scan, but the minimal liver function tests changes would suggest that this is not the cause of his current problems. RECOMMENDATIONS: 1. Agree with current management. 2. MR angiogram at some point in the near future to look at his celiac and SMA and evaluate for any critical stenosis. In this sentence, MR means:","
+
+* Magnetic Resonance (MR) angiogram
+
+* A non-invasive imaging test that uses magnetic fields and radio waves to create detailed",magnetic resonance,Correct
+MR,"a. Probable perisinusitis. b. Multiple nonspecific punctate T2 hyperintensities in the cerebral white matter which may be present chronic small vessel ischemic change. c. Normal MR angiography of Circle of Willis. 2. Spinal tap, _%#MMDD2002#%_, did not show any evidence of malignancy. 3. CT maxillofacial without contrast, _%#MMDD2002#%_, findings consistent with acute pansinusitis. In this sentence, MR means:","
+
+1. Magnetic Resonance
+2. Magnetic Resonance Angiography
+3. Magnetic Resonance Imaging
+
+The answer is 3.",magnetic resonance,Correct
+MR,"7. Vitamin C. 8. Vitamin B. PAST MEDICAL HISTORY: Echocardiogram per hand written preop H & P from her outpatient clinic reported normal LV function with mild to moderate PR, mild MR, with large atria. The patient has been labeled as having atrial fibrillation on her preoperative evaluation, based on a _%#MMDD2004#%_ EKG. In this sentence, MR means:", Moderate Mitral Regurgitation. The patient has a history of atrial fibrillation. The patient has a history of hypertension. The patient has a history,mitral regurgitation,Correct
+MR,"Whether or not she can have an MRI scan will depend on the type of valve. Radiology will be contacted about the ability to perceive with MR imaging. She states that she has already had MRI scan since the valve was replaced. MR angiogram of circle of Willis will be carried out as well. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Medical Researcher
+* Mysterious Resident
+* Master of Residence
+
+The answer is",magnetic resonance,Correct
+MR,"1. Hypertension. 2. Migraine headache. 3. Arthritis. 4. Osteoporosis. 5. Anxiety. 6. History of gastric ulcer. 7. Falls. 8. Mild MR. 9. Diastolic dysfunction. 10. Atrial fibrillation. PAST SURGICAL HISTORY: 1. Back surgery 1995. 2. Femoral surgery 2006. FAMILY HISTORY: Father had CVA and hypercholesterolemia. In this sentence, MR means:","
+
+Answer: MR means Mild Mental Retardation.
+
+
+Question: Context: 'The patient has a history of hypertension and is currently taking",mitral regurgitation,Incorrect
+MR,"At this point, I would like to recheck a right upper quadrant ultrasound to be sure she has not developed any obvious gallbladder wall thickening or common duct dilatation. If that is negative and liver function tests reveal any abnormality, then consideration might be given to MR cholangiogram, but hopefully during the work-up the patient's pain will get back to her baseline. I think we will have significantly more options if she can get at least to her second trimester. In this sentence, MR means:","
+
+* A magnetic resonance imaging test of the bile ducts
+
+A: Based on the context, the term MR in this sentence refers to",magnetic resonance,Correct
+MR,"The patient states that she has seen an acupuncturist who has given her Siberian Ginseng and claims her headaches have decreased. On _%#MMDD2002#%_ the patient had a seizure with aphasia lasting approximately 8 minutes. On _%#MMDD2002#%_ an MR scan was performed showing two new metastases, one in the right medial frontal lobe and one in the right medial occipital lobe. In this sentence, MR means:","
+
+A. Magnetic Resonance Imaging
+B. Magnetic Resonance Spectroscopy
+C. Magnetic Resonance Angiography
+D. Magnetic",magnetic resonance,Incorrect
+MR,"He has had cardiograms which have shown sinus rhythm with first- degree AV blocks, and prolonged QT interval, with some lengthening of that, but no rhythm disturbance whatsoever. We have done an MR of the brain, and that shows moderate chronic white matter disease. There is a single tiny punctate area of diminished signal in the left posterior temporal lobe which could represent some white matter shearing injury. In this sentence, MR means:"," Magnetic Resonance.
+
+He has had a sleep study, which showed no evidence of sleep apnea, and a sleep study, which showed no",magnetic resonance,Correct
+MR,"His symptoms have now become somewhat more progressive occurring at rest, associated with atypical back pain. At the present time I do think it is appropriate to perform MR of his chest as a potential dissection, although low on the list of concern, is of grave consequence if positive. With his mild anemia and slightly positive stool hemoccults, I am going to hold anticoagulation at this point and continue with an aspirin. In this sentence, MR means:","
+
+* Magnetic Resonance (MR)
+
+* A non-invasive imaging test that uses a strong magnetic field, radio waves, and a",mitral regurgitation,Incorrect
+MR,"At present, she is feeling well other than weak. She is not nauseated and denies any headache, shortness of breath, chest pain, palpitations, diarrhea, or bladder symptoms. PAST MEDICAL HISTORY: 1. Left carotid endarterectomy _%#MM2000#%_. MR angiogram showed an 80% stenosis prior to surgery. 2. Cerebrovascular accident _%#MM1998#%_, resulting in right sided weakness and aphasia. A CT scan showed a large left frontal/parietal infarct. She was treated with Coumadin. In this sentence, MR means:",  A. Magnetic Resonance Imaging  B. Magnetic Resonance Angiogram  C. Magnetic Resonance Spectroscopy  D. None of,magnetic resonance,Correct
+MR,"He did come to Fairview Southdale Hospital, did undergo MRI scanning of the brain and MR angiography, which I reviewed with the patient and his daughter this afternoon. The MRI of the brain does show a new deep thalamic infarction in the right hemisphere. His MR angiography shows complete occlusion of his right carotid artery. Mr. _%#NAME#%_ has not had additional evaluation other than his labs, performed by Dr. _%#NAME#%_ on an outpatient basis revealing a normal white count, red count, hemoglobin, platelet count, differential. In this sentence, MR means:","
+
+* A is the set of all possible sentences.
+* W is the set of true sentences, that is, sentences that describe a situation",magnetic resonance,Incorrect
+MR,"COR: S1, S2 regular, no pedal edema. Her workup includes a CT of the head which reveals chronic age-related changes with no mass effect. MRI scan of the head reveals ossification of the posterior falx, otherwise no significant abnormality. MR angiogram of the circle of Willis was normal. Ultrasound of the carotid artery was unremarkable. Labs thus far included a TSH, glucose, urinalysis and sed rate which are unremarkable. In this sentence, MR means:","
+
+A. Magnetic resonance imaging
+B. Magnetic resonance angiography
+C. Magnetic resonance spectroscopy
+D. Magnetic resonance imaging with contrast
+
+Answer",magnetic resonance,Correct
+MR,"Alternatively, this stroke could be related to embolization from cardiac source. RECOMMENDATIONS: 1. MRI brain and MR angiogram of the carotid arteries in the neck to evaluate further. 2. Continue Heparin and aspirin therapy for now. 3. Speech therapy to evaluate and treat. In this sentence, MR means:","
+
+A. Magnetic Resonance Imaging
+B. Magnetic Resonance Angiogram
+C. Magnetic Resonance Spectroscopy
+D. Magnetic",magnetic resonance,Correct
+MR,"1. Chest x-ray shows small area of radiolucency in the apical region of the left lung, likely due to a cyst, otherwise clear lungs. 2. Dobutamine echo shows no resting or stress infarct or ischemia at inadequate heart rate, mitral valve prolapse without MR. BRIEF HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 49-year-old female with no previous cardiac history and risk factors of smoking and family history who presents with a very atypical right-sided rib pain for the past 3 weeks. In this sentence, MR means:"," _Mild Restrictive Cardiomyopathy_
+
+Answer: The patient's Dobutamine echo shows no resting or stress infarct or ischemia",mitral regurgitation,Incorrect
+MR,"RECOMMENDATIONS: MRI to further characterize the size and location of the stroke to assist with prognosis. Ultrasound of carotid MR angiogram of the intracranial circulation, swallow evaluation and Cardiology consultation is already being arranged with Dr. _%#NAME#%_. Apparently previous conversations have determined that the patient would not want to be aggressive with his care of this condition, but this needs to be confirmed. In this sentence, MR means:","
+
+* MRI (Magnetic Resonance Imaging)
+
+The sentence is: MRI to further characterize the size and location of the stroke to assist",magnetic resonance,Correct
+MR,"If such episodes continue to occur and there is no particular cause for forthcoming then I would recommend obtaining imaging of the cervical spine as well. RECOMMENDATIONS: 1. For now, I will proceed with an MR angiogram of the Circle of Willis and the great vessels of the neck. 2. I would also recommend obtaining a transesophageal echocardiogram looking for a patent foramen ovale. In this sentence, MR means:"," Magnetic Resonance and Circle of Willis means the blood vessels in the base of the brain. The sentence continues: ""and the great vessels of the neck",magnetic resonance,Correct
+MR,"Moderate diffuse cerebral volume loss in excess of expected for age. No evidence of recent hemorrhage or infarction. 5. Echocardiogram this admission revealed normal LV function, mild MR, AI, and TR, poor acoustic windows, aortic stenosis, with AO, V2, max 2.6 cc/second, mean gradient 66 mm/Hg, aortic valve area 2.8 cm2. In this sentence, MR means:","
+
+Answer: Mitral regurgitation.
+
+
+Question: Context: The patient is a 30-year-old female who presented to the",mitral regurgitation,Correct
+MR,"White count was 21,000, hemoglobin 14.3 grams. There was trace elevation of the troponin. This led to an echocardiogram being done which showed well preserved LV systolic function. No significant MR. The left atrium was difficult to see. The right ventricle was hypokinetic and dilated and the right atrium was dilated with mild TR. In this sentence, MR means:"," Mitral Regurgitation, LV means: Left Ventricle, TR means: Tricuspid Regurgitation, and PA means: Pul",mitral regurgitation,Correct
+MR,"Somewhat concerned about possible ascending fasciitis here if it gets in the leg but right now there is no signs of that at all. Some times this becomes urgent for surgical debridement therefore I would recommend get MR today rather than tomorrow and may see more early gas shadows or problems and/or deep pockets of fluid, particularly to see if it is following a fascial plane. In this sentence, MR means:","
+
+* A non-invasive imaging test that uses a strong magnetic field, radio waves, and a computer to produce detailed images of organs, bones",magnetic resonance,Correct
+MR,"She will be changed to oral antibiotics on _%#MMDD2003#%_, assuming she continues to improve. Blood cultures are negative to date. Ms. _%#NAME#%_ had a cardiac echo in _%#MM2003#%_, showing a normal ejection fraction, mild MR, mild pulmonary hypertension, and left atrial enlargement. Consideration could be given to a CT of the abdomen and pelvis, should she have recurrent issues with edema and cellulitis. In this sentence, MR means:","
+
+A. Mitral stenosis
+B. Mitral regurgitation
+C. Myocardial infarction
+D. Myocardial ischemia
+
+The",mitral regurgitation,Incorrect
+MR,"HOSPITAL COURSE: Upon admission a CT scan of the brain was unremarkable. A lumbar puncture was likewise negative. An MRI of the brain with an MR angiogram of circle of Willis and great vessels of the neck was unremarkable. The patient had an EEG performed which was normal. In addition, she developed a severe headache which was treated with Dilaudid. In this sentence, MR means:","
+
+A: MRI (Magnetic Resonance Imaging) is a medical imaging technique used to produce detailed images of organs, tissues, and bones within",magnetic resonance,Correct
+MR,"5. Osteoporosis, on Fosamax. 6. Smoker. PLAN: 1. IV hydration. 2. The patient is to be n.p.o. except for ice chips. 3. GI consultation regarding possible flexible sigmoidoscopy versus MR angiogram. 4. Check liver function tests and lipase. 5. Pain and nausea control. 6. Levaquin and Flagyl empirically for now. 7. Stool culture and Clostridium difficile toxin. In this sentence, MR means:","
+
+A. Magnetic resonance imaging
+B. Magnetic resonance angiography
+C. Magnetic resonance spectroscopy
+D. Magnetic resonance enteral feeding tube
+
+",magnetic resonance,Correct
+MR,"This was done with some anxiety as she had a history of diabetes and renal insufficiency. Cardiac catheterization was performed on _%#MMDD2004#%_. Ejection fraction was approximately 45%. No significant MR was noted. During the procedure, the patient developed worsening respiratory distress, pulmonary edema, and needed to be intubated. Patient received an extensive coronary intervention with a total of 550 cc of dye. In this sentence, MR means:","
+
+A. Mitral Regurgitation
+B. Myocardial Infarction
+C. Myocardial Oxygen Demand
+D. My",mitral regurgitation,Correct
+MR,"She was admitted recently with volume overload and was found to have severe MR and TR in addition to her LVEF of ~25%. The decision has been made to proceed with LVAD placement as a BTT. In this sentence, MR means:","
+
+A. Mitral stenosis
+B. Mitral regurgitation
+C. Tricuspid stenosis
+D. Tricuspid",mitral regurgitation,Correct
+MR,"She has had a cardiac catheterization in _%#MM2005#%_ at North Memorial and was found to have normal coronary arteries, and her LV function has been normal with diastolic dysfunction suggested in the past by pseudonormalization of the mitral inflow pattern. Moderate to severe MR has been noted in the past, although on the current echocardiogram, the MR appears to be mild to moderate, rather than moderate to severe. In this sentence, MR means:","
+
+* Mitral regurgitation (MR)
+
+The patient has a history of mitral valve prolapse (MVP) and has had",mitral regurgitation,Correct
+MR,"An echocardiogram shows mild LVH and a nondilated left ventricle with an ejection fraction of 20-25% without segmental wall motion abnormality. He has severe MR, mild biatrial enlargement and rapid atrial fibrillation. He was an alcoholic at one point, but has been dry for 20 years. In this sentence, MR means:","
+
+A: Mitral regurgitation. MR is a type of heart valve disease in which the mitral valve in the heart does not close properly",mitral regurgitation,Correct
+MR,"HEART CATHETERIZATION: Not done this hospitalization as not indicated. ECHOCARDIOGRAM: Done on _%#MMDD2005#%_, which showed normal LV size and systolic function. No wall motion abnormalities. No mild increase in LV wall thickness. It did show severe TR, moderate to severe MR, and some mitral valve prolapse in the exterior leaflet. Moderate RV enlargement, severe biatrial enlargement, small posterior loculated pericardial effusion, small right pleural effusion, and estimated LV ejection fraction of 65-70%. In this sentence, MR means:"," Mitrial Valve Regurgitation.
+
+I need to extract the following information from the text:
+
+1. Date of Echocardi",mitral regurgitation,Incorrect
+MR,"No evidence of intracranial hemorrhage is noted. IMPRESSION: This gentleman presents with left internal capsule stroke due to possibly left internal carotid artery stenosis. At this point, I would like him to have MRI of the brain to rule out embolic stroke and MR angiogram of neck and circle of Willis to estimate stenosis. I would like to start him on Coumadin tonight per protocol and keep his Plavix to Wednesday and discontinue that. In this sentence, MR means:","
+
+A. Magnetic Resonance Imaging
+B. Magnetic Resonance Spectroscopy
+C. Magnetic Resonance Angiogram
+
+The answer",magnetic resonance,Correct
+MR,"MRI of the brain, several areas found of high-signal intensity in the right hemisphere; one 2-cm area of this sort in the right posterior frontal cortex, a second lesion in the right parietal area 3 cm, extending into the occipital region. There was also high-signal in the white matter of the right hemisphere. There were no other abnormalities identified, and the MR angiogram was unremarkable for the intracerebral arteries. Carotid ultrasound showed 50% to 69% stenosis of the left internal carotid artery and greater than 70% stenosis of the right internal carotid artery. In this sentence, MR means:","
+
+* Magnetic resonance imaging
+
+* (of the brain)
+
+The patient was referred to the neurosurgery service for possible surgical intervention.",magnetic resonance,Correct
+MR,"She is slowed more by some arthritis of her knees, osteoarthritis, and this has been a more dominant issue. She is having a TEE in follow up of her previous study to accurately assess the severity of her MR and to look at her mitral anatomy. She may wish to consider mitral valve repair or replacement at this time, more likely the latter. In this sentence, MR means:","
+
+* Mitral regurgitation (MR)
+
+The TEE is a transesophageal echocardiogram, which is a type of ultrasound",mitral regurgitation,Correct
+MR,"She was also been seen in by the cardiologist during her hospitalization and had new cardioechogram done at the University, which showed ejection fraction of 65%, mild aortic stenosis, mild MR, moderate atrial enlargement and RV systolic pressure mild to moderately increased, mild MR. She was started on Coumadin also as well as receiving Lovenox shots daily to keep her INR at the range of 2-3. At the day of discharge, she had not had any arrhythmia and denies having any chest pain. In this sentence, MR means:"," Mitral Regurgitation.
+
+### Mitral Stenosis
+
+Mitral stenosis is a narrowing of the mitral valve orifice, which",magnetic resonance,Incorrect
+MR,"He did have an evaluation by Cardiology who consulted on his case and through Cardiology recommendations the patient had a bedside TTE on _%#MMDD2007#%_, which showed LV function that was hyperdynamic, mild MR and AI. The patient was then started on metoprolol, statin and aspirin. He was also evaluated for possible PE with a lower extremity Doppler, which was negative for DVT. In this sentence, MR means:","
+
+A: Mitral regurgitation (MR) is a type of heart valve problem in which the mitral valve in the heart does not close",mitral regurgitation,Correct
+MR,"Sigmoid diverticulosis was also noted. Echo preliminary shows LV size mildly increased. There is probable hypokinesis of the inferior wall with moderate MR. Ejection fraction is at least 40%. EKG demonstrates a sinus rhythm, tall R wave in V1 and V2, possibly consistent with previous posterior infarct, mild nonspecific ST-T wave changes from lead V2 to V6, probably consistent with global ischemia, mild ST depression was noted on lead II. In this sentence, MR means:","
+
+A: Mitral regurgitation (MR)
+
+
+Problem: Given the question: Context: The patient is a 30-year-",mitral regurgitation,Correct
+MR,"That EKG looks similar to today's EKG with a somewhat shorter QTC of 474 milliseconds and a QT of 520 milliseconds. An echocardiogram was done today and I have not had a chance to review it, but the preliminary report states without a measurement that she does have aortic root dilation, moderate MR, moderately severe AR, moderately severe TR, well-preserved LV function, mild RV and RA dilation, left atrial dilation, LV was not dilated. In this sentence, MR means:"," Mitral Regurgitation, AR means: Aortic Regurgitation, TR means: Tricuspid Regurgitation, and LV means:",mitral regurgitation,Correct
+MR,"He has had congestive heart failure in the past and is admitted now with worsening orthopnea, PND and fatigue along with peripheral edema. He is clearly in biventricular heart failure. His echocardiogram demonstrates worsening of MR and TR as well as possible or likely worsening of his LV function. He is in class III to IV heart failure at the time of my visit today. In this sentence, MR means:","
+
+A: Mitral regurgitation (MR) is a type of heart valve problem in which the mitral valve in the heart does not close",mitral regurgitation,Correct
+MR,"1. Simultaneous living donor kidney (brother) and deceased donor pancreas transplant with bladder drainage on _%#MMDD2007#%_. 2. Packed red blood cell transfusion. 3. Ultrasound of the abdomen. 4. MR angiogram of abdomen. 5. Total parenteral nutrition. HISTORY OF PRESENT ILLNESS: This is a 27-year-old female with a history of diabetes mellitus type 1 complicated by end-stage renal disease. In this sentence, MR means:","
+
+A. Magnetic resonance
+B. Magnetic resonance imaging
+C. Magnetic resonance angiography
+D. Magnetic resonance spectroscopy
+
+The answer is C",magnetic resonance,Incorrect
+MR,"LUNGS are clear to auscultation. HEART: Sounds were unrevealing. No cervical bruits are heard. ABDOMEN is nontender. Admission labs reveal a normal CBC and chemistry panel. He had MR scans of his brain, cervical, thoracic and lumbar spine and all felt to be unrevealing. IMPRESSION: I suspect that this may not be a neurogenic issue in terms of his left-sided weakness. In this sentence, MR means:","
+
+1. Magnetic resonance imaging
+2. Magnetic resonance spectroscopy
+3. Magnetic resonance angiography
+4. Magnetic resonance imaging with contrast
+
+The",magnetic resonance,Incorrect
+MR,"The patient was admitted for the evaluation of escalating behavior concerns. She has a significant psychiatric history, which includes pervasive developmental disorder, ADHD, mild MR, fetal alcohol spectrum. She has been hospitalized here on several occasions for similar concerns. The patient denies acute physical concerns. She does have a history of pulmonary stenosis and recently had an echocardiogram done to evaluate this, in view of history of intermittent left lower extremity edema. In this sentence, MR means:","
+
+* Mild mental retardation
+* Multiple mental retardation
+* None of the above
+
+The answer is: Mild mental retardation.",mental retardation,Correct
+MR,"PAST MEDICAL HISTORY: 1. AV node ablation/DDDR pacemaker _%#MM2002#%_ due to supraventricular arrhythmias associated with near syncope. 2. Right carotid endarterectomy _%#MM2002#%_. 3. Left carotid artery disease with a 70-80% stenosis by MR angiogram _%#MM2002#%_. 4. Supraventricular tachycardias including atrial fibrillation. 5. Mild memory impairment. 6. Elevated PSA. He recently was in the 7.75 range. In this sentence, MR means:","
+
+* Magnetic resonance imaging
+* Medical management
+* Myocardial infarction
+* Medical record
+* Magnetic resonance angiography
+
+The answer is:",magnetic resonance,Correct
+MR,"3. Myalgia, rule out polymyalgia rheumatica versus osteoarthritis. RECOMMENDATIONS: 1. MRI of the head. 2. MR angiogram of the aortic arch and subclavian vessel. 3. Check sedimentation rate. 4. Will follow his course with you. In this sentence, MR means:","
+
+A. Magnetic resonance imaging
+B. Magnetic resonance angiography
+C. Magnetic resonance spectroscopy
+D. Magnetic resonance imaging and angiography
+
+Answer",magnetic resonance,Correct
+MR,"LABORATORY STUDIES: Troponin negative x 2, myoglobin 138, potassium 145, bicarb 26, chloride 123, sodium 145, BUN and creatinine 23 and 2.0. Anion gap 9, calcium 8.4, BNP 1020, hemoglobin 11.9, platelet count 148, white blood cell count 6.8, blood cultures pending. Echo shows severe MR. Trivial TR. Regular rhythm. Apex akinetic, septum akinetic, anterior inferior wall akinetic. Lateral mid apex akinetic. EKG shows normal sinus rhythm. No ischemic changes. In this sentence, MR means:","
+
+A: Mitral Regurgitation (MR) is a type of heart valve problem where the mitral valve in the heart does not close properly",mitral regurgitation,Correct
+MR,"She was then found to be complaining of left leg pain and was unwilling to move her left leg. Plane films were not felt to be remarkable but an MR is consistent with a nondisplaced left pubic ramus fracture. Orthopedic consultation was obtained. He recommended simply deep venous thrombosis prophylaxis of some kind and physical therapy. In this sentence, MR means:","
+
+A. Magnetic resonance imaging
+B. Magnetic resonance angiography
+C. Magnetic resonance spectroscopy
+D. Magnetic resonance imaging and angiography
+
+Answer",magnetic resonance,Correct
+MR,"She had been hospitalized in _%#MM#%_ of 2004 for a similar concern, but the past few days prior to admission have gotten progressively worse. Workup was done, which showed that she had a right carotid bruit. She had those investigated. She then had an MR angiogram, which showed over 90% diameter stenosis of both right and left internal and external carotid arteries. Irregular tight stenosis of the distal left common carotid artery as well. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Magnetic Resonance Angiogram
+* Magnetic Resonance Imaging
+
+The answer is: Magnetic Resonance Ang",magnetic resonance,Correct
+MR,"EXAM: Afebrile since _%#MMDD2004#%_ when he had a temp to 100.4, blood pressure 118/70, respiration 24, pulse 87, no cervical adenopathy. NECK: Supple. LUNGS: Clear. Regular rate and rhythm with II/VI MR murmur. ABDOMEN: Soft, nontender. LABORATORY DATA: One AFB smear negative from _%#MMDD2004#%_. In this sentence, MR means:","
+
+Answer: Mural murmur.
+
+
+Question: The patient's symptoms began on _%#MMDD2004#%_, and",mitral regurgitation,Incorrect
+MR,"CONSULTATIONS: Surgery and Neurology. RADIOGRAPHIC STUDIES: MRI/MRA of head - normal appearing brain with no focal white matter lesions. The MR angiogram is negative. No vasculitis was identified. DISCHARGE LABS: ESR discharge of 22, rheumatoid factor less than 20, TSH 0.45, electrolytes are normal. In this sentence, MR means:","
+
+A: MRI (Magnetic Resonance Imaging) is a non-invasive imaging test that uses a strong magnetic field, radio waves, and",magnetic resonance,Correct
+MR,"He was diagnosed by Dr. _%#NAME#%_ when an MRI of his brain showed acute nonhemorrhagic infarct in the left cerebellar hemisphere. He also had an MR angiography of the circle of Willis done at the same time, which showed an anatomic variant of a hypoplastic A-1 segment but no evidence for vertebral basilar stenosis or thrombosis. In this sentence, MR means:","
+
+A. Magnetic Resonance Imaging
+B. Magnetic Resonance Angiography
+C. Magnetic Resonance Spectroscopy
+D. Magnetic",magnetic resonance,Incorrect
+MR,"ADMISSION DIAGNOSIS: Chest pain. DISCHARGE DIAGNOSIS: Same. OPERATIONS/PROCEDURES: _%#MMDD2002#%_ transthoracic echocardiogram. 1. Cardiac echo revealed hypokinetic basilar mid septal segment. 2. Mild MR. 3. Normal RSVP. 4. Normal global systolic left ventricular function with ejection fraction estimated at 55%. HISTORY OF PRESENT ILLNESS: The patient is a 48-year-old white female who returns to Fairview University Medical Center after approximately two weeks time for an episode of chest pain the previous evening. In this sentence, MR means:", Mitral stenosis MR = Mitral stenosis (cardiac) The patient is a 48-year-old white female who returns to Fairview University Medical,mitral regurgitation,Incorrect
+MR,"I reviewed this study. It showed an ejection fraction around 50-55%, rather than 25%. She had diastolic dysfunction of the left ventricle. She had trace MR and mild aortic and mitral leaflet sclerosis. She had mitral annular calcification. Her chest x-ray on admission shows borderline cardiomegaly but does not show signs of heart failure. In this sentence, MR means:"," Mitral regurgitation.
+
+A: MR stands for Mitral Regurgitation. It is a type of heart murmur that is caused",mitral regurgitation,Correct
+MR,"_%#NAME#%_ _%#NAME#%_, age 40, was admitted with a history of moderately severe mitral insufficiency, EF of 45-50% and concerned that his MR was causing worsening symptoms of shortness of breath on exertion. He was assessed and evaluated by Dr. _%#NAME#%_ who recommended mitral valve repair. In this sentence, MR means:","
+
+* Mitral Regurgitation
+
+## Mitral Stenosis
+
+Mitral stenosis is a narrowing of the mitral valve orifice",mitral regurgitation,Correct
+MR,"He was placed on Coumadin therapy. However, a short while after discharge decided to discontinue this medication on his own. 2. History of severe MR, status post mitral valve annuloplasty in _%#MM#%_ 2002. He was placed on medical management after this but again discontinued these medications on his own. In this sentence, MR means:","
+
+A: Mitral Regurgitation (MR) is a type of heart valve problem where the mitral valve in the heart does not close properly",mitral regurgitation,Correct
+MR,"7. Elevated blood sugar. She did have some elevated blood sugars, but with her tapering prednisone, her blood sugars by the time of discharge were noted to be in the 120-140 range. 8. Mitral regurgitation on TEE. She was noted to have 2-3+ MR, and she will need antibiotic prophylaxis per American Heart Association's recommendations. She will need to have endocarditis prophylaxis for certain procedures. In this sentence, MR means:","
+
+Answer: Mitral regurgitation (MR) is a type of heart valve disease that occurs when the mitral valve in the heart does not",mitral regurgitation,Correct
+MR,"Was sent over to the hospital and had a venous Doppler which was consistent with extensive left lower extremity venous clot. She was admitted for Heparin. She has an extensive past medical history. She has cerebral palsy, has moderate MR, has organic personality disorder and suffers with GERD. PAST SURGICAL HISTORY: Includes cholecystectomy and appendectomy which was removed here at Fairview-Southdale Hospital. In this sentence, MR means:","
+
+A: Moderate Mental Retardation (MR) is a term used to describe a significant decline in cognitive abilities, including intelligence, problem",mental retardation,Correct
+MR,"With both evidence of infarcts being on the posterior circulation, I do feel that further assessment is indicated to rule out the possibility of a high grade intracranial or extracranial stenosis of the vertebral basilar system. As such, MRI of the brain as well as MR angiogram of circle of Willis and the cervical vessels will need to be evaluated. Further management depends on outcome of the above measures. Thank you very much for allowing me to participate in the care and evaluation of this very interesting pleasant lady. In this sentence, MR means:","
+
+A: Magnetic Resonance
+
+B: Magnetic Resonance Imaging
+
+C: Magnetic Resonance Angiogram
+
+The answer is",magnetic resonance,Correct
+MR,"A cardiology consult was obtained after an echocardiogram was performed. The echo showed preservation of the LV function with an ejection fraction of 60%. There was mild MR, left atrial enlargement and mild increase in right ventricular systolic pressure. The cardiology service recommended that the patient obviously would continue his anticoagulation for his hypercoagulable state. In this sentence, MR means:","
+
+A. Mitral stenosis
+B. Mitral regurgitation
+C. Aortic stenosis
+D. Aortic regurgitation
+",mitral regurgitation,Incorrect
+MR,"These would be highly unusual for an embolic event but remains a possibility as well. The plan is to rule out pathology requiring anticoagulation. Therefore, MR angiogram of the vertebral arteries and basilar artery should be done. Specifically, right vertebral artery occlusion or dissection should be ruled out. In this sentence, MR means:","
+
+* Magnetic Resonance (MR) angiogram of the vertebral arteries and basilar artery should be done.
+
+The plan is to perform",magnetic resonance,Correct
+MR,"2. I will obtain an MRI of the brain to look for evidence of a more recent stroke. If such is present a discussion should be initiated about Coumadin. 3. I will obtain an MR angiogram of the aortic arch to rule out ascending aortic dissection which might be the cause of the recent strokes or proximal carotid artery stenosis. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Magnetic Resonance Imaging
+* Magnetic Resonance Angiogram
+
+The answer is: Magnetic Resonance Imaging",magnetic resonance,Correct
+MR,"No vertebral lesions are identified. Incidental finding of pelvic soft tissue mass. The findings are better described with a dedicated pelvic MR. ASSESSMENT AND PLAN: This patient was seen and examined by Dr. _%#NAME#%_ _%#NAME#%_. In this sentence, MR means:","
+
+* Magnetic Resonance
+* MR
+* Magnetic Resonance Imaging
+* Magnetic Resonance
+
+The following is the assessment and plan:",magnetic resonance,Correct
+MR,"In addition, I would further evaluate Ms. _%#NAME#%_ for any surgically accessible causes of impaired cerebrovascular blood flow. This can easily be done with carotid ultrasounds. Should the carotid ultrasounds reveal very significant stenosis, I would proceed with an MR angiogram to be sure that there was not any more distal significant stenosis which would obviate the need for surgery in her neck. In this sentence, MR means:","
+
+* Magnetic Resonance
+* MR angiogram
+
+The term ""carotid ultrasounds"" refers to a non-invasive imaging test",magnetic resonance,Correct
+MR,"IMPRESSION: 1. Recurrent cardiomyopathy. 2. Nonischemic cardiomyopathy with a thallium study showing no scars, no ischemia and ejection fraction of 20%, 25-30% by echo. 3. Obesity. 4. Obstructive sleep apnea. 5. Moderate MR and moderate TR with mild pulmonary hypertension. PLAN: 1500 calorie day diet, outpatient cardiac rehabilitation, relentless gentle exercise and gradually working up to a 45-60 minutes a day with diet, weight loss and exercise. In this sentence, MR means:","
+
+A: Moderate mitral regurgitation (MR) and moderate tricuspid regurgitation (TR) with mild pulmonary hypertension.",mitral regurgitation,Correct
+MR,"Chest x-ray revealed minimal ________ation and bilateral pleural effusions. She was seen by Cardiology consultation. The patient underwent an echocardiogram which revealed enlarged LV and severe MR with posterior leaflet that was flail and mild AS. The patient was subsequently transferred to Fairview-University Medical Center to undergo right and left heart catheterization. In this sentence, MR means:","
+
+A. Mitral stenosis
+B. Mitral regurgitation
+C. Tricuspid stenosis
+D. Tricuspid",mitral regurgitation,Correct
+MR,"She had a repeat colonoscopy today, and again, there were changes consistent with acute ischemic colitis. Of note, she had an MR angiogram in _%#MM#%_ 2007, and there was no evidence for arterial atherosclerosis or acute thrombosis. For workup of ischemic colitis, she had a number of studies in _%#MM2007#%_. In this sentence, MR means:","
+
+* Magnetic Resonance
+* Medical Record
+* Magnetic Resonance Angiogram
+
+The answer is: Magnetic Resonance Angiogram",magnetic resonance,Incorrect
+MR,"EKG demonstrating RVH with right axis deviation. TEE _%#MMDD2006#%_, no vegetations. Patent foramen ovale. RV pressure 70-80. Normal EF. Significant MR and TR. Lower extremity Doppler _%#MMDD2006#%_, nonocclusive thrombus left lower extremity involving the common femoral, superficial, popliteal and one branch of the posterior tibial vein. In this sentence, MR means:","
+
+A) Mitral regurgitation
+B) Mitral stenosis
+C) Mitral valve prolapse
+D) Mitral valve insufficiency",mitral regurgitation,Correct
+MR,"2. Autism. 3. Abnormal liver function tests, etiology undetermined. There is a possibility that this could be drug related, although I doubt this is caused by the 6-MP. The Serzone has been discontinued as discussed with Dr. _%#NAME#%_. We will proceed Tuesday with MR cholangiogram to assess for the possibility of primary sclerosing cholangitis. The patient's hepatitis A and hepatitis C antibodies will also be checked. In this sentence, MR means:","
+
+* Magnetic resonance
+* Magnetic resonance imaging
+* Magnetic resonance spectroscopy
+
+The answer is: Magnetic resonance imaging.
+
+### Explanation",magnetic resonance,Correct
+MR,"There was an occlusion of the right but a widely patent saphenous vein to the distal right and a 75% stenosis of the PDA. A ventriculogram showed an EF of 55% with 1+ MR and elevated left ventricular end-diastolic pressure. He was admitted in _%#MM2003#%_ with renal failure and had transient dialysis. I believe at that time. He has had a TIA and a carotid endarterectomy on the right and was told that his left carotid was totally occluded. In this sentence, MR means:","
+
+1. Mitral regurgitation
+2. Myocardial infarction
+3. Myocardial ischemia
+4. Myocardial infarction with cardiac tamp",mitral regurgitation,Correct
+MR,"Echocardiogram obtained _%#MMDD1950#%_ demonstrated sinus rhythm with diastolic dysfunction and aortic sclerosis with mild stenosis and AVA of 1.5 cm2. Trace TRRRR, mild MR, and mild increase in left ventricular wall thickness was identified. His ejection fraction was estimated at 35%. 2. Initial video swallow examination during hospitalization indicated some risk for aspiration. In this sentence, MR means:","
+
+1. Mit, which means ""mild"" in German, is used to describe the degree of mitral regurgitation (MR).
+",mitral regurgitation,Correct
+MR,"By the time she got to the emergency room, she developed left-sided facial drooping and had some slurring of speech but no alteration of consciousness or inappropriate behavior. At the emergency room, she got CT scan, MRI and MRA, MR diffuse of the head and head, all of which were reported by radiology as normal. All of her blood work including basic metabolic panel, INR, sed rate, D-dimer evaluation, white count, hemoglobin, urinalysis were normal. In this sentence, MR means:","
+
+A: MR stands for Magnetic Resonance, which is a non-invasive imaging technique used to produce detailed images of organs, tissues, and",magnetic resonance,Correct
+MR,"ReoPro given. Cypher stent placed in LAD. 6. Echocardiogram dated _%#MM#%_ _%#DD#%_, 2005: Mildly decreased LVEF 50%. Moderate region of hypokinesis involving the apical and septal segments. Mild MR. Mild LAE. Mild TR. RV systolic pressure 36, greater than RAP. 7. Echo dated _%#MM#%_ _%#DD#%_, 2005: Normal global systolic LV function. In this sentence, MR means:","
+
+Mild mitral regurgitation
+
+MR is the abbreviation for mitral regurgitation, which is a type of heart valve problem characterized",mitral regurgitation,Correct
+MR,"2. If the patient is not alert, at least back to her baseline by tomorrow a.m., I think we should repeat an MRI of the brain with contrast to evaluate further and compare to previous MR studies and rule out carcinomatous meningitis. Radiation necrosis could explain a deteriorating neurologic status as well, however. I spoke with the patient's husband at length. Neurology will follow with you for now. In this sentence, MR means:","
+
+* MRI of the brain with contrast
+* Radiation necrosis
+
+### d. If the patient is not alert, at least back to",magnetic resonance,Incorrect
+MR,"The left circumflex had 30% proximal narrowing. 2. Echocardiogram dated _%#MMDD2007#%_, which showed normal LV size and function. No regional wall motion abnormalities noted. Mild aortic regurgitation. Mild MR. Right ventricular systolic pressure was mildly increased to 30 plus RAP. Mild left atrial enlargement. 3. CT abdomen without contrast dated _%#MMDD2007#%_, which showed large hematoma involving the right groin, however, no evidence for intraperitoneal or retroperitoneal hemorrhage. In this sentence, MR means:","
+
+* Mild mitral regurgitation
+
+The sentence states that there was mild mitral regurgitation, which is consistent with the information provided in",mitral regurgitation,Correct
+MR,"Similarly, one would have expected to hear the murmur on previous exams, and doubt it is new to have this much MR and TR; to be acute would be unusual. One wonders about chronic atrial fibrillation leading to atrial enlargement, annular dilatation and progressive MR and TR in the setting of what was no doubt lung disease and cor pulmonale in a patient with previous sarcoid and who is a heavy smoker; that would also account for why the right bundle branch block pattern is seen. In this sentence, MR means:","
+
+* Mitral regurgitation (MR)
+
+The murmur is new, and the murmur is heard best at the left upper",mitral regurgitation,Correct
+MR,"ASSESSMENT: Abdominal pain, nausea, vomiting, multiple stools. Must rule out graft occlusion or stenosis related to his pervious procedure, but this may be something relatively simple, such as gastroenteritis or cholecystitis. PLAN: We will check a serum lactate level and repeat his labs. We will check an MR angiogram. Discussed in detail with the patient. Discussed with Dr. _%#NAME#%_, who will follow up with him in the morning. In this sentence, MR means:","
+
+Answer: Magnetic Resonance Angiogram
+
+
+Question: SAMPLE PERSONA:
+
+NAME: Dr. _%#NAME",magnetic resonance,Correct
+MR,"She does not have hypertension or diabetes mellitus or a family history for early coronary disease. Echocardiography revealed trace MR, trace TR and inferior and lateral akinesia with an ejection fraction of about 30 to 35%. She underwent coronary angiography today, revealing about 40 to 50% left main stenosis, about a 90% proximal LAD stenosis involving the first diagonal branch, an 80% mid right coronary artery stenosis and about a 90% obtuse marginal branch stenosis. In this sentence, MR means:","
+
+A) Mitral regurgitation
+B) Myocardial infarction
+C) Myocardial ischemia
+D) Myocardial infarction with cardiac tamp",mitral regurgitation,Correct
+MR,"Prior to admission he did not have any significant headaches, nausea or vomiting, no other complaints of motor or sensory changes. In the Emergency Room an MR scan showed areas suggestive of acute, subacute and chronic ischemic changes and on MRA, there was a suggestion for possible vasculitis. In this sentence, MR means:","
+
+1. Magnetic resonance
+2. MR is a contraction of Magnetic resonance
+3. Magnetic Res (short for Magnetic Resonance)
+
+",magnetic resonance,Correct
+MR,"PAST MEDICAL HISTORY: 1. Mitral valve replacement, _%#MM#%_ 2002, secondary to endocarditis. 2. Coronary artery disease. Angiogram in _%#MM#%_ 2002 revealed 3+ MR. Inferior basal hypokinesis. EF 50-55%. Mild to moderate LAD and left circumflex disease. Moderate to severe RCA. 100% occlusion of PL branch of distal RCA. In this sentence, MR means:","
+
+1. Mitral regurgitation
+2. Coronary artery disease
+3. Angiogram
+4. MR means Mitral reg",mitral regurgitation,Correct

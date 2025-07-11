@@ -1,0 +1,282 @@
+sf,input_text,generated_output,ground_truth,judgement
+ES,"3. He had a colonoscopy in _%#MM2006#%_. 4. He also had an upper endoscopy in 2006. ALLERGIES: Elavil, unknown. Atorvastatin. ES citalopram. FAMILY HISTORY: This is noncontributory to this illness. In this sentence, ES means:","
+
+A: The patient's family history is noncontributory to this illness, which means that there is no significant family history that is related",extra strength,Incorrect
+ES,"4. Nitrostat sublingual 0.4 mg prn. 5. Lotensin 20 mg PO Q day 6. Hydrochlorothiazide 50 mg PO Q day 7. Synthroid 0.1 mg PO Q day 8. Erythromycin ES 400 mg two tabs two hours before any procedure and one tab 6 hours after each procedure prn. 9. Evista 60 mg PO Q day 10. Atenolol 25 mg PO Q day In this sentence, ES means:","
+
+A: ES means Erythromycin ES, which is a extended-release form of the antibiotic erythromycin.",extra strength,Incorrect
+ES,"She was held in the hospital just for pain management, and when she was tolerating p.o. pain medicine very well, she was deemed ready for discharge. CONDITION ON DISCHARGE: Stable. DISCHARGE MEDICATIONS: 1. Continue home medications. 2. Vicodin ES 1-2 p.o. q.4-6h. p.r.n. pain. DISCHARGE ACTIVITY LEVEL: Toe touch weightbearing with walker ambulation. In this sentence, ES means:","
+
+1. Extended-release
+2. Extra-strengths
+3. Erythromycin
+4. Ethinyl estradiol
+",extra strength,Incorrect
+ES,"5. Hypertension. 6. Osteoarthritis. ALLERGIES: Include codeine. DISCHARGE MEDICATIONS: 1. Amaryl 4 mg PO b.i.d. 2. Spironolactone 25 mg PO q. day. 3. Dulcolax one PO q. day. 4. Tylenol ES 1000 mg PO t.i.d. 5. Oxycodone 10 mg PO b.i.d. 6. Synthroid 100 mcg PO q. day. This is a dose reduction. The patient was previously on 125 mcg PO q. day and was over replaced. In this sentence, ES means:", A. Extended-release. B. Extra-strengthed. C. Extra-strength. D. Extra-large. The answer is,extra strength,Correct
+ES,"5. Small demand ischemia. The patient during her respiratory status had a slight elevation in her troponin which is likely demand ischemia. Her peak troponin ES was 0.190, which downtrended further. The patient had no cardiac symptoms since that time. In this sentence, ES means:","
+
+A. Electrocardiogram
+B. Echocardiogram
+C. Elevation
+D. Elevated serum troponin
+
+",enhanced sensitivity,Incorrect
+ES,"9. Wellbutrin Sustained Action 150 mg q.d. 10. Risperdal 0.5 mg q.d. 11. Albuterol nebs, 2.5 mg b.i.d. 12. Nitroglycerin 0.4 mg p.r.n. chest pain. 13. Tylenol ES, two q.i.d. p.r.n. pain. 14. Levaquin 250 mg daily x 7 days. PRINCIPAL DIAGNOSES: 1. Acute influenza. 2. Acute exacerbation of chronic lung disease. In this sentence, ES means:","
+
+A: The abbreviation ""ES"" in the given sentence refers to ""every s.i.d."", which means ""every six hours",extra strength,Incorrect
+ES,"2. Vitamins one daily 3. Lanseptic barrier cream topical t.i.d. 4. Senokot one tablet daily 5. Baclofen 15 mg t.i.d. 6. Tylenol ES two orally q.i.d. p.r.n. PHYSICAL EXAMINATION: Shows a very pleasant and cooperative 65-year-old female. In this sentence, ES means:","
+
+A: In this sentence, ES refers to the patient's examination results. The patient's physical examination shows that she is a very pleasant and",extra strength,Incorrect
+ES,"DISCHARGE PLAN: _%#NAME#%_ _%#NAME#%_ was noted to be clinically well on _%#MM#%_ _%#DD#%_, 2005, and was discharged home with the following discharge plan: DISCHARGE MEDICATIONS: 1. Albuterol 2.5 mg, nebulized q.4 h. as needed. 2. Prednisolone 8 mg p.o. b.i.d. for 4 days. 3. Augmentin ES 300 mg p.o. b.i.d. x8 days to complete the 10-day course. 4. Pulmicort 500 mcg nebulized b.i.d. FOLLOW UP: He will follow up with his primary care physician, Dr. _%#NAME#%_ _%#NAME#%_ 2 days following discharge. In this sentence, ES means:","
+
+Answer: The abbreviation ES in this sentence refers to the medication Augmentin ES, which is a combination of amoxicillin and cl",extra strength,Incorrect
+ES,"Her chest x-ray was unremarkable. EKG showed poor R-wave progression anteriorly as well as possible old ischemic changes laterally. Repeat troponin I ES x 3 were negative. The patient's liver function tests, basic metabolic profile and CBC were also unremarkable. In this sentence, ES means:","
+
+Answer:
+EKG (Electrocardiogram)
+
+
+Question:
+Context: The patient's liver function tests, basic metabolic profile",extra strength,Incorrect
+ES,"The patient was treated with n.p.o. status and numerous consultations obtained as above. She had transient atrial fibrillation with rapid ventricular rate and a slight elevation in troponin 1 ES which was felt due to demand ischemia from the said atrial fibrillation, in turn related to her acute illness and dehydration. In this sentence, ES means:","
+
+A: Elevated (above normal levels)
+
+The patient was treated with no medications (n.p.o.) and had",enhanced sensitivity,Incorrect
+ES,"His peripheral edema, dermatitis etc. have cleared reasonably well. The patient relates that his pain has been pretty well controlled with OxyContin 100 mg b.i.d. with Vicodin ES every four hours p.r.n. for break-through pain. The only pain that he has is in the lower back. It bothers him more when he lays down. He has had chronic back problems in the past and has a known lumbar disc disease. In this sentence, ES means:","
+
+* Extended-release
+* Extra-strength
+* Extra-strength, slow-release
+
+The answer is: Extra-strength,",extra strength,Correct
+ES,"The patient and husband understand this but are planning on flying back to _%#CITY#%_ _%#CITY#%_ at 5:00 this afternoon PROCEDURES: Stress Echocardiogram 12 minutes of exercise no inducible ischemia. Troponin I ES <0.012 x 3 D-dimer <0.3 In this sentence, ES means:","
+
+A) Echocardiogram
+B) Exercise
+C) Troponin I
+D) D-dimer
+
+Answer:",enhanced sensitivity,Incorrect
+ES,"He denies fever or chills. He complains of some indigestion for which he takes Zantac 150 mg b.i.d. and Gaviscon. He also complains of gas at times for which he takes Alka-Seltzer ES with relief. The patient also complains of some diarrhea for which he takes Loperamide. He denies hematochezia or melena. The patient complains of allergies. In this sentence, ES means:","
+
+A: ES is not mentioned in the context of the patient's complaints, so it is not possible to determine what it refers to. Al",extra strength,Incorrect
+ES,"On day of discharge, his mass was significantly diminished, but the firm mass seemed to be centered around the parotid gland rather than a submandibular node. He had no contralateral corresponding mass. Did discharge on Augmentin 600 ES, 9 cc, b.i.d. times 10 days. Will follow up in clinic in one week. Anticipate continuing oral antibiotics until mass is completely resolved and then some. In this sentence, ES means:","
+
+A: ES is not a commonly used abbreviation. Based on the context, it is likely to stand for ""every six hours"" or",extra strength,Incorrect
+ES,"4. Hytrin 2.5 mg p.o. every day. 5. Vasotec 5 mg p.o. 1/2 tablet every day. 6. Coumadin 5 mg p.o. every day. This medication was held for surgery, but will be restarted today, _%#MMDD2005#%_. 7. Tylenol ES 2 tabs p.o. p.r.n. pain. ALLERGIES: No known drug allergies. SOCIAL HISTORY: The patient denies smoking cigarettes or using alcohol, marijuana, or other recreational drugs. In this sentence, ES means:", Answer: The patient's medication is listed as follows: 1. Hytrin 2.5 mg p.o. every day. 2. Vas,extra strength,Incorrect
+ES,"MEDICATIONS: 1. Guaifenesin 600 mg b.i.d. prn. 2. Albuterol two puffs q.i.d. prn. 3. Atrovent two puffs q.i.d. prn. 4. Lorazepam 1 mg t.i.d. prn. 5. Darvon 65 mg q4h prn. 6. Vicodin ES one q.i.d. prn. 7. Norvasc 5 mg daily. 8. Thyroid extract 120 mg daily. 9. Prednisone 5 mg daily. 10. Premarin 0.625 mg daily. In this sentence, ES means:","
+
+A) Extended-release
+B) Every single day
+C) Every other day
+D) Every two days
+E) Every three",extra strength,Incorrect
+ES,"NEUROLOGIC: The patient is able to move all four extremities, and is grossly nonfocal with regards to her cranial nerves. LABORATORY AND IMAGING STUDIES: Troponin ES less than 0.12. BNP 1100. INR 1.25. White count 9.3, hemoglobin 7.8, platelets 14,000. Phosphorus is 2.2, magnesium 1.9. Electrolytes are unremarkable. In this sentence, ES means:","
+
+A: ES is an abbreviation for ""Enzime-Sensibilität"" in German, which translates to ""Enzyme Sensitivity",enhanced sensitivity,Incorrect
+ES,"DISCHARGE MEDICATIONS: At the time of discharge she was stable on her postoperative pain medications and had been restarted on her usual outpatient medications. Her additional medications were Vicodin ES 1-2 tablets q.4-6h. p.r.n. severe pain and Valium 2-mg tablets 1-2 tablets p.o. q.4-6h. p.r.n. spasm in addition to her usual home medications as listed in the chart. In this sentence, ES means:"," Extended-release, q.4-6h means every 4-6 hours, p.r.n. means as needed, and q.",extra strength,Incorrect
+ES,"4. Allegra 30 mg p.o. b.i.d. 5. Colace 50 mg p.o. b.i.d. 6. GCSF 90 mcg subcutaneously daily until told to discontinue, start _%#MM#%_ _%#DD#%_, 2003. 7. Augmentin ES 600 mg p.o. b.i.d. x10 days. FOLLOW UP: _%#NAME#%_ will be seen in oncology clinic on _%#MM#%_ _%#DD#%_, 2003. In this sentence, ES means:","
+
+Answer: Augmentin ES is a brand name for a combination of amoxicillin and sulbactam, an extended-spectrum penicillin",extra strength,Incorrect
+ES,"EKG portion of the stress test was negative for inducible ischemia. PERTINENT LABORATORY STUDIES: Troponin I ES negative x3, myoglobin normal. ProBNP 539. BUN and creatinine 22 and 1.1, respectively. INR and PTT normal. CBC was normal, white blood cell count 10.3, hemoglobin 13.1. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 78-year-old woman with history of COPD, known coronary artery disease, Barrett esophagus, osteoporosis on Boniva. In this sentence, ES means:", _%#NAME#%_ is the patient's name. _%#NAME#%_ is the patient's medical condition. _%#,enhanced sensitivity,Incorrect
+ES,"7. Celexa 20 mg p.o. daily. 8. Levaquin 750 mg p.o. daily for prophylaxis. 9. Voriconazole 300 mg p.o. b.i.d. 10. Norvasc 5 mg p.o. daily. 11. Megace ES 625 mg/5 mL p.o. b.i.d. 12. TriCor 48 mg p.o. daily. 13. Metformin ER 500 mg p.o. daily. 14. Prednisone 20 mg p.o. daily for 4 additional days. In this sentence, ES means:"," Answer: Encapsulated Suspension
+
+Ex Output:
+The patient's Megace ES 625 mg/5 mL was prescribed as p.",extra strength,Incorrect
+ES,"He does have some loose stools. His review of systems is otherwise negative. ALLERGIES: He has no known drug allergies. MEDICATIONS: His current medications include Zithromax, Vioxx, Decadron, Unasyn, Mycostatin, clindamycin, Diflucan, Benadryl, Tylenol ES. SOCIAL HISTORY: He, as mentioned, has lived on his own for the past two months and has had unprotected sexual contacts as mentioned. In this sentence, ES means:"," He has a history of smoking one pack of cigarettes per day for the past 10 years. He has a history of alcohol use, but he has not",extra strength,Incorrect
+ES,"LABORATORY AND IMAGING STUDIES: Blood and urine cultures are pending. Carbon monoxide level is 3 (the patient stated that he may have had some exposure to it). Troponin ES is less than 0.012, myoglobin 37. Lipase is 33. Albumin is 4.7. LFTs within normal limits. Electrolytes unremarkable. White count is elevated at 20,800, hemoglobin is elevated at 17.9, platelets 290,000, MCV elevated at 101. In this sentence, ES means:","
+
+A: ES stands for ""Enzyme-Sensitive"", which refers to troponin ES (high-sensitivity troponin E) test",enhanced sensitivity,Incorrect
+ES,"1. Zofran 4-8 mg p.o. q. 8h. p.r.n. nausea. 2. Bupropion 150 mg p.o. daily. 3. Paxil 20 mg p.o. daily. 4. Vicodin ES 7.5/750 mg p.o. q. 4-6h. p.r.n. pain. 5. Senokot 2 tablets p.o. daily while taking narcotics. 6. Albuterol MDI inhaler with spacer 2 puffs p.o. b.i.d. and 2 puffs p.o. p.r.n. q. 4h. shortness of breath. In this sentence, ES means:","
+
+A) Extended-release
+B) Extra-strength
+C) Extra-small
+D) Extra-large
+
+The answer",extra strength,Correct
+ES,"7. Ultram p.r.n. 8. Zoloft 200 mg p.o. every day. 9. Celebrex 200 mg p.o. every day. 10. Combivent two puffs b.i.d. 11. ES Tylenol 1,000 mg p.o. q.4h. p.r.n. 12. Advair discus 500/50 one puff b.i.d. 13. Trazodone 100 mg p.o. at bedtime. 14. Aricept 5 mg p.o. every day. In this sentence, ES means:","
+
+A: Every SIX hours. ES means every six hours.",extra strength,Incorrect
+ES,"_%#NAME#%_ _%#NAME#%_ is being transferred to _%#CITY#%_, Wisconsin Mercy Hospital system. DISCHARGE MEDICATIONS: 1. Valium 5 mg p.o. prn q 6 hours for spasm. 2. Vicodin ES 1-2 p.o. q 3-4 hours prn severe pain. She is weightbearing as tolerated. She is being transported via Life Link. In this sentence, ES means:","
+
+A. Extended-release
+B. Extra-stiff
+C. Extra-strength
+D. Extra-soft
+
+The correct",extra strength,Correct
+ES,"14. Sinemet CR 50/100 1 p.o. t.i.d. and 1/2 q.h.s. 15. Tobradex eye drops 1 drop left eye t.i.d. 16. Voltaren eye drops 1 drop left eye q.i.d. 17. Tylenol ES 500 to 1000 mg q.4-6 h. p.r.n. pain. 18. Seroquel 12.5 mg at 5 p.m. and may repeat at h.s. p.r.n. anxiety. 19. Ambien 5 mg p.o. q.h.s. p.r.n. insomnia. In this sentence, ES means:","
+
+A: Extended-release
+
+The given sentence in the context of medication administration is: ""Tylenol ES 500 to 1000 mg",extra strength,Incorrect
+ES,"7. Zantac 150 mg b.i.d. 8. Anzemet 100 mg b.i.d. 9. Atenolol 50 mg q.d. 10. Reglan 10 mg b.i.d. The patient was also given a prescription for Vicodin ES on a p.r.n. basis. The patient is discharged to home without complications. In this sentence, ES means:","
+
+A: Extended release
+
+SOLUTION: The word ES in the given sentence refers to extended release.
+
+PROBLEM:",extra strength,Incorrect
+ES,"There was a negative agitated saline-contrast study. It also showed a grade 3 atheroma in the descending aorta with no mobile elements identified. There was a normal LV systolic function with an ES of 55%. There was mild mitral regurgitation. No thrombus noted. In this sentence, ES means:","
+
+* Ejection fraction (EF)
+* Ejection fraction (ES)
+* Estimated systolic blood pressure
+
+The sentence does not",extra strength,Incorrect
+ES,"Mild mitral insufficiency and mild aortic insufficiency was noted with trace pulmonic insufficiency. The patient did have a troponins drawn and troponin-1 ES assay was 0.070, 0.29 and 0.35, all above the 99th percentile reference range. Electrocardiogram in the emergency room yesterday evening showed atrial fibrillation with a ventricular response of 115 beats per minute. In this sentence, ES means:","
+
+A: Electrocardiogram in the emergency room yesterday evening showed atrial fibrillation with a ventricular response of 115 beats per minute. In this sentence,",enhanced sensitivity,Incorrect
+ES,"10. Omeprazole 40 mg p.o. daily. 11 . ASA 81 mg p.o. daily. 12. Multivitamin 1 p.o. q. day. 13. Fish oil 1000 mg p.o. t.i.d. 14. MiraLax 17 mg p.o. daily. 15. Tylenol ES 1-2 p.o. q.i.d. p.r.n. 16. Colace 200 mg p.o. q. day h.s. 17. Plavix 75 mg p.o. daily. 18. Hydrochlorothiazide 12.5 mg p.o. q. day. 19. Reglan 5 mg p.o. q. day. In this sentence, ES means:", Answer: Every other day. Explanation: The sentence states that Tylenol ES is taken every 4 hours as needed. The abbreviation ES,extra strength,Incorrect
+ES,"MEDICATIONS: 1. Enteric-coated aspirin 325 mg p.o. q.d. 2. Claritin 10 mg p.o. q.d. 3. Gemfibrozil 600 mg p.o. b.i.d. 4. Glucophage 500 mg q. AM. 5. Multivitamin 1 p.o. q.d. 6. Tylenol ES p.r.n. 7. Lisinopril 10 mg p.o. q.d. 8. Loperamide 2 mg p.o. q.d. p.r.n. 9. Beconase nasal spray 1 puff to each nostril b.i.d. In this sentence, ES means:","
+
+A. Extended-release
+B. Extra-strength
+C. Extra-soft
+D. Extra-strong
+
+Answer",extra strength,Correct
+ES,"LABORATORY DATA: All labs reviewed by myself. Initial EKG shows normal sinus rhythm, no evidence of old or acute ischemia. Troponin I ES at 11:10 p.m. is less than 0.012, myoglobin 91. D-dimer less than 0.2. Hemoglobin 15, white count 7, platelet count 265,000, INR 1, PTT 29. In this sentence, ES means:","
+
+A. EKG results
+B. EKG interpretation
+C. EKG machine
+D. EKG technician
+
+The answer is",enhanced sensitivity,Incorrect
+ES,"This procedure was completed without difficulty. The patient had an uneventful recovery and was discharged on the first postoperative day. DISCHARGE MEDICATIONS: 1. Percocet 1 to 2 tablets p.o. q. 4 to 6 hours p.r.n. 2. Tylenol ES 500 mg q.i.d. p.r.n. FOLLOW-UP: I have asked the patient to follow-up with her primary care physician, Dr. _%#NAME#%_ _%#NAME#%_ at the Fairview _%#CITY#%_ Clinic next week. In this sentence, ES means:", Extended-release. The patient was instructed to follow-up with her primary care physician at the Fairview _%#CITY#%_ Clinic,extra strength,Incorrect
+ES,"She is afebrile at this point, range of motion past 100 degrees, walking with good reciprocal gait pattern. Pain is controlled well with Vicodin ES p.r.n. DISCHARGE MEDICATIONS: 1. Vicodin for pain. 2. Anticoagulation prophylaxis will be discontinued with Coumadin and INRs that were drawn here, and will be initiated with Ascriptin to be taken one tablet daily. In this sentence, ES means:","
+
+A. Extended-release
+B. Every second day
+C. Every second day after the first dose
+D. Every second day before",extra strength,Incorrect
+ES,"6. Effexor XR 75 mg p.o. q.d. for anxiety and depression. 7. Prinivil 5 mg p.o. q.d. for hypertension. 8. Bextra (?) 20 mg p.o. q.d. for rheumatoid arthritis. 9. Imitrex ES 100 mg p.o. p.r.n. for headaches. 10. Zantac 75 mg p.o. q.d. p.r.n. heartburn. 11. Vicodin 750 mg p.o. q.6-8h. p.r.n. pain. In this sentence, ES means:","
+
+A) Extended-release
+B) Extra-strengths
+C) Extra-sizes
+D) Extra-strength
+
+",extra strength,Correct
+ES,"She was deemed ready for discharge. CONDITION ON DISCHARGE: Stable. MEDICATIONS: She is to continue on home medications and in addition she will be on Vicodin ES one to two tablets PO q four to six hours p.r.n. Her diet will be regular. ACTIVITY: She will use her CPM for home use from 5 degrees of hyperextension to 140 degrees of flexion as much as possible with minimum being 21 hours per 24 hour period. In this sentence, ES means:"," Extra Strength, CPM means: Continuous Passive Motion, and p.r.n. means: as needed.
+
+The patient was",extra strength,Correct
+ES,"He has some wheezing after factor IX treatments (Feiba combination). MEDICATIONS: 1. Vioxx 25 mg b.i.d. 2. Vitamin B12 1000 mg p.o. every day. 3. Tylenol ES for pain. 4. Tylenol #3 for pain. 5. NovoSeven p.r.n. SOCIAL HISTORY: The patient does not smoke or drink on a regular basis. In this sentence, ES means:"," Answer: Extended-Release  
+
+Ex Output:
+In the medication section of the patient's chart, the abbreviation ES likely refers to Extended",extra strength,Incorrect
+ES,"Sodium 141, potassium 4.2, glucose 107, BUN 11, creatinine 1.1, calcium 9.7. Troponin I ES is less than 0.012, myoglobin 28. D-dimer is 1.4. IMPRESSION: A 51-year-old gentleman with premature family history of ischemic heart disease. In this sentence, ES means:","
+
+A. Echocardiogram
+B. Electrocardiogram
+C. Echocardiogram and electrocardiogram
+D. Electrocardi",enhanced sensitivity,Incorrect
+ES,"11. Dexamethasone with viscous Lidocaine swish down feeding tube. 12. Temazepam 7.5 mg p.r.n. sleep. 13. Oxycodone 5 mg tablets every four hours for pain p.r.n. 14. Tylenol ES p.r.n. to a maximum of 4 gm a day. 15. Plaquenil 200 mg once a day. PROCEDURES: MRI/MRA of the brain. HOSPITAL COURSE: The patient was admitted with an increasing confusional state and dizziness with inability to walk straight; these symptoms were of fairly sudden onset. In this sentence, ES means:", a. Every four hours b. Every six hours c. Every eight hours d. Every ten hours The patient was found to have a right middle cerebral,extra strength,Incorrect
+ES,"Her nausea resolved, and she was able to be discharged home with no significant neurologic sequelae whatsoever on _%#MMDD2003#%_. DISCHARGE MEDICATIONS: 1) Reglan 10 mg one tablet p.o. q.6- 8.h. p.r.n. nausea. 2) Vicodin ES 7.5/750 one tablet p.o. q.6-8.h. p.r.n. pain. FOLLOW-UP: She is to follow-up with me, her primary medical doctor, in one week. In this sentence, ES means:"," Extended-release.  
+
+[Sentence 2]
+
+On _%#MMDD2003#%_, a _%#age",extra strength,Incorrect
+ES,"9. Risperdal 0.5 mg p.o. q.h.s. 10. _________ 20 mg p.o. q.h.s. 11. Spiriva 18 mcg one puff q. day. 12. Tylenol ES one to two p.o. q.6 hours p.r.n. 13. Zoloft 50 mg p.o. q. day. ALLERGIES: No known drug allergies. FAMILY HISTORY: Father died of TB young. Sister died of congestive heart failure at an elderly age. In this sentence, ES means:"," A) Extended-release B) Extra strength C) Every six hours D) Every day
+
+Solution: B) Extra strength. Tylen",extra strength,Correct
+ES,"LABORATORY DATA: INR of 0.9, normal. BMP was normal with a sodium of 134, potassium 4.0. Follow-up potassium after diatheses was 4.3. Troponin I ES was less than 0.020, three times. TSH 1.14 which indicates she is taking enough levothyroxine replacement. White count was 9000, hemoglobin 14.2. Echocardiogram as mentioned before. In this sentence, ES means:"," ""Elevated"" and ""ES"" is an abbreviation for ""Elevated.""
+
+SOLUTION: The patient is a 35-",enhanced sensitivity,Incorrect
+ES,"_%#NAME#%_ then began eating cake in her room and had no problems with that. She was discharged to home on _%#MMDD2005#%_ with Augmentin suspension ES 600 mg per 5 mls one teaspoon p.o. b.i.d. times seven days. She will taken Tylenol p.r.n. for pain and will follow-up in the clinic in one week for a recheck. In this sentence, ES means:","
+
+A: ES means ""Enzalutamide Suspension"" in this context. The patient was prescribed Augmentin suspension ES 600",extra strength,Incorrect
+ES,"2. Asthma medications. 3. Sudafed. 4. Maalox. 5. Magnesium citrate prn. 6. Senokot prn. 7. Colace prn. 8. Clinoril prn. 9. Tylenol ES prn. 10. Zantac. 11. Vasotec. 12. Lipitor. 13. Casodex 50 mg po qd. 14. Glyburide 25 mg po qd. 15. Actose. 16. Flomax 0.4 mg po qd prn. In this sentence, ES means:","
+
+A: The abbreviation ""ES"" does not have a specific medical meaning in this context. It is possible that it is a typo",extra strength,Incorrect
+ES,"There is a hemoglobin of 12.9, hematocrit 39.2, platelet count 222,000. Sodium is 133, potassium is 3.8, chloride is 94, CO2 is 28, glucose is 174 with a BUN of 23, creatinine 1.08. Calcium 9.4. Troponin 1, ES is less than 0.012. Urinalysis is positive for nitrates and small leukocyte esterase, 10-20 white cells and many bacteria. ASSESSMENT AND PLAN: 1. Fall with presumed syncopal episode, question secondary to underlying vasovagal episode after bowel movement versus secondary underlying cardiac source less likely any distinct neurological change noted. In this sentence, ES means:","
+
+A. Electrolyte imbalance
+B. Electrocardiogram
+C. Echocardiogram
+D. Troponin
+E.",enhanced sensitivity,Incorrect
+ES,"15. Aspirin 81 mg daily. 16. Combivent inhaler 2 puffs daily. 17. Tylenol 3 one to two tablets q4h p.r.n. 18. Tylenol Extra Strength ES two tablets q.h.s. p.r.n. 19. Robitussin q.4h p.r.n. 20. Milk of Magnesia 15 to 30 mL p.r.n. 21. Discol suppositories 10 mg rectally p.r.n. In this sentence, ES means:","
+
+A. Extra Strength
+B. Erythromycin
+C. Estrogen
+D. Erythritol
+
+Answer",extra strength,Correct
+ES,"Throughout the night he was up complaining of left leg pain. He has had no fever. He has been on Augmentin ES for left otitis media for about six days and had some cold symptoms. He has had no rashes. He has otherwise been fairly healthy except for a couple episodes of wheezing. In this sentence, ES means:","
+
+* Extended-spectrum cephalosporin
+* Augmentin ES
+* Augmentin extended-spectrum
+* None of the above
+",extra strength,Incorrect
+ES,"10) Os-Cal 1 po bid. 11) Prevacid 30 mg po bid. 12) Prempro one po q d. 13) Allegra D one po bid. 14) ASA 81 mg po q am. 15) Tylenol ES 1-2 po q 6 hours prn. 16) Darvocet N-100 one po q 4-6 hours prn. 17) Patient also takes cranberry capsules for urinary tract infection prophylaxis. In this sentence, ES means:","
+
+A) Extended-release
+B) Every
+C) Every six hours
+D) Every eight hours
+
+The answer is C.",extra strength,Incorrect
+ES,"3. Aspirin 81 mg p.o. daily. 4. Lasix 80 mg p.o. daily. 5. Synthroid 100 mg p.o. daily. 6. Tums 2 tablets p.o. t.i.d. 7. Atenolol 100 mg p.o. daily. 8. Tylenol ES 500 mg p.o. b.i.d. 9. Protonix 200 mg p.o. daily. 10. Calcitriol 0.25 mcg p.o. daily. 11. PhosLo 667 mg p.o. t.i.d. with meals. FOLLOW-UP CARE: Hemodialysis at DaVita _%#CITY#%_ Tuesday, _%#MMDD2007#%_. In this sentence, ES means:","
+
+1. Aspirin 81 mg p.o. daily.
+2. Lasix 80 mg p.o. daily.
+3",extra strength,Incorrect
+ES,"PAST MEDICAL HISTORY: COPD, though she has not smoked in the last 15 years; coronary artery bypass in 1989; history aortic stenosis; gastroesophageal reflux disease; hypertension. MEDICATIONS: Norpace 100 mg bid, Lanoxin 0.125 mg qd, Imdur 120 mg qd, Cardizem 240 mg qd, Ecotrin 325 mg qd, Prilosec 20 mg qd, Advair 50/150 bid, ES Tylenol. ALLERGIES: She states that she has numerous allergies, including penicillin, sulfa, codeine; and has had adverse GI reaction to Levaquin, apparently. In this sentence, ES means:",  Choose the right answer from the options given A) Every SINGLE  B) Every SIXTH  C) Every SECOND  D,extra strength,Incorrect
+ES,"6. Return if fevers, drainage from incision, excessive redness or swelling of the incision. DISCHARGE MEDICATIONS: 1. Vicodin ES 1 to 2 tablets q.4 hours p.r.n. 2. Senna-S. 3. Aspirin 81 mg p.o. daily. In this sentence, ES means:","
+
+A: ES means extended release. In this context, Vicodin ES refers to Vicodin that has been formulated to release the medication",extra strength,Incorrect
+ES,"4. Gastroesophageal reflux disease. Will restart Zantac 150 mg one tablet p.o. b.i.d. Will monitor. 5. Lactose intolerance. We will restart Lactaid ES 4500 unit caplets, two caplets p.o. t.i.d. 6. Left hip pain related to healing fracture. We will continue to treat the patient's pain with Extra Strength Tylenol as he declines any other medications at this time. In this sentence, ES means:","
+
+A: ES stands for Extra Strength, which is likely referring to the strength of the Tylenol pain medication the patient is taking",extra strength,Correct
+ES,"MEDICATIONS: 1. Jantoven 5 mg, 1 tablet daily. 2. Lasix 40 mg p.r.n. edema daily. 3. Potassium chloride 20 mEq, 1-2 tablets p.o. daily as needed for edema. 4. Vicodin ES 7.5/750, 1 tablet every 4-6 hours as needed. 5. Coumadin 5 mg daily for 6 days and then Coumadin 2.5 mg 1x per week on Thursdays. In this sentence, ES means:","
+
+A: In the sentence, ES means ""Extended-Release"". The patient is prescribed a medication called Vicodin ES, which is an",extra strength,Incorrect
+ES,"Foley catheterization was removed and the patient continued to mobilize. DISPOSITION: She was discharged home. DISCHARGE MEDICATIONS: She will be on the following medications: 1. Iron. 2. Vicodin ES for pain control. 3. Motrin for lesser pain. 4. Vitamin D plus calcium for fracture healing. 5. Colace for constipation. In this sentence, ES means:","
+
+A: ES means that the Vicodin was to be taken as a extended-release (ER) tablet.",extra strength,Incorrect
+ES,"EXTREMITIES: Nonpitting edema going up her legs bilaterally, 2+. NEUROLOGIC: The patient is grossly nonfocal. LABORATORY AND IMAGING STUDIES: Myoglobin 49, troponin ES is 0.230. N-terminal proBNP 199. INR 1.17. Lipase 175. Electrolytes significant for sodium 122. LFTs normal. BUN and creatinine normal. CT scan of abdomen and pelvis showed distended stomach with thickening gastric antrum preliminarily. In this sentence, ES means:","
+
+A. Elevated
+B. Elevated and significant
+C. Elevated and suggestive
+D. Elevated and",enhanced sensitivity,Incorrect
+ES,"Status post Achilles tendon surgery on the right side MEDICATIONS: 1. Tylenol ES 500 mg p.o. daily 2. Tylenol ES two tabs by mouth at night 3. Lumigan eye drop into the left eye once at night In this sentence, ES means:","
+
+A: In this sentence, ES means ""extended-release"". The Tylenol ES mentioned as a medication is likely Tylen",extra strength,Incorrect
+ES,"Sodium 138, potassium 4.2, bicarbonate 23, BUN and creatinine 36 and 1.4, anion gap 12, blood sugars 116, baseline creatinine is 1.3 to 1.5, incidentally. Calcium 8.7, proBNP 3820, troponin I ES is less than 0.012. Blood cultures x2 obtained. Chest x-ray reviewed by myself shows patchy infiltrates left base, mild fibrosis bilaterally. In this sentence, ES means:","
+
+A: The abbreviation ""ES"" in the given sentence refers to ""Elevated"" which means the value of proBNP is",enhanced sensitivity,Incorrect
+ES,"2. Fluconazole 100 mg daily for fungal infection. 3. Coumadin 1 mg every other day for chronic atrial fibrillation. 4. Detrol LA 4 mg for urinary incontinence. Note the patient self-caths b.i.d. 5. Tylenol ES p.r.n. 6. Imodium p.r.n. REVIEW OF SYSTEMS: Blood pressure generally runs in the 85-90/60 range. In this sentence, ES means:","
+
+Answer: The term ""ES"" in the given sentence refers to ""Review of Systems.""
+
+
+Question: Context: The patient was started",extra strength,Incorrect
+ES,"19. Aspirin enteric-coated 81 mg p.o. daily. 20. Zocor 80 mg p.o. daily 21. Senokot 1 tab p.o. b.i.d. 22. Albuterol nebs q.6h. p.r.n. 23. Tylenol ES two tabs p.o. q.6h. p.r.n. 24. Vicodin 1 tab p.o. q.4-6h. p.r.n. FAMILY HISTORY: His mother died in her 20s. Father died in his 60s. SOCIAL HISTORY: The patient is married, he has four children. In this sentence, ES means:"," A) Extended-release B) Every single C) Every six hours D) Extrusion
+
+SOLUTION: C) Every six hours.",extra strength,Incorrect
+ES,"12. Reglan 10 mg b.i.d. 13. Prevacid 30 mg daily. 14. Senokot S 1 tablet b.i.d. 15. Augmentin 875/125 mg 1 tablet b.i.d. for 12 more days. 16. Megace ES 625 mg daily, recently started. REVIEW OF SYSTEMS: She denies recent bleeding. She reports easy bruising. She has a history of paraplegia with loss of sensation from lower torso down. In this sentence, ES means:"," A. Enzyme B. Excretion C. Extracellular D. Extremities Answer: C. Extremities.
+
+QUESTION",extra strength,Incorrect
+ES,"This was complicated following this by yet another bump in her troponin and non-ST segment elevation MI. At this point, Troponin I ES assay was utilized which peaked at 0.2. Once again medical therapy was undertaken. This was thought to be demand ischemia and in the end, medical therapy was considered to be the treatment of choice, rather than an interventional approach. In this sentence, ES means:"," Extensive.
+
+Question:
+Based on the information provided, which of the following is the most likely diagnosis for the patient?
+
+Answer",enhanced sensitivity,Incorrect
+ES,"3. Ferrous gluconate 324 mg p.o. every day. 4. Synthroid 88 mcg p.o. every day. 5. Flomax 0.4 mg p.o. every day. 6. Aspirin 325 mg p.o. every day. 7. Tylenol ES 500 mg p.o. q.4h. p.r.n. 8. Enablex 7.5 mg p.o. every day. REVIEW OF SYSTEMS: CONSTITUTIONAL: Energy has been good. He has been eating well, no fevers or chills. In this sentence, ES means:","
+
+1. Erect posture 2. Enthusiastic speech 3. Sitting upright 4. Excessive sweating 5. Emotional lability",extra strength,Incorrect
+ES,"6. Niaspan 1,000 mg h.s. 7. Claritin 10 mg p.o. once day p.r.n. 8. Potassium Chloride 200 mEq p.o. b.i.d. 9. Aspirin 81 mg per day. 10. Tylenol ES 1,000 mg p.o. q6hours p.r.n. pain. FOLLOW-UP: 1. INR on _%#MMDD2005#%_ or _%#MMDD2005#%_ with home care. In this sentence, ES means:","
+
+A: Every
+
+B: Every six hours
+
+The answer is B. Every six hours.",extra strength,Incorrect

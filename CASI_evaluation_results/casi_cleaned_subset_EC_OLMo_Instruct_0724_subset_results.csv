@@ -1,0 +1,441 @@
+sf,input_text,generated_output,ground_truth,judgement
+EC,"PAST MEDICAL HISTORY: The patient has a past medical history significant for chronic abdominal pain with multiple abdominal operations, short bowel syndrome, status post multiple bowel resections for EC fistula, status post colonoscopy, and status post diverting jejunostomy. She is status post TAH/BSO, status post appendectomy, anemia, seizure disorder, depression, and recent hepatic insufficiency secondary to cholestasis, and onset of jaundice relation to treatment with caspofungin Cardidata glabrata fungicemia. In this sentence, EC means:"," Enterocutaneous fistula.
+
+FAMILY HISTORY: Negative for cancer.
+
+PERSONAL HISTORY: The patient",enterocutaneous,Correct
+EC,"10. Levofloxacin 250 mg p.o. q.4-8h. until _%#MM2007#%_ (give after dialysis on dialysis day). 11. Levothyroxine 75 mcg p.o. daily. 12. Losartan 100 mg p.o. daily. 13. Protonix EC 20 mg p.o. daily. 14. Simvastatin 40 mg p.o. each day at bed-time. 15. Warfarin 2.5 mg p.o. daily. 16. Tylenol 650 mg 1 tablet p.o. q.4h. p.r.n. In this sentence, EC means:","
+
+Answer: Extended-release.
+
+
+Question: Context: 1. ____ (Name) is a _____ (age) year old male",enteric-coated,Incorrect
+EC,"4. Hypothyroidism. 5. GERD. ADMISSION MEDICATIONS: 1. K-Dur 20 mEq q.d. 2. Zantac 150 mg b.i.d. 3. Lipitor 80 mg q.d. 4. EC aspirin 325 mg q.d. 5. Synthroid 50 mcg q.d. 6. Colace 100 mg q.d. 7. Unifiber 2 tsp p.o. h.s. 8. Lactulose 30 cc q.d. 9. Avapro 150 mg q.d. In this sentence, EC means:","
+
+A. Enteric-coated
+B. Electrolyte
+C. Erythromycin
+D. Epinephrine
+
+Answer",enteric-coated,Correct
+EC,"HOSPITAL COURSE: The patient was able to gradually transition from TPN to oral feedings. He tolerated this well. He showed gradually decreased drainage from his EC fistula site. Due to progressive decrease in drainage and improving nutritional status, he was able to be discharged home for management via home care and follow up with his surgical team. In this sentence, EC means:","
+
+Answer: External Canal
+
+SOLUTION: Yes
+
+PROBLEM: TEXT: The patient was a male with a history of",enterocutaneous,Incorrect
+EC,"4. Multivitamins daily. 5. Librax 5/2.5 q.i.d. 6. Lasix 40 mg daily. 7. Norvasc 5 mg daily. 8. Lisinopril 10 mg daily. 9. Aspirin EC 81 mg daily. 10. Nexium 40 mg daily. 11. Fosamax 70 mg orally on Sundays. 12. Metamucil one packet orally one to three times per day. In this sentence, EC means:","
+
+Answer: Aspirin Extended-Release""
+
+
+Question: Context: The first season, which premiered on June 11, 2014, consisted",enteric-coated,Incorrect
+EC,"The procedure that was done was a laparotomy with extensive lysis of adhesions, resection of EC fistula off Roux limb, with reconstruction of abdominal wall. The procedure was performed without complication. Findings were extensive adhesions, EC fistula originating from the Roux limb. The patient was sent to the SICU for cardiopulmonary resuscitation, fluid resuscitation, and intensive monitoring. In this sentence, EC means:","
+
+* Enteric (relating to the intestines)
+
+The procedure that was done was a laparotomy with extensive lysis of adhes",enterocutaneous,Incorrect
+EC,"3. Clozaril 100 mg qam; 200 mg at 4 pm; 600 mg qhs. 4. Trileptal 600 mg bid. 5. Zestril 10 mg qam. 6. Bisacodyl EC 1 qhs. 7. Colace 100 mg bid. 8. Theophylline ER 200 mg qam. 9. Protonix 40 mg qd. 10. Xenical 120 mg tid. 11. Glucophage 1000 mg qhs; 850 mg qam. In this sentence, EC means:","
+
+A: EC means extended-release. In the context of the medication list, EC refers to the formulation of the medications Bisacodyl",enterocutaneous,Incorrect
+EC,"4. Appendectomy as a child. HOSPITAL COURSE: On admission, the patient was found to have 2 large sections of small bowel contained within his EC fistula with mucosa showing and positive peristalsis. His abdomen was obese, soft, nontender, but was tender around his fistulas. An Upper GI performed on hospital day #2 showed contrast in the patient's right lower quadrant drainage bag within 10 minutes. In this sentence, EC means:","
+
+Answer: External drainage
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department with a",enterocutaneous,Incorrect
+EC,"Mr. _%#NAME#%_ came in for follow-up of his HIV disease. In the interval since I last saw him, he has been on retroviral therapy using a combination of Viramune, Ziagen, and Videx EC. He has also been on Zoloft 100 mg daily. Unfortunately, he reports daily constant and intractable nausea that seems to be worse after he uses his medications. In this sentence, EC means:","
+
+A. Efavirenz
+B. Efavirenz and Ziagen
+C. Efavirenz,",enterocutaneous,Incorrect
+EC,"3. Norvasc 10 mg p.o. q.a.m. 4. Estratest 1.25/2.5 mg p.o. daily. 5. Nasonex 1 spray each nostril q. day p.r.n. rhinitis. 6. Prilosec 20 mg p.o. daily. 7. Aspirin EC 81 mg p.o. daily. 8. Ibuprofen 200 mg, 4 tabs p.o. q.8 h. p.r.n. pain. ALLERGIES: 1. Bextra. 2. Ultram. SOCIAL HISTORY: The patient is married. In this sentence, EC means:"," A) Erythema B) Erythema and Cerebrospinal fluid C) Erythema, Cerebrospinal fluid",enterocutaneous,Incorrect
+EC,"HOSPITAL COURSE: The patient was at home on total parenteral nutrition with a low output enterocutaneous fistula. The patient adamantly wanted this fistula repaired and so that he could continue going on with his EC fistula as it was getting more and more difficult for his mother to help look after him and he desperately wanted to have his kidney transplant performed as he identified his brother as a donor. In this sentence, EC means:"," Enter the hospital course, enterocutaneous fistula means a fistula that connects the intestines to the skin, and kidney transplant means the replacement of",enterocutaneous,Incorrect
+EC,"DISCHARGE MEDICATIONS: 1. Lovenox 100 mg subcutaneously daily until INR is between 2 and 3. 2. Coumadin 10 mg p.o. tonight with INR recheck tomorrow. 3. Protonix EC 20 mg p.o. daily. 4. Paxil 30 mg p.o. daily. 5. Budesonide EC 9 mg p.o. q.a.m. 6. Ambien 5 mg p.o. nightly p.r.n. for sleep. In this sentence, EC means:","
+
+A: EC means ""extended-release"" in the context of medication administration instructions.",enteric-coated,Incorrect
+EC,"He smokes approximately three packs per day. Denies any recent alcohol use, but states he had previous chemical dependency. MEDICATIONS: 1. Clonazepam, 1 mg p.o. b.i.d. 2. Depakote, 500 mg tablet EC 2 tablets q.a.m. 3. Depakote, 500 mg EC 3 tablets p.o. q.h.s. 4. Dilantin Extended Release, 100 mg capsule 3 capsules p.o. b.i.d. In this sentence, EC means:","
+
+A. Extended-release capsule
+B. Enteric-coated tablet
+C. Enzyme-inhibiting compound
+D. Ery",enteric-coated,Correct
+EC,"4. Status post resection of AAA. 5. Status post appendectomy in 1937. MEDICATIONS: 1. Cozaar 25 mg daily. 2. Allopurinol 100 mg x 2 daily. 3. Furosemide 80 mg daily. 4. EC ASA 81 mg daily. 5. Protonix 40 mg daily. 6. Fexofenadine (Allegra) 60 mg b.i.d. 7. Lipitor 10 mg daily. 8. Trazodone 50 mg daily. In this sentence, EC means:","
+
+Answer: EC stands for Enteric-Coated. In the context of medications, Enteric-Coated refers to a type of tablet",enteric-coated,Correct
+EC,"9. Metoprolol XL 25 mg p.o. daily. 9. 10. Multivitamin with minerals 1 p.o. daily. 11. Viokase 8 3-4 tablets p.o. q.i.d. with meals. 11. Protonix EC 40 mg p.o. daily.12. 12. Prednisone 5 mg p.o. day.13. 14. Compazine 10 mg p.o. q.6 hours p.r.n., nausea, vomiting. In this sentence, EC means:","
+
+A. Extended-release
+B. Enteric-coated
+C. Electrolyte
+D. Electrolyte replacement
+
+The",enteric-coated,Correct
+EC,"ABDOMEN: Bowel sounds are positive. She is obese. She has 2 stoma sites, one on the left-hand side which would be her colostomy and the other on the right side of her abdomen which is her stomatization of the EC fistula. EXTREMITIES: Trace edema. NEUROLOGICAL: Cranial nerves II through XII are grossly intact. LABORATORY DATA: White blood cell count 4.4, hemoglobin 8.4, hematocrit 25.5, MCV 78, platelet count 114, sodium 131, potassium 4.2, chloride 103, CO2 22, BUN 19, creatinine 0.9, calcium 8.4. Ionized calcium was low at 2.2. Venous blood gases showed pH of 7.38, PCO2 28, PO2 27. In this sentence, EC means:","
+
+Answer: Enterocutaneous
+
+
+Problem: Sentence: The patient underwent a right hemicolectomy and a stomatization of the",enterocutaneous,Correct
+EC,"1. Lasix 80 mg one p.o. daily. 2. Metoprolol 50 mg p.o. b.i.d. 3. Prednisone 20 mg daily. 4. Zantac 150 mg p.o. daily. 5. Diltiazem ER 240 mg one daily. 6. Aspirin EC 81 mg daily. 7. Potassium chloride 20 mEq one daily. 8. Warfarin, which is usually 1 mg a day, was on hold and will be resumed on _%#MMDD#%_. In this sentence, EC means:","
+
+1. Enzyme
+2. Electrolyte
+
+Answer: 2
+
+
+Explanation:
+
+The sentence is describing the patient",enteric-coated,Incorrect
+EC,"4. Lumbar diskectomy. MEDICATIONS: 1. Advair 500/50 one puff b.i.d. 2. Spiriva one daily. 3. Glipizide 10 mg daily. 4. Effexor 75 mg b.i.d. 5. Aspirin EC 81 mg daily. 6. Plavix 75 mg daily. 7. Vytorin 10/10 one h.s. daily. 8. Metformin 1000 mg b.i.d. He has been off during his dye studies. In this sentence, EC means:","
+
+A. Extended-release capsule
+B. Esterified aspirin
+C. Enalapril
+D. Esomeprazole",enteric-coated,Incorrect
+EC,"We will obtain ET nurse for wound care. We will optimize the patient's nutrition through total parenteral nutrition and lipids. We will keep n.p.o. except for medications. We will keep the ostomy and also check output of EC fistula. When the evaluations are done, we will have social work evaluate and placement to LTAC placement at the Regency Hospital, which is close to the patient's home. In this sentence, EC means:","
+
+A: Enterocutaneous fistula (EC fistula) is a type of wound that occurs when the small intestine leaks through an opening in the",enterocutaneous,Correct
+EC,"9. Zofran 16 mg JT/p.o. t.i.d. 10. Carafate 1 gram p.o. t.i.d. 11. Erythromycin 333 mg JT/p.o. t.i.d. 12. Prilosec 40 mg JT/p.o. t.i.d. 13. MiraLax 34 grams JT b.i.d. 14. Aspirin EC 81 mg JT/p.o. q.d. 15. Sodium bicarbonate 1.3 grams JT/p.o. q.i.d. 16. Calcium carbonate with vitamin D 500 mg JT/p.o. t.i.d. In this sentence, EC means:","
+
+A: EC means ""Extended-Release"" in the context of the aspirin 81 mg dose listed.",enteric-coated,Incorrect
+EC,"On _%#MM#%_ _%#DD#%_, 2002, the patient was taken to the operating room. The procedure that was done was a laparotomy with extensive lysis of adhesions, resection of EC fistula off Roux limb, with reconstruction of abdominal wall. The procedure was performed without complication. Findings were extensive adhesions, EC fistula originating from the Roux limb. In this sentence, EC means:","
+
+* Enterocutaneous fistula (EC)
+
+The patient was discharged on _%#DD#%_ _%#MM#",enterocutaneous,Correct
+EC,"6. Ventral hernia repair in 2000. 7. Bowel obstruction and stricture in 2006. 8. Small bowel resection in 2007 followed by formation of EC fistula. 9. EC fistula takedown in _%#MM2007#%_. Upon admission, the patient was started on ertapenem and Flagyl for possible diverticulitis versus C. In this sentence, EC means:","
+
+A. Enterocutaneous
+B. Enterocutaneous
+C. Enterocutaneous
+D. Entero-colic",enterocutaneous,Correct
+EC,"He has had no recent changes in his retroviral therapy and is adherent. 2. He was on 4 retroviral drugs including Viread, Videx EC, Epivir, and Viramune. The most likely problem drugs are Videx and Viramune, but it is unusual to develop pancreatitis after being on them for an extended period of time. In this sentence, EC means:","
+
+A: EC stands for Emtricitabine, which is another nucleoside reverse transcriptase inhibitor (NRTI) used in combination",enteric-coated,Incorrect
+EC,"5. Status post carcinoma of the breast. DISCHARGE PLAN: _%#NAME#%_ _%#NAME#%_ was discharged to a skilled nursing home on medications documented on the interagency transfer form, including Atenolol, Colace, ferrous gluconate, Lasix, Pantoprazole EC, potassium Seroquel, Vioxx, Zoloft, Synthroid, Depakote, Coumadin and Klonopin. Medical follow-up with Dr. _%#NAME#%_ _%#NAME#%_. Psychiatric follow-up with Dr. _%#NAME#%_. In this sentence, EC means:","
+
+* Atenolol: a beta-blocker used to treat hypertension and angina
+* Colace: a stool softener
+",enteric-coated,Incorrect
+EC,"The patient is on antibiotics and so she is going to go to surgery today to get a T-tube drainage and to take her gallbladder out. She has been on Entocort EC for about 4-5 months and before that, was on several short courses of steroids. Before that, she was on several short courses of steroids. In this sentence, EC means:","
+
+* Entocort EC (a brand name for a medication called Budesonide, which is a type of corticosteroid)
+
+",enteric-coated,Incorrect
+EC,"6. Cholecystectomy in 2003. 7. Ventral hernia repair in 2000. 8. Bowel obstruction and stricture in 2006. 9. Small bowel resection in 2007 followed by formation of EC fistula. 10. EC fistula takedown in _%#MM2007#%_. HOSPITAL COURSE: The patient was admitted on _%#MMDD2007#%_ with complaint of abdominal pain and increased drainage from her old JP site. In this sentence, EC means:", Enterocutaneous fistula Enteroral-cutaneus fistula Enterocutaneous fistula (EC fistula) The patient underwent exploration and takedown of,enterocutaneous,Correct
+EC,"Alert and oriented. CARDIOVASCULAR: Heart regular rate and rhythm. RESPIRATORY: Clear. ABDOMEN: Soft and non-tender. The patient has a large right chronic abdominal wound with 2 EC fistulas. EXTREMITIES: Warm and well perfused. NEUROLOGIC: No focal neurologic deficit detected. IMAGING: CT scan of the abdomen demonstrated a 3 mm stone in the lower pole collecting system of the right kidney. In this sentence, EC means:","
+
+Answer: External drainage
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department with a",enterocutaneous,Incorrect
+EC,"The patient will be discharged back to Augustana Nursing Home. DISCHARGE MEDICATIONS: Prednisone 50 mg twice a day to be tapered off over the next 8 days, Levaquin 500 mg a day for 5 days, albuterol nebs 2.5 mg 2 mL q.i.d. and q.2h. p.r.n., Norvasc 2.5 mg a day, senna S 2 a day, Ativan 1 mg t.i.d. and at bedtime, Dilantin 200 mg twice a day, Advair Diskus 250/50 mcg 1 puff twice a day, Clozaril 200 mg in morning, 600 mg every p.m., Depakote EC 500 mg in the morning, 1000 mg q.p.m., Haldol 1 mg at bedtime, multivitamins once a day, Os-Cal 500 mg with vitamin D 1 twice a day. In this sentence, EC means:","
+
+A: EC means Encapsulated Form in this context. The sentence can be rewritten as follows:
+
+The patient will be discharged back",enteric-coated,Incorrect
+EC,"7. Supplement magnesium oxide 140 mg by mouth b.i.d. 8. Gabapentin 300 mg by mouth t.i.d. pain. 9. Metformin 1000 mg by mouth b.i.d. diabetes mellitus, type 2. 10. Pantoprazole EC 40 mg by mouth b.i.d. gastritis. 11. Psyllium one packet by mouth q.a.m. constipation. 12. Magnesium citrate liquid 120 mg by mouth b.i.d. constipation. In this sentence, EC means:","
+
+A: EC means Enteric-Coated, which refers to the coating on the medication to protect it from being broken down by stomach acid",enteric-coated,Correct
+EC,"Normal S1, S2. ABDOMEN: Soft, non-tender, non-distended, hypoactive bowel sounds, no guarding or rebound tenderness. There are well-healed incisions. No hepatosplenomegaly. EC fistula pouch was intact. EXTREMITIES: No cyanosis, clubbing, or edema. NEUROLOGICALLY: The patient was intact, examination was non-focal. The patient had a normal white blood cell count on admission. In this sentence, EC means:","
+
+A: Enterocutaneous (EC) fistula pouch. The patient had a history of a colostomy for Crohn's disease, and",enterocutaneous,Correct
+EC,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 45-year-old female well known to the General Vascular Service was recently discharged on _%#MMDD2007#%_, status post EC fistula takedown. She presents with abdominal pain and drainage from old JP sites, nausea, chills and low-grade fever. She denies vomiting. The patient is admitted for further workup. In this sentence, EC means:","
+
+* External Carotid
+* External Iliac
+* Ectatic Carotid
+* Ectatic Iliac
+",enterocutaneous,Incorrect
+EC,"Her enterocutaneous fistula output was controlled with an applier and a consult was placed to refer Dr. _%#NAME#%_ _%#NAME#%_ to see and evaluate Ms. _%#NAME#%_ for future management of her EC fistula. He suggested TPN n.p.o. with the exception of 2 popsicles per shift and possible surgery in _%#MM#%_ or _%#MM#%_. The next few days, Ms. _%#NAME#%_ was in the hospital was finding placement ultimately decided did agree to accept her. In this sentence, EC means:", Enterocutaneous fistula Enterocutaneous fistula output was controlled with an applier and a consult was placed to refer Dr. _%#NAME,enterocutaneous,Correct
+EC,"Her old medications remain as follows: 1. Kaletra 33.3/133.3 three tablets b.i.d. 2. Zerit 40 mg p.o. q.12h. 3. Videx EC 1 tablet q.a.m. DISCHARGE FOLLOW-UP: Follow up will be arranged by the patient. In this sentence, EC means:","
+
+Answer: Encreen (Videx EC) is a tablet taken once a morning as per the patient's discharge instructions. EC stands",enteric-coated,Incorrect
+EC,"2. Sustiva 600 mg p.o. daily. 3. Prednisolone 20 mg p.o. daily. 4. Epivir 300 mg p.o. daily. 5. Neupogen 300 mg subcutaneously two x per week. 6. Videx EC 400 mg p.o. daily. 7. Fluconazole 600 mg p.o. daily. 8. Sulfadiazine 1 g q. 6 h. p.o. 9. Promethazine 100 mg p.o. daily. In this sentence, EC means:","
+
+Answer: Videx EC
+
+
+Question: Context: 1. Sustiva 600 mg p.o. daily. 2. Pred",enteric-coated,Incorrect
+EC,"HISTORY OF PRESENT ILLNESS: This is a 45-year-old female with a history of perforated appendix in 1976 followed by multiple small bowel obstructions and a recent EC fistula takedown on _%#MMDD2007#%_. The patient presented with a three-day history of lower abdominal pain that was exacerbated with walking. In this sentence, EC means:"," Enterocutaneous fistula.
+
+PHYSICAL EXAMINATION: Vital signs were within normal limits. Abdominal examination revealed a soft",enterocutaneous,Correct
+EC,"3. Singulair 10 mg p.o. q. p.m. 4. Lisinopril 20 mg p.o. daily. 5. Triamterene hydrochlorothiazide 37._%#MMDD#%_ p.o. daily. 6. Protonix EC 40 mg p.o. daily. 7. Flomax 400 mcg p.o. daily. 8. Advair 250/50 one puff inhaled b.i.d. 9. Combivent 2 puffs inhaled q.i.d. In this sentence, EC means:","
+
+A. Enteral
+B. Extended-release
+C. Erythromycin
+D. Estradiol
+
+Solution:",enteric-coated,Incorrect
+EC,"The location of the enterocutaneous fistula is in the lower abdomen in the mid area. There is a Foley catheter in place. There are several small wounds in the lower abdomen (right o fthe EC fistula) was covered with eschar. EXTREMITIES: Mild edema and bilateral lower extremities with mild calf tenderness. NEUROLOGIC: The patient is oriented x 2. The patient is moving all extremities. In this sentence, EC means:","
+
+A: Enterocutaneous fistula (EC fistula) refers to an abnormal communication between the intestine and the skin, usually caused by a surgical",enterocutaneous,Correct
+EC,"ADMISSION DIAGNOSIS: Enterocutaneous fistula. DISCHARGE DIAGNOSIS: Enterocutaneous fistula. OPERATIONS/PROCEDURES PERFORMED: Excision of EC fistula and abdominal exploration. HISTORY OF PRESENT ILLNESS: The patient is male who is well known to the Bariatric Service. In this sentence, EC means:"," Enterocutaneous fistula.
+
+* The patient is male who is well known to the Bariatric Service. In this sentence, Bariat",enterocutaneous,Correct
+EC,"3. Folic acid 1 mg daily. 4. Robitussin DM 15 mg p.o. q. 6 h p.r.n. for cough. 5. Protonix EC 40 mg p.o. daily. 6. Thiamin 100 mg p.o. daily. FOLLOW-UP CARE: The patient needs to be followed by University of Minnesota Medical Center, Fairview Psychiatry team for further recommendation regarding her depression and medication management. In this sentence, EC means:","
+
+A: EC means Extended-Release in this context. The patient is prescribed Protonix EC 40 mg p.o. daily, which",enteric-coated,Incorrect
+EC,"Electrolytes within normal limits except for chloride of 110, glucose 117, BUN 46, creatinine 1.20, calcium 11.4. Liver functions within normal limits except elevated alkaline phosphatase of 268, magnesium 2.4, phosphorus 6.8, and INR 1.83. IMPRESSIONS AND PLAN: 1. This is a 69-year-old female with history of chronic disease with multiple surgeries, with present RBC history of small-bowel obstruction and suspected ischemic bowel, status post abdominal surgery complicated with persistent abdominal abscess, status post drainage with sequela of EC fistula who is admitted to University of Minnesota Medical Center, Fairview, for continuation of medical care and reevaluation. The patient was admitted to medical floor, and patient will be kept n.p.o. with resumed total parenteral nutrition and lipids with electrolytes adjustment. In this sentence, EC means:"," Enterocutaneous fistula.
+
+Answer: Enterocutaneous fistula (EC fistula) is a type of fistula that occurs between the small intestine",enterocutaneous,Correct
+EC,"DISCHARGE DIAGNOSES: 1. Pyelonephritis. 2. Anemia, probable iron deficiency. 3. Depression. DISCHARGE MEDICATIONS: 1. Cymbalta 60 mg p.o. daily. 2. Pantoprazole EC 20 mg p.o. daily. 3. Trazodone 100 mg p.o. each day at bedtime. 4. Augmentin 875/125 p.o. q. 12h. b.i.d. x2 weeks for pyelonephritis. In this sentence, EC means:","
+
+Answer: EC means ""extended-release"" in this context. The medication Pantoprazole EC 20 mg p.o. daily is",enteric-coated,Incorrect
+EC,"She has raised concerns about her medications and feels as though she is developing a buffalo hump and fatty deposits around her abdomen. She thinks it is related to her retroviral medications. On quizzing her, she tells me that she has been using Viracept 5 capsules twice daily, Videx EC once a day, and Zerit 40 mg twice daily for over 5 years. She is convinced that the Zerit or the Videx are contributing to her body changes. In this sentence, EC means:","
+
+1. Extended-release
+2. Encapsulated
+3. Estradiol
+4. Erythromycin
+
+The",enteric-coated,Incorrect
+EC,"ALLERGIES/INTOLERANCES: 1. Percocet. 2. Sea food. MEDICATIONS ON ADMISSION: 1. Celebrex 2. Avandia. 3. Atenolol. 4. Enalapril. 5. Sulfazine EC. 6. Aspirin low dosage. 7. She had been on methotrexate in times past but no longer uses it and is not on steroid therapy. In this sentence, EC means:","
+
+A: EC stands for Enalapril Cap-Combo, which is a medication that the patient was on admission. Enalap",enterocutaneous,Incorrect
+EC,"Otherwise negative. She was afebrile and her vital signs were stable upon admission and her exam revealed above wounds and the EC fistula. HOSPITAL COURSE: After informed consent was obtained, she was taken to the OR for above procedure and she tolerated the procedure well. In this sentence, EC means:","
+
+Answer: External Carotid Artery
+
+
+Question: Sentence: The patient was a female who presented with a left temporal lobe mass",enterocutaneous,Incorrect
+EC,"ABDOMEN: Soft. She has a GJ tube in place. She also has a percutaneous jejunostomy tube in place, which is proximal to her current enterocutaneous fistulas. She has an open midline wound due to her most recent EC fistula. She has no obvious suprapubic tenderness. GU: She has a Foley catheter in place, which is yellow in color. NEUROLOGICAL: Nonfocal. LABORATORY ANALYSIS: A creatinine on _%#MM#%_ _%#DD#%_ shows a level of 0.72. A urine culture dated _%#MM#%_ _%#DD#%_ shows greater than 100,000 colonies of group D Enterococcus. In this sentence, EC means:", Enterococcus creatinine level on _%#MM#%_ _%#DD#%_ is 0.72. A urine culture dated _%,enterocutaneous,Incorrect
+EC,"DISCHARGE DIAGNOSIS: Enterocutaneous fistula with a skin LET. PROCEDURES PERFORMED: Wound/stoma/EC fistula. Care by wound care nurse. HISTORY OF PRESENT ILLNESS: A 62-year-old female well-known to MIS Service with EC fistula developed after hernia repair early 2006, who was discharged 6 days before presentation from this hospital. Fistula has been managed by NPO and home care. However, it was not contained and was draining to the surrounding skin. In this sentence, EC means:"," Enterocutaneous fistula, and skin LET means skin leakage around the fistula.
+
+| DISCHARGE DIAGNOSIS: Enterocut",enterocutaneous,Correct
+EC,"This was noted in _%#MM#%_ 2002. MEDICATIONS: 1. House supplement q.i.d. _________ 2. _____________ 3. Refresh eyedrops, one to two drops in both eyes five times a day. 4. Aspirin EC one tab p.o. q day. 5. Erythromycin ointment, half inch ribbon to both eyes qhs. 6. Cerovite liquid 15 cc p.o. q day for anemia. In this sentence, EC means:","
+
+A: Every day
+B: Every other day
+C: Every four days
+D: Every hour
+
+The answer is A:",enterocutaneous,Incorrect
+EC,"2. Xanax 0.25 mg p.o. each day at bedtime q.h.s. p.r.n. anxiety. 3. Tessalon Perles one 1 tab p.o. t.i.d. p.r.n. cough. 4. Entocort EC 9 mg p.o. daily. 5. Lonox/Lomotil Flomax 6. slow mag 3 tabs p.o. b.i.d. 7. Cymbalta 90 mg p.o. q. day . (increased dose). 8. Enpresse one 1 tab p.o. daily. In this sentence, EC means:", Entocort EC 9 mg p.o. daily. (increased dose).,enteric-coated,Incorrect
+EC,"MEDICATIONS ON DISCHARGE: Includes allopurinol 300 mg p.o. daily, Zofran 4 mg p.o. q.6 h. p.r.n. for nausea, vitamin B12 injection IM 100 mcg q.1 month, Entocort EC 9 mg p.o. q.a.m., Imuran 100 p.o. daily, abd Vicodin 1 to 2 tablets q.6 h. p.r.n., 10 tablets total. FOLLOWUP: 1. With primary physician, Dr. _%#NAME#%_ Smiley's Clinic in 1 week. In this sentence, EC means:","
+
+1. Entocort EC
+2. Erectile dysfunction
+3. Electrolyte imbalance
+4. Emergency care
+5.",enteric-coated,Incorrect
+EC,"Once this is successful today on _%#MMDD2007#%_, the patient will be ready to go home on her regular home medications as well as Lovenox. She is to follow up with Dr. _%#NAME#%_ after she has followed up with Dr. _%#NAME#%_ _%#NAME#%_ at Mayo for her EC fistulas. She is also going to follow up with Dr. _%#NAME#%_ in Neurology for her restless legs. DISCHARGE MEDICATIONS: 1. Vitamin B12. In this sentence, EC means:",  - _%#NAME#%_  - Dr. _%#NAME#%_  - _%#NAME#%_  ,enterocutaneous,Incorrect
+EC,"At that time she had had an overall decline and again seemed a bit obtunded and limited in terms of her overall level of cooperation. MEDICATIONS: As listed at home include aspirin, baclofen 10 mg t.i.d., calcium carbonate, clonazepam in the early afternoon and morning, Depakote EC 500 mg t.i.d. Detrol LA, estradiol, Lipitor, Prevacid, Rebif subcutaneous Monday, Wednesday, Fridays, triamterene/hydrochlorothiazide, Vicodin and a vitamin B complex. In this sentence, EC means:"," ""extended release"" and LA means: ""long acting."" The patient's home medications included aspirin, baclofen, calcium carbonate, clonaz",enteric-coated,Incorrect
+EC,"CARDIOVASCULAR: Normal S1 and S2, III/VI systolic murmur, tachycardia. LUNGS: Clear to auscultation. ABDOMEN: Extensive scars and large central area of healing tissue. Right-sided ostomy clean. Left-sided EC fistula also clean. Bowel sounds normal. Non-tender. Obese. LYMPHATICS: Trace lower extremity edema. SKIN: Right arm hand-sized erythema around PICC line and around antecubital fossa and superior. In this sentence, EC means:","
+
+Answer: Enteral conduit (fistula)
+
+
+Question: Context: The patient is a 30-year-old female who presented",enterocutaneous,Incorrect
+EC,"REASON FOR VISIT: Mr. _%#NAME#%_ came in for follow-up of his HIV disease and hyperlipidemia. In the interval since I last saw the patient, he has reinitiated retroviral therapy with four drugs; namely, Viramune 200 mg b.i.d. and 200 mg q.d., Videx EC 400 mg q.d., Viread 300 mg q.d., and Epivir 50 mg b.i.d. His antilipid medication at the present time is Tricor 2 tablets daily. In this sentence, EC means:","
+
+A. Enfuvirtide
+B. Efavirenz
+C. Efavirenz and Tenofovir
+",enteric-coated,Incorrect
+EC,"2. GoLYTELY one gallon daily p.r.n. 3. Colace 100 mg b.i.d. p.r.n. constipation. 4. Marinol 10 mg b.i.d. 5. Flonase 2 sprays each nostril b.i.d. 6. Keppra 1000 mg b.i.d. 7. Pancrease EC capsules MT16 one to three tablets before meals. 8. Protonix 40 mg p.o. b.i.d. 9. MiraLax 17 gm p.o. t.i.d. 10. Seroquel 75 mg each day at bedtime. 11. Senna 2 tablets twice daily. In this sentence, EC means:", \begin{enumerate} \item Enema \item Enzyme \item Erect \item Electrolyte \item Encapsulated \item,enterocutaneous,Incorrect
+EC,"Afterwards he then used Crixivan, 3TC, and Zerit for about two years. From _%#MM#%_ through _%#MM#%_ of 2001, he was on no medications; from _%#MM#%_ of 2001 to _%#MM#%_ of 2002, here in _%#CITY#%_, he took Videx EC, Viramune, and Viread; from _%#MM#%_ of 2002 until the present time, he has been sporadically using one or all of his most recent three medications. In this sentence, EC means:","
+
+* _%#MM#%_ is a date in the format of MM/DD/YYYY.
+* _%#C",enteric-coated,Incorrect
+EC,"5. For wound and drain care for her abscess drain, please flush with 10 mL sterile water b.i.d. to keep open. 6. G-tube to gravity. 7. EC fistula care per home health nursing. FOLLOW UP: 1. Patient is to follow up with Dr. _%#NAME#%_ in 1 week's time on Thursday, _%#MM#%_ _%#DD#%_, 2004, for follow up and future planning of surgery (treatment of right lower lobe abscess to be coordinated with bariatric reconstruction). In this sentence, EC means:"," Enteric Conduit Fistula.
+
+2. Patient is to follow up with Dr. _%#NAME#%_ in 2",enterocutaneous,Incorrect
+EC,"The patient has difficulty getting out of bed. She is tired and weak. Head edema was resolved. The patient was complaining of lower abdominal pain on the side of the EC fistula. This is getting better. She had persistent nausea with and without food intake but no vomiting. She denies any chest pain, shortness of breath or hemoptysis. In this sentence, EC means:","
+
+Answer: Enterocutaneous
+
+
+Question: The patient has a history of a right enterocutaneous fistula (ECF) after",enterocutaneous,Correct
+EC,"6. Kefzol 30 mL swish and spit t.i.d. as needed. 7. OxyContin 10 mg b.i.d. 8. Oxycodone 5-10 mg q. 6h. as needed. 9. Protonix 20 mg daily. 10. Bisacodyl EC 5 mg b.i.d. p.r.n. 11. Docusate sodium 100 mg b.i.d. FOLLOWUP: 1. CBC with differential and platelets to be drawn on _%#MMDD2007#%_ and _%#MMDD2007#%_. In this sentence, EC means:","
+
+1. Enteric-coated
+2. Extended-release
+3. Immediate-release
+
+The answer is: 3. Im",enterocutaneous,Incorrect
+EC,"4. Flonase one spray each nostril q. day. 5. Lisinopril 20 mg p.o. q. day. 6. Metoprolol 25 mg p.o. b.i.d. 7. Protonix EC 40 mg p.o. q. day. 8. Oxycodone, acetaminophen 5/325 1-2 tablets p.o. q.4h. p.r.n. 9. Diflucan 100 mg p.o. q. day, to continue for five additional days. In this sentence, EC means:","
+
+A. Enema
+B. Extended-release
+C. Electrolyte
+D. Enzyme
+
+Solution:
+
+The",enteric-coated,Incorrect
+EC,"He is asymptomatic now and is interested in trying some food. I am going to add some folic acid to his medications, and I am going to start him on Entocort EC 9 mg per day, decrease his Solu-Medrol now to every 12 hours, and advance his diet and see how he tolerates it. In this sentence, EC means:","
+
+Answer: Entocort EC
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department",enteric-coated,Incorrect
+EC,"8. Hydrocortisone cream 1% applied to affected area t.i.d. 9. Linezolid 600 mg p.o. q. 12 hours. 10. Ativan 0.5-1 mg p.o. q. 4 hours p.r.n. anxiety. 11. Asacol EC 1600 mg p.o. t.i.d. 12. Metoprolol 50 mg p.o. b.i.d. 13. Flagyl 750 mg p.o. q.i.d. 14. Multivitamin 1 tablet p.o. daily. 15. Mycophenolate mofetil 360 mg p.o. b.i.d. In this sentence, EC means:","
+
+A. Enema
+B. Erythromycin
+C. Mesalamine
+D. Metronidazole
+E. Hydroc",enteric-coated,Incorrect
+EC,"HOSPITAL COURSE: 1. Acute ischemic stroke. The patient symptoms progressively improved over the course of the next five days. He was treated conservatively with aspirin EC 325 mg p.o. q. day. Of concern was prior history of hemorrhagic strokes times two. 2. Hypertension. The patient was hypertension was left untreated for the first 24 hours. In this sentence, EC means:","
+
+A: Encapsulated
+
+
+Problem: Given the question: Given the background: The primary role of red blood cells in the circulatory",enterocutaneous,Incorrect
+EC,"2. Diovan 160 mg p.o. q. tabs q.a.m. 3. Tenex 2 mg p.o. b.i.d. 4. Dipyridamole 50 mg b.i.d. 5. Lipitor 10 mg p.o. daily in the afternoon. 6. EC ASA 325 mg p.o. 2 times weekly. 7. Sinemet CR 25/100 p.o. q. Monday through Friday 5 days a week. 8. Nasacort nasal spray, 2 sprays each nostril every afternoon. In this sentence, EC means:","
+
+A: EC stands for Enteric Coated, which refers to the coating on certain tablets that protects the medication from being broken down by stomach",enteric-coated,Correct
+EC,"9. Neurontin 400 mg p.o. b.i.d. 10. Guaifenesin FA 600 mg p.o. q. 12 hours p.r.n. cough. 11. Ativan 0.5 mg p.o. q.i.d. p.r.n. anxiety. 12. Hexavitamin 1 tablet p.o. daily. 13. Protonix EC 40 mg p.o. daily. 14. Seroquel 25 mg p.o. each day at bedtime. 15. Seroquel 12.5 mg p.o. t.i.d. p.r.n. anxiety. 16. Senna 2 tablets p.o. q. 48 hours for constipation. In this sentence, EC means:","
+
+A: EC stands for Extended-Release. In the context of Protonix EC, it means that the medication is designed to be released",enteric-coated,Incorrect
+EC,"2. Neurontin 600 mg p.o. t.i.d. 3. Prilosec 20 mg p.o. every day. 4. Premarin 625 mg every other day. 5. Celexa one-half tablet b.i.d. 6. Quinine sulfate 325 mg daily. 7. Diclofenac EC 75 mg twice daily. SOCIAL HISTORY: She lives in _%#CITY#%_ ND and is currently visiting her daughter in the _%#CITY#%_ _%#CITY#%_. In this sentence, EC means:","
+
+1. Enteral
+2. Extended-release
+3. Immediate-release
+
+The answer is: 3. Immediate-",enteric-coated,Incorrect
+EC,"2. O&P, which was negative. 3. Colonoscopy with biopsies, which were positive for collagenous colitis. COMPLICATIONS: None. MEDICATIONS ON DISCHARGE: 1. Entocort EC 9 mg p.o. daily x6 weeks. 2. Synthroid 25 mcg p.o. daily. 3. Lisinopril 20 mg p.o. daily. 4. Metoprolol 50 mg p.o. b.i.d. 5. Paxil 10 mg p.o. daily. In this sentence, EC means:","
+
+A. Enteric-coated
+B. Erythromycin
+C. Entocort EC
+D. Erythropo",enteric-coated,Correct
+EC,"2. Nicotine patch 14 mg topical daily for the next 4 weeks. 3. Nicotine gum 2 mg q.4h. p.r.n. for smoking cessation. 4. Aspirin EC 325 mg p.o. daily. 5. Miralax 17 grams p.o. daily. 6. Senna two tablets p.o. t.i.d. p.r.n. In this sentence, EC means:","
+
+A. Electrolyte replacement
+B. Erectile dysfunction
+C. Aspirin
+D. Emergency room
+
+Answer:",enteric-coated,Incorrect
+EC,"After the placement of these, the patient began receiving tube feedings, however, this was complicated by pain at the tube site at the skin. As tube feedings increased, the patient was weaned from TPN over the next several weeks maintaining her EC fistula in the same intermittent dressing in VAC manner as discussed previously. By _%#MMDD2007#%_, tube feedings had reached goal, TPN was discontinued. In this sentence, EC means:"," Enteral nutrition, TPN means: Total parenteral nutrition, VAC means: Vacuum-assisted closure.
+
+The patient's wound",enterocutaneous,Incorrect
+EC,"Neuro examination was non-focal. ADMITTING SURGEON: Dr. _%#NAME#%_ _%#NAME#%_ OPERATIVE PROCEDURE PERFORMED: _%#MMDD2003#%_ PREOPERATIVE DIAGNOSIS: Chronic enterocutaneous fistula. POSTOPERATIVE DIAGNOSIS: Chronic enterocutaneous fistula. PROCEDURE: Takedown and repair of the EC CONTACT fistula. SURGEONS: Drs. _%#NAME#%_ and _%#NAME#%_ HOSPITAL COURSE: The patient tolerated the procedure well, tolerated general anesthesia well, and was transferred to the general surgery floor in stable condition. In this sentence, EC means:","
+
+Answer: Enterocutaneous fistula
+
+
+Question: Sentence: The patient had a history of a chronic enterocutaneous fistula (",enterocutaneous,Correct
+EC,"6. Folic acid 1 mg p.o. daily. This is also a new medication for anemia recommended by GI. 7. Lamictal 75 mg p.o. b.i.d. 8. Lithium carbonate 600 mg p.o. each day at bedtime. 9. Mesalamine Asacol EC 2400 mg p.o. b.i.d. 10. Mesalamine Canasa 1 g suppository p.r. each day at bedtime, if the patient is unable to take the medication p.o. In this sentence, EC means:","
+
+A: EC stands for ""extended release"" in the context of the medication Asacol EC. Asacol EC is a brand name",enterocutaneous,Incorrect
+EC,"Finally, a dobutamine stress echo was done with no remarkable findings of ischemia. PENDING STUDIES AND LABS: None. DISCHARGE MEDICATIONS: 1. Videx EC 400 mg p.o. once a day. 2. Sustiva 600 mg p.o. once a day. 3. Hydrochlorothiazide 25 mg p.o. once a day. In this sentence, EC means:","
+
+A: EC stands for Videx EC, which is a brand name for Efavirenz 400mg, a medication used to",enteric-coated,Incorrect
+EC,"The patient was transferred to Fairview-University Medical Center for further management of his enterocutaneous fistulas and abdominal pain. On admission, the patient was on TPN for nutrition. All enteral output was through his EC fistula and he tolerated only clears and popsicles p.o. PAST MEDICAL HISTORY: 1. Morbid obesity. 2. Depression. 3. Anxiety. 4. History of candida sepsis from Hickman. In this sentence, EC means:"," Enterocutaneous Enterocutaneous (EC) fistulas are a complication of morbid obesity, which occurs when the abdominal skin folds are placed",enterocutaneous,Correct
+EC,"2. Prednisone 20 mg PO daily. 3. Oxycodone 20 mg PO 3 times per day. 4. Oxycodone 5 mg PO twice per day, p.r.n. breakthrough pain. 5. Entocort EC 3 mg PO three times a day. 6. Colazal 2.25 g PO three times a day. 7. Prevacid SoluTab 15 mg sublingual daily. 8. Fish oil 1 g PO b.i.d. In this sentence, EC means:","
+
+A. Erythromycin
+B. Entocort EC
+C. Erythritol
+D. Ethanol
+
+",enterocutaneous,Incorrect
+EC,"3. Small bowel obstruction. 4. Hypertension. 5. Anemia. 6. Short bowel syndrome. PAST SURGICAL HISTORY: Rectosigmoid resection in _%#MM#%_ of 2002. Exploratory laparotomy and EC fistula takedown in _%#MM#%_ of 2002. MEDICATIONS ON ADMISSION: Metamucil, Imodium, calamine and TPN. ALLERGIES: No known drug allergies. In this sentence, EC means:"," Entero-colic fistula Entero-caecal fistula Entero-colic fistula Entero-caecal fistula  
+
+Based on the",enterocutaneous,Incorrect
+EC,"On _%#MM#%_ _%#DD#%_, 2004, the opiate withdrawal protocol was discontinued per the physician. His medications that he had been taking prior to admission were re-ordered which included lithium carbonate 300 mg b.i.d., loratadine 10 mg daily, Lexapro 10 mg daily, Depakote tabs EC 500 mg daily at bedtime, Seroquel 100 mg daily at bedtime, and Trazodone 100 mg daily at bedtime. By _%#MM#%_ _%#DD#%_, 2004, it was determined he was medically stable and ready for discharge to Bristol Place. In this sentence, EC means:"," Enteric Coated.
+
+The patient was discharged to Bristol Place on _%#MM#%_ _%#DD#%_, 2004",enteric-coated,Correct
+EC,"May repeat x2, five minutes apart, for a total of 3 tabs. If the pain persists, call 911. 6. Simvastatin 40 mg p.o. each day at bedtime. 7. Aspirin EC 81 mg daily. 8. Chantix month starter pack. The patient was given instructions that he is to have subsequent refills done by his primary care physician who will also follow his kidney function tests. In this sentence, EC means:","
+
+A: Aspirin Extended-Release (EC) 81 mg is a medication that is taken once a day at bedtime. The """,enteric-coated,Incorrect
+EC,"5. Xalatan 0.005% ophthalmic solution, one drop q.d. in each eye at bedtime. 6. Betoptic 0.25% eye drops b.i.d. 7. Aspirin EC 80 mg q.d. ALLERGIES: None. HABITS: Patient does not smoke. Drinks a half cup of coffee per day. In this sentence, EC means:","
+
+A. Estradiol
+B. Erythromycin
+C. Ethanol
+D. Aspirin
+E. Eth",enteric-coated,Incorrect
+EC,"3. Development of an enterocutaneous fistula, secondary to above. 4. GI endoscopy with attempted endoscopic ablation of fistula (_%#MM#%_ _%#DD#%_, 2004), secondary to EC fistula. 5. Multiple imaging studies of the fistula (dated _%#MM#%_ 2004 and _%#MM#%_ _%#DD#%_, 2004). 6. History of obesity. HOSPITAL COURSE: Patient was admitted on _%#MM#%_ _%#DD#%_, 2004, for her noted subphrenic abscess on the right. In this sentence, EC means:"," Enterocutaneous fistula.  
+
+The patient was found to have a large subphrenic abscess on the right side, which was drained",enterocutaneous,Correct
+EC,"She was oriented to person and place only. Her heart had a 3/6 holosystolic crescendo/decrescendo murmur at the left sternal border. Her lungs were clear to auscultation bilaterally. Her abdomen had a colostomy and a high-output EC fistula bags. The abdomen was otherwise soft and nontender with positive bowel sounds. Admission labs were significant for a white count of 8.8 and a hemoglobin of 12.3. Her UA initially had many bacteria, 53 white cells and moderate leukocyte esterase. In this sentence, EC means:"," Answer: Enterostomy Colostomy is a surgical procedure that creates an opening in the lower part of the small intestine, called the ileum, to bring",enterocutaneous,Incorrect
+EC,"The patient was admitted for an infectious work up. The patient had three prior episodes of Lyme sepsis previously with similar presentations. PAST MEDICAL HISTORY: 1. Arterial venous malformation adenoma. 2. EC fistula. 3. Small bowel obstruction. 4. Hypertension. 5. Anemia. 6. Short bowel syndrome. PAST SURGICAL HISTORY: Rectosigmoid resection in _%#MM#%_ of 2002. Exploratory laparotomy and EC fistula takedown in _%#MM#%_ of 2002. In this sentence, EC means:","
+
+Answer: Exploratory Cesarean
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency",enterocutaneous,Incorrect
+EC,"She will therefore resume her usual dose of Coumadin which she has been taking for paroxysmal atrial fibrillation as well as her dose of Rythmol. All of her other medications will also remain the same; Ziac, Zocor, Premarin. She was due to start Entocort EC for his colitis and that is also fine to resume. She will follow-up with her usual Quello doctor until if any issue should arise. In this sentence, EC means:","
+
+A: Entocort EC
+****
+Q: Sentence: Coumadin ( warfarin sodium ) will be resumed at her",enteric-coated,Incorrect
+EC,"3. Benefiber 1 packet by G-tube 2 times daily. 4. Prevacid 50 mg p.o. b.i.d. 5. MiraLax 17 g G-tube p.o. daily. 6. Pancrecarb EC 1-2 caps p.o. with meals. 7. Cytotec 100 mcg p.o./G-tube twice a day. 8. Mucomyst 30 mL G-tube q. day. (20%). 9. ADEK vitamin 1 mL p.o. G-tube q. day. In this sentence, EC means:","
+
+A: Enemas (Cytotec 100 mcg p.o./G-tube twice a day)
+
+
+Q: What is",enteric-coated,Incorrect
+EC,"He is also deconditioned significantly. He is now transferred to transition services for wound management, nutritional monitoring, and physical and occupational therapy. PAST MEDICAL HISTORY: 1. EC fistula following multiple bowel surgeries. 2. Surgery _%#MMDD2002#%_ for adenoma of the lower sigmoid colon/rectum. 3. AVM of GI tract, status post cauterization. 4. History of abdominal injury due to shrapnel from World War II. In this sentence, EC means:","
+
+Answer: Enterocutaneous (EC) fistula
+
+
+Question: Context: 'The patient is a 35-year-old female who",enterocutaneous,Correct
+EC,"6. The patient should report to the Emergency Department and/or call _%#TEL#%_ and ask for the general surgery resident on-call should any problems develop. Problems consist of increased pain, increased erythema around the ostomy as well as EC fistula site, increased drainage, increased swelling, elevated temperature greater than 101.5 degrees Fahrenheit or any other concerns. DISCHARGE MEDICATIONS: 1. Vitamin B12 injection 1000 mcg IM every 4 weeks. In this sentence, EC means:","
+
+A: Erythema
+
+B: Erythema, Erosion
+
+C: Erosion
+
+D",enterocutaneous,Incorrect
+EC,"The patient adamantly wanted this fistula repaired and so that he could continue going on with his EC fistula as it was getting more and more difficult for his mother to help look after him and he desperately wanted to have his kidney transplant performed as he identified his brother as a donor. The patient was admitted in the morning of surgery and underwent attempted closure of the EC fistula. Please see the dictated operative note for full details of the operation. After this, subsequently the patient broke down his enterocutaneous fistula on several occasions although which required re-exploration and center closure of the fistula. In this sentence, EC means:"," Enterocutaneous fistula, which is a fistula that connects the intestine to the skin.
+
+Sentence: The patient underwent attempted closure of the",enterocutaneous,Correct
+EC,"4. Constanzi's solution 5 cc swish and spit q.i.d. for 7 days. 5. K-CL 10 mEq b.i.d. 6. Senna S one tablet b.i.d. 7. Protonix 40 mg per day. 8. Depakote EC 500 mg at nigiht and 250 mg in the morning. PLAN: 1. Labs with CBC and differential every Monday and Thurstday to be faxed to Dr. _%#NAME#%_. In this sentence, EC means:","
+
+A. Enteral
+B. Electrolyte
+C. Enzyme
+D. Endocrine
+
+Answer: B. Electroly",enteric-coated,Incorrect
+EC,"1. Lovenox 130 mg subcutaneous q.12h. Continue for 48 hours after the INR is more than 2. 2. Toprol XL 100 mg p.o. daily. 3. Protonix EC 40 mg p.o. daily. 4. Vicodin 1-2 mg p.o. q.6h. p.r.n. for pain. 5. Coumadin 7.5 mg p.o. daily. 6. The patient had been on Coumadin 5 mg given on _%#MMDD2005#%_. In this sentence, EC means:","
+
+1. Enteral
+2. Erythromycin
+3. Ethinyl estradiol
+4. Excessive
+
+Answer: 1",enteric-coated,Incorrect
+EC,"The patient's INR goal is between 2 and 3. The patient is to call MD with increased temperatures of 101.5 degrees or greater, any redness, swelling or pain from the incisional site. DISCHARGE MEDICATIONS: Aspirin EC 81 mg p.o. daily, darbepoetin 16 mcg subcutaneous q. Mondays once a week, Colace 100 mg p.o. b.i.d., ferrous sulfate 325 mg p.o. t.i.d. with meals, lisinopril 2.5 mg p.o. daily, mexiletine 150 mg p.o. t.i.d., Nexium 40 mg p.o. daily, Paxil 10 mg p.o. daily, Demadex 20 mg p.o. b.i.d., Coumadin 4 mg p.o. daily, potassium chloride 20 mEq daily, magnesium oxide 5 mg p.o. daily, Reglan 5 mg p.o. t.i.d. In this sentence, EC means:","
+
+A: Aspirin EC 81 mg p.o. daily is Aspirin extended-release (EC) 81 mg p.o",enteric-coated,Incorrect
+EC,"DISCHARGE MEDICATIONS: Aspirin 81 mg p.o. daily, ferrous sulfate 100 mg p.o. daily, Asacol 400 mg p.o. t.i.d., Protonix 40 mg p.o. daily, Zocor 10 mg p.o. q.h.s., Entocort EC 6 mg p.o. daily, Actonel 35 mg p.o. q. week, calcium plus vitamin D 2 times p.o. b.i.d., Centrum 1 tablet p.o. daily, vitamin E 400 international units p.o. daily, vitamin B12 500 mcg p.o. daily, Lutein 20 mg p.o. daily and vitamin C 1000 mg p.o. daily. In this sentence, EC means:"," Enteric-coated, and what is the patient's current diagnosis?
+
+SOLUTION: The patient's current diagnosis based on the given information is",enteric-coated,Correct
+EC,"LONG TERM PLAN: 1. Transition to once daily medication. This will include in a step wise fashion maintaining his stability with seizure control. 2. Depakote EC, transition of Topamax if needed from b.i.d.to Zonegran once daily medication. 3. Transition of Risperdal from t.i.d. medication to once daily neuroleptic if needed. In this sentence, EC means:"," extended release, Zonegran is a brand name for Zonisamide, and Risperdal is a brand name for Risperidone.",enteric-coated,Incorrect
+EC,"4. Prochlorperazine 10 mg p.o. p.r.n. q. 6h. 5. Diltiazem HCl ER 120 mg p.o. b.i.d. 6. Allopurinol 300 mg p.o. daily. 7. Aspirin EC 81 mg p.o. daily. 8. Hydrochlorothiazide 25 mg p.o. daily. 9. Lisinopril 40 mg p.o. daily. 10. Folic acid 1 mg p.o. daily. 11. Lexapro 20 mg p.o. daily. In this sentence, EC means:","
+
+A) Extended-release
+B) Enteric-coated
+C) Enzyme-activated
+D) Extremely-low-dose",enteric-coated,Correct
+EC,"16. Oxygen 3 liters nasal cannula while awake and 5 liters while asleep, hooked up to humidifier and decompressor with temperature between 30 and 30-some degrees Celsius. 17. Ferrous sulfate EC 325 mg 1 tablet b.i.d. ALLERGIES: None known. PHYSICAL EXAMINATION: GENERAL: The patient is alert but easily falls asleep .......his caregiver is present. In this sentence, EC means:","
+
+A. Electrocardiogram
+B. Echocardiogram
+C. Ferrous sulfate EC 325 mg 1 tablet b.i.d",enteric-coated,Incorrect
+EC,"4. Fluoxetine 20 mg p.o. daily. 5. Quetiapine 25 mg p.o. every night. 6. Neurontin 300 mg p.o. t.i.d. 7. Nadolol 40 mg p.o. daily. 8. Pantoprazole EC 40 mg p.o. daily. 9. Senna 15 mg p.o. every night 10. Lantus 40 units subcutaneous every night. 11. OxyContin CR 10 mg p.o. b.i.d. In this sentence, EC means:","
+
+Answer: Extended-release
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department with",enteric-coated,Incorrect
+EC,"ALLERGIES: Flagyl, amoxicillin, Biaxin, Levaquin, aspirin, which all cause GI upset. DISCHARGE MEDICATIONS: 1. Aspirin 325 mg p.o. q.d. 2. Depakote EC 500 mg p.o. b.i.d. 3. Folate 1 mg p.o. q.d. 4. Prevacid 30 mg p.o. q.d. 5. Methotrexate 2.5 mg, 9 tablets p.o. q. Wednesday. 6. Toprol XL 50 mg p.o. q.d. In this sentence, EC means:","
+
+A: EC stands for Enteric-Coated. It is used to describe the formulation of Depakote, which is a medication used",enteric-coated,Correct
+EC,"DISCHARGE MEDICATIONS: 1. Clindamycin 600 mg p.o. t.i.d. 2. Ceftazidime 2 g IV q.8 h. 3. Tobramycin 180 mg IV q.12 h. 4. Creon 10 EC 6 to 7 capsules with meals. 5. Creon 10 EC 3 to 4 capsules with snacks. 6. Albuterol nebulizer q.i.d. 7. Mucomyst nebulizer q.i.d., 20% solution. 8. Cromolyn nebulizer q.i.d. 9. MiraLax 17 g in 8 ounces of water p.o. q. day. In this sentence, EC means:"," Enteral Nutrition.
+
+SOLUTION: Enteral Nutrition (EC) refers to the administration of nutrition through the gastrointestinal tract, usually via a feeding",enteric-coated,Incorrect

@@ -1,0 +1,348 @@
+sf,input_text,generated_output,ground_truth,judgement
+BM,"Her abdominal xray on the day of discharge, however, was soft with very good bowel sounds. She had been eating very little and it may be a day or two yet before her next BM. She is advised that her Oxycontin can be very constipating and that she needs to be on a regular bowel regimen for this. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+This question is part of",bowel movement,Correct
+BM,"These were subjective fevers, however. She has a history of hypertension and heart murmur. She has a history of a CABG. She had some nausea and abdominal pain. Her last BM was the morning of admission. She also has a history of hematuria. She has an indwelling Foley catheter secondary to urinary retention. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood urea nitrogen
+D. Blood glucose
+E.",bowel movement,Correct
+BM,"Assessment and Plan: Patient is scheduled to have stent placement. Palliative radiation is pending due to low count. She was also found to have BM packed with lymphoma. In this sentence, BM means:","
+A. Bone marrow
+B. Bone metastasis
+C. Bone marrow metastasis
+D. Bone",bone marrow,Correct
+BM,"You will need to arrange for her to receive Synagis this coming RSV season. Ongoing problems: * FEN: _%#NAME#%_ was transferred on BM or Enfacare, both have added Beneprotein and are fortified to 28Kcal using Enfacare. She is taking 50ml every 3 hours. She is receiving all feeds via gavage. In this sentence, BM means:",breast milk. Enfacare is a brand of formula. Beneprotein is a brand of protein supplement. Enfacare is a brand,breast milk,Correct
+BM,"LABORATORY: At the time of admission, white count was 3, hemoglobin was 9.1, platelet was 166, and ANC was 2.7. Electrolytes as follows, sodium was 139, potassium was 3.9, chloride 107, bicarbonate 23, BUN 6, creatinine 0.6, glucose 121, calcium 8.5, magnesium 2.1, and phosphorus of 2.9. CSA level that was drawn on _%#MM#%_ _%#DD#%_, 2005, came back elevated at 403, and the patient had a history of positive CMV antigen of 1388. HOSPITAL COURSE: Problem #1: Fanconi's anemia, 39 days post BM bone marrow transplant. At the time of admission, the patient had previously been doing well status post transplant. CSA level was noted to be elevated at the time of admission to 403. In this sentence, BM means:","bone marrow.
+The patient was admitted to the hospital for evaluation of elevated CSA level. The patient was noted to have a history",bone marrow,Correct
+BM,"She is making gains with therapy. The patient tires easily with steps. She is independent with her ADLs, walking without standby assistance for short distances now. Bowels: Last BM was _%#MMDD2005#%_. She is continent of urine. No new problems are noted. PHYSICAL EXAMINATION: VITAL SIGNS: Temperature 98.4, pulse 108, respiratory rate 18, blood pressure 105/68, oxygen saturation 96% on room air. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Body mass
+D. Blood type
+E. Blood sugar
+The correct answer",bowel movement,Correct
+BM,"Gavage feeds were started on day 3. _%#NAME#%_ did not do well breast feeding, possibly due to decreased maternal milk supply, secondary to maternal hypertension, and was switched to bottle feeds on day 9. At discharge, she is taking 170 cc/kg/day of BM and formula. Her electrolytes remained within normal limits. 2) Pulmonary: _%#NAME#%_ arrived at the NICU intubated due to respiratory distress. In this sentence, BM means:","
+A. Blood meal
+B. Breast milk
+C. Bone marrow
+D. Bone marrow aspirate
+",breast milk,Correct
+BM,"Plan Broad infectious screen, focused screen for rheumatologic and malignancy. CT scan of abdomen to evaluate for abdominal abscess, especially around kidney. Differ other radiology, BM biopsy, other lab tests based on above results. Discontinue antibiotics. Monitor temp and vitals closely. In this sentence, BM means:","bone marrow.
+Plan Broad infectious screen, focused screen for rheumatologic and malignancy. CT scan of",bone marrow,Correct
+BM,"No dysuria. The patient is tolerating her pureed diet. The patient did vomit once, small amount after eating rice an noodles. No nausea currently. Complains of constipation with last BM about a week ago. HOSPITAL COURSE: On admission, the patient's wound seroma was drained at the bedside with a Q-tip. In this sentence, BM means:","
+A. Bowel movement
+B. Barium meal
+C. Bone marrow
+D. Blood meal
+E. B",bowel movement,Correct
+BM,"She was switched back to breast milk on _%#MMDD2004#%_, fortified to 26kcal/oz with Neosure and HMF. On _%#MMDD2004#%_, pro-mod was added to her diet in order to increase protein intake to 4mg/kg/day. Feeds were changed to BM + HMF and protein supplement to 24 kcal/oz on _%#MMDD2004#%_. _%#NAME#%_ began cue-based feeds on _%#MMDD2004#%_. Due to increased nutritional need due to growth, her minimum was increased to 150cc per 12 hours. In this sentence, BM means:","breast milk.
+She was switched back to breast milk on _%#MMDD2004#%_, fortified to 2",breast milk,Correct
+BM,"Physical exam was normal. PKU/galactosemia/hypothyroidism/hemoglobinopathy/adrenal hyperplasia screens were sent on _%#MMDD#%_ and the results are pending at discharge. He passed the ABR hearing screening test. Immunizations: none given _%#NAME#%_ was discharged on gavage feedings of BM or Enfamil with iron at 39 cc Q3hours. Thank you again for allowing us to share in the care of your patient. In this sentence, BM means:","Breast milk.
+BM is a common abbreviation for bowel movement.
+BM is a common abbreviation for bowel movement.",breast milk,Correct
+BM,"No family present. PHYSICAL EXAMINATION: VITAL SIGNS: Temperature 97.7, respiratory rate 17, blood pressure 110/52, heart rate 72. Last BM _%#MMDD#%_. GENERAL: Sedated, on ventilator. CARDIOVASCULAR: Regular rate and rhythm. RESPIRATORY: Decreased _________. ABDOMEN: Soft, bowel sounds present. EXTREMITIES: No edema. In this sentence, BM means:","A. Blood pressure. B. Bowel movement. C. Body mass. D. Blood type.
+No family present. PHYSIC",bowel movement,Correct
+BM,"She has been doing well until approximately 48 hours ago when she developed abdominal pain and discomfort associated with vomiting when she ate. She denies hematemesis, melena, hematochezia or bright red blood per rectum. Last BM was yesterday and normal. She denies fevers or sick contacts. HOSPITAL COURSE: On _%#MMDD2007#%_, Ms. _%#NAME#%_ was admitted to the MIS service. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood urea nitrogen
+D. Blood glucose
+E.",bowel movement,Correct
+BM,"Prior to transplant Mrs. _%#NAME#%_ will be followed by Dr. _%#NAME#%_ _%#NAME#%_ and, after transplant by the BMT clinic. ADDENDUM: Since our consult, a BM biopsy was performed and revealed residual disease. Mrs. _%#NAME#%_ will require additional chemotherapy before transplant. In this sentence, BM means:","
+A. Bone marrow
+B. Bone marrow aspirate
+C. Bone marrow biopsy
+D.",bone marrow,Correct
+BM,"She will also be stet up with the bone marrow transplant clinic in order to go through further evaluation for future bone marrow transplant. During her hospital course her case was discussed in Hematology conference. The general feeling was that she would need BM transplant in view of her age and severity of her illness. Before discharge her white count's and her hemoglobin were stable and she also had a good neutrophil count. In this sentence, BM means:","bone marrow.
+I'm not sure what the abbreviation BM stands for.
+I'm not sure what the abbreviation",bone marrow,Correct
+BM,"With supportive care and IV hydration his abdominal pain was improved. He had a benign abdominal exam and actually had one normal non-bloody BM on the day prior to discharge. 2. Bilateral pleural effusion. The patient had some left pleural effusion on the PA and lateral chest x-ray. In this sentence, BM means:","1.
+Bowel movement. 2. Bone marrow. 3. Blood meal. 4. Blood methem",bowel movement,Correct
+BM,"Her diet was clear liquids because of nausea and advanced to full liquids and hot cereal, peanut butter, and toast. She said she has been able to eat very little but she has not had a BM yet. She says Colace usually helps. She was discharged in satisfactory condition with satisfactory prognosis. DISCHARGE INSTRUCTIONS: 1. Diet qualitative diabetic. 2. Appointments 1-2 weeks with Dr. _%#NAME#%_, 1 month with Dr. _%#NAME#%_. In this sentence, BM means:","A. Bowel movement. B. Blood pressure. C. Body mass. D. Blood count.
+Her diet was clear liquids because",bowel movement,Correct
+BM,"He was maintained on TPN in addition to gavage feeds until _%#MMDD2005#%_ when he was tolerating enough feedings via the enteral route. At the time of discharge, he was receiving his feedings per gavage of BM fortified to 24kcal/oz with Enfamil human breastmilk fortifier, 36 mL every 3 hours. He was also starting to breastfeed ad lib about 2 times per day when his mother was available. In this sentence, BM means:","
+A. Breast milk
+B. Blood meal
+C. Bone marrow
+D. Bone meal
+E. Bre",breast milk,Correct
+BM,"The mild jaundice resolved with increased fluid intake, there was no need for phototherapy. This was most likely mild physiologic jaundice. Ongoing problems and suggested management: F/E/N - continue to work on feedings, supplement Mom's BM with similac plus iron. Discharge medications, treatments and special equipment: Tri-vi-sol .5 ml po daily Discharge measurements: Weight 3770 gms; length 52 cm; OFC 36 cm. In this sentence, BM means:","breast milk.
+The mild jaundice resolved with increased fluid intake, there was no need for phototherapy. This was most",breast milk,Correct
+BM,"On the day prior to discharge, her diet was advanced from clears to a regular diet. She continued to tolerate her diet without any nausea or vomiting and BM and continued to pass normal stool and gas without any pain. DISCHARGE MEDICATIONS: 1. Lisinopril 20 mg p.o. daily. 2. Zoloft 50 mg p.o. daily. In this sentence, BM means:","A. Bowel movement B. Blood pressure C. Body mass D. Blood pressure medication
+BM means: Bowel movement.
+On",bowel movement,Correct
+BM,"ADMISSION MEDICATIONS: Synthroid 125 mcg p.o. daily. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 48-year-old male with a past history is significant for colon cancer, status post left hemicolectomy in 1992 who presented in the Emergency Room with abdominal pain, which started that morning and had nausea, vomiting, hematemesis, hematochezia or bright red blood per rectum. He had 1 BM the morning of admission, which was soft. He had no other complaints of dysuria or fevers. In the Emergency Room as part of his initial evaluation, he was found CT of the abdomen to have mild to moderately distant loops of small bowel consistent with a partial small bowel obstruction without significant edema. In this sentence, BM means:","A. Bowel movement B. Blood pressure C. Blood count D. Blood type E. None of the above.
+ADMISSION MED",bowel movement,Correct
+BM,"She was seen in clinic with generalized weakness over a period of days to weeks; she had been recently treated for presumptive urinary tract infection with an antibiotic that neither she nor her son can remember, and still was not feeling well also so she presented back to the clinic today and x-rays taken showed reportedly increased loops of bowel. Her last BM was approximately 2-3 days ago. She also has had much worsening of her weakness and then was sent to the emergency room for further evaluation. In this sentence, BM means:","
+A. Bowel movement
+B. Bone marrow
+C. Blood pressure
+D. Blood urea nitrogen
+E.",bowel movement,Correct
+BM,"HISTORY OF CHEMOTHERAPY: None. KPS score: Approximately 90. ASSESSMENT AND PLAN: Mr. _%#NAME#%_ is a 67-year-old Caucasian male with stage T1 N2 BM 9 (IVA) moderately differentiated squamous cell carcinoma of the base of tongue. He has minimal medical comorbidities and his performance status is excellent. In this sentence, BM means:","
+A. Bone marrow
+B. Bone metastasis
+C. Bone marrow metastasis
+D. Bone",bone marrow,Correct
+BM,"His sounds are tympanic to percussion and very solid in the lower her half of his abdomen. Bowel sounds are not audible to auscultation. He did have a report of a large BM yesterday and has had loose stools since stool softeners had been applied to him. CARDIOVASCULAR: His heart rate is as somewhat boggy with slight mitral regurgitation. In this sentence, BM means:","A. Bowel movement B. Blood pressure C. Blood count D. Blood type 2.
+The patient is a 65-year",bowel movement,Correct
+BM,"She denies any palpitations, PND, or orthopnea. Gastrointestinal is notable for some waves of nausea. She did have one emesis this morning. She states her bowels are moving with her last BM on _%#MMDD2005#%_. She states they are brown in color and formed. Family are here and they concur with this. She denies any difficulty with urination. She has been without any burning or urgency. In this sentence, BM means:","
+  1. Bowel movement
+  2. Bilious material
+  3. Blood in the stool
+  4. Blood pressure",bowel movement,Correct
+BM,"REVIEW OF SYSTEMS: GENERAL: As above. Otherwise, she denies any numbness, tingling, any nausea, or any bladder or bowel incontinence. She had her last BM yesterday and was feeling a little bit constipated. PHYSICAL EXAMINATION: GENERAL: Pleasant lethargic female lying in bed, easily awakened, appropriate, oriented to place, person, and time. In this sentence, BM means:","
+A. Bowel movement
+B. Bone marrow
+C. Blood pressure
+D. Blood type
+E. Blood count
+The",bowel movement,Correct
+BM,"After no further episodes, feeds were started again on _%#MMDD#%_ with breastmilk or Enfamil Premature 20kcal/oz and later advanced to BM fortified to 24kcal/oz. At the time of discharge, he was breast feeding or bottling all of his feedings of Breastmilk with Enfacare fortified to 24kcal, and feeding on a cue based schedule. In this sentence, BM means:","breast milk.
+The patient was discharged home on _%#MMDD#%_ with a prescription for Enfacare ",bowel movement,Incorrect
+BM,"He is a retired salesman. REVIEW OF SYSTEMS: Remarkable for 5 pound weight loss over past couple of months; he describes occasional nausea and headache, and as above, he is quite preoccupied with his bowel function and demanding an enema. However, he has had frequent loose stools since the cholecystectomy, and had no BM for last 3 days, which has him quite concerned. He describes chronic slowness of urination with hesitancy. PHYSICAL EXAMINATION: GENERAL: The patient is well- appearing male in no acute distress. In this sentence, BM means:","A.
+B. C. D. E. Bowel movement. Bowel movement. Bowel movement. Bowel movement. Bowel movement",bowel movement,Correct
+BM,"2. Hypothyroidism. 3. Constipations. 4. CHF due to volume oeverload. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 61-year-old with history of ischemic dilated cardiomyopathy, chronic renal failure, diabetes and hypothyroidism presents with shortness of breath and constipation. The patient initially came because of the constipations. He felt some abdominal discomfort since Saturday and no BM for the last 4 days. He went to a local hospital where he received stool softener, did not get better, did not have BMs, so he decided to come to the ED here. In this sentence, BM means:",1. Bowel movement. 2. Blood pressure. 3. Body mass. 4. Blood methylation. HIST,bowel movement,Correct
+BM,"CARDIOVASCULAR: Denies edema, palpitations, DVTs and chest pain. GASTROINTESTINAL: She reports that she has had a decrease in appetite, has had an increase in difficulty stooling as in constipation. Denies abdominal pain, heartburn. She does have a history of GI bleed with her last admission in _%#MM#%_ and had her last BM 3 days ago. REVIEW OF SYSTEMS: GASTROINTESTINAL: She reports a decreased appetite and increase in problems with her bowel movements as under constipation. In this sentence, BM means:","
+Bowel movement.
+Blood pressure.
+Blood morphology.
+Blood morphology. This sentence is describing the",bowel movement,Correct
+BM,"The pain started 3-4 days prior to this admission. She denies fever, chills, nauseaor vomiting. She was constipated recentlt and was straining during BM. Abdominal pain became worse today and subsequently came to the emergency room for evaluation. CT scan of the abdomen and pelvis was done at the ED, which showed ruptured appendicitis but no free intraperitoneal air. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+Asked by J",bowel movement,Correct
+BM,"By DOL 25 (_%#MMDD2004#%_) he was able to take full-volume gavage feeds, and tolerated full-caloric feeds as of _%#MMDD2004#%_ at which time TPN was discontinued. He has been tolerating full feds of BM fortified to 26kcal. He is on Diuril and Aldactone to help his respiratory status. He is on NaCl supplementation. 6. Gastrointestinal: Lincoln exhibited reflux symptoms on DOL 6 (_%#MMDD2004#%_) with a gastric pH in the 3s, so he was placed in reverse Trendelenberg and started on ranitidine. In this sentence, BM means:",7. Genitourinary: Lincoln has been on a continuous infusion of dopamine since DOL 10 (_%#M,breast milk,Incorrect
+BM,"ASSESSMENT/RECOMMENDATIONS: Ms. _%#NAME#%_ is a young 22-year-old with severe progressive scleroderma who was admitted yesterday for coordination of her medical care. She is being considered for BM or stem cell transplant to combat this disease. She has severe restrictive lung disease with a normal CT exam of her lung parenchyma, suggesting that the lung disease is secondary to muscle weakness. In this sentence, BM means:","
+A. Bone marrow
+B. Bone mineral
+C. Bone mass
+D. Bone morphogenic
+E",bone marrow,Correct
+BM,"At the time of discharge, he was breastfeeding most of his feedings on cue-based schedule, as well as taking two bottles per day of BM fortified to 24 kcal. His weight at the time of discharge was 1958 gm with a head circumference of 31.5 cm and length of 43.5 cm. In this sentence, BM means:","
+A. Breast milk
+B. Blood meal
+C. Bone marrow
+D. Body mass
+This question is part of",breast milk,Correct
+BM,"Problems during the hospitalization included the following: 1. F/E/N - Trophic feeds were started on _%#MMDD2003#%_ (we waited to feed until his stool became heme negative.) He was slowly increased to a goal of 160 ml/kg/day and then to fortified BM once he tolerated the volume goal. He was advanced on his feedings slowly secondary to reflux. He was supplemented with TPN until he was able to tolerate full feeds. In this sentence, BM means:",2. F/E/N - He was started on a trial of Reglan 0.5 mg/kg/day on _,breast milk,Incorrect
+BM,"The patient has took these medications for the past two days without a relief. Actually, she stated her pain is worse today. She also reports pain w/ BM. She reports nonproductive cough and sore throat as well. She reports having cold-like symptoms for the past few days. She stated her nephew at home had similar URI symptoms. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+Asked by J",bowel movement,Correct
+BM,"Denies chest pain, shortness of breath, orthopnea, PND, or pedal edema. No cough, fevers or chills. She has not had a good BM for 2 weeks, but she has had a very poor intake. Reports falling because of weakness with the poor intake, bruising her nose and arms. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood count
+D. Blood type
+E. Blood sugar
+The correct answer",bowel movement,Correct
+BM,"RESPIRATORY: Lungs sounds are clear bilaterally to auscultation, easily to clear congestion with cough. CARDIOVASCULAR/HEART: S1, S2, no murmur, no rub. ABDOMEN: Bowel sounds are present. No tenderness. Last BM was yesterday. GENITOURINARY: No burning, frequency or odor issues. PERIPHERAL VASCULATURE: No edema bilaterally to the lower extremities. No ulcerations. In this sentence, BM means:","
+Bowel movement.
+Blood pressure.
+Blood morphology.
+Blood morphology. Bowel movement. Blood",bowel movement,Correct
+BM,"ENDOCRINE: Denies anorexia. HEME/LYMPH: Denies fever or chills. NEUROLOGIC: Complained of low back pain 6 out of 10 at present. Increased to 9 out of 10 at times. PHYSICAL EXAMINATION: 98.8, 92, 20, 165/77, 96% on room air. Last BM was _%#MMDD2005#%_. GENERAL: Alert, up in chair. HEENT: Hard of hearing. Glasses. No secretions. RESPIRATORY: Decreased breath sounds. CARDIOVASCULAR: Tachy. ABDOMEN: Bowel sounds present. In this sentence, BM means:","
+A. Blood pressure
+B. Bowel movement
+C. Body mass
+D. Blood count
+2. A 65-year",bowel movement,Correct
+BM,"The LUNGS are clear to auscultation. The HEART has a regular rate and rhythm without any murmurs noted. The ABDOMEN is benign. Left lateral tenderness is noted but desires need for BM. No localizing signs or symptoms or evidence of any surgical pathology appreciated. PELVIC, BREASTS, GENITOURINARY, and RECTAL deferred. EXTREMITIES without any significant edema noted. In this sentence, BM means:","
+The correct answer is (B). The patient is constipated.
+The patient is constipated. (B)
+The patient has",bowel movement,Incorrect
+BM,"Creatinine 0.76, total bilirubin 0.6. TSH 0.57. ALD 803. PATHOLOGY: UHH06-561 (_%#MMDD2006#%_) No evidence lymphoma. UHR06-84 (_%#MMDD2001#%_) BM involved by B-cell lymphoma. IMPRESSION: Mantle cell lymphoma with recurrence after autologous transplant. In this sentence, BM means:","Bone marrow.
+I have a question about the meaning of the word ""involved"" in the sentence. Does it mean ""aff",bone marrow,Correct
+BM,"Patient reports chest pain that feels like gas pain for the last 2 days. He denies nausea, vomiting, fever, chills. His last BM was on _%#MM#%_ _%#DD#%_, 2005, 1 day prior to admission, but he has not had any gas since. Patient denies any melena or hematochezia. In the emergency room, patient had an abdominal film taken, and that showed severe colonic obstruction. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+This question is part of",bowel movement,Correct
+BM,"The admission physical examination was positive for prematurity. Problems during the hospitalization included the following: 1. FEN: _%#NAME#%_ was on TPN from DOL #2 to DOL #13, after that he gradually started taking enteral feeds. He worked up to BM fortified to 26Kcal with good Wt gain. He was changed to breast milk fortified to 22Kcal in preparation for discharge. In this sentence, BM means:","2. FEN: _%#NAME#%_ was on TPN from DOL #2 to DOL #13, after",breast milk,Incorrect
+BM,"3. Ophthalmology: Follow-up with Dr. _%#NAME#%_ in 6 weeks. Discharge medications, treatments and special equipment: 1. Polytrim eye drops 2-3 drops in each eye QID. 2. TriViSol solution with iron 1 ml P.O q Daily. 3. BM fortified with Neosure to 22 Kcal/ oz ad lib on demand. . _%#NAME#%_ meets the AAP criteria for receiving Synagis. He received his first dose on _%#MMDD2006#%_ and will need monthly shots until the RSV season has ended. In this sentence, BM means:","A. Blood meal B. Breast milk C. Bone marrow D. Blood mucus
+A. Blood meal
+B",breast milk,Correct
+BM,"He has had well documented amylase and lipase elevations associated with his pancreatitis and his current visit is associated with a lipase of 3900. He presented at this time with last BM 36 hours prior to admission and was very typical of his recurrent pancreatitis. Because the pain persisted, he presented to the Emergency Room and was subsequently admitted to the hospital. In this sentence, BM means:","bowel movement.
+The patient has a history of recurrent pancreatitis. He has had well documented amylase and lipase elev",bowel movement,Correct
+BM,"Recommend Lexapro 10 mg p.o. q. day. I wonder if we should also consider Ritalin for a short-term 2.5 mg p.o. q.8h. a.m. and noon. 4. Bowels. Last BM, _%#MMDD#%_, monitor. 5. Goals of care. Will attempt to call the family tomorrow a.m. and will set up a family meeting. I spoke to the patient. She is tired of all the medical problems but unsure of what she wants to do, seems withdrawn Thank you for the opportunity to assist in the care of this patient. In this sentence, BM means:","A. Bowel movement. B. Blood pressure. C. Blood count. D. Blood type.
+A. Bowel movement.
+B",bowel movement,Correct
+BM,"DISCHARGE INSTRUCTIONS: _%#NAME#%_ is scheduled to follow up with Dr. _%#NAME#%_ _%#NAME#%_ at BMT clinic on Wednesday, _%#MM#%_ _%#DD#%_, 2006. He will also have labs at the BM clinic on Monday, _%#MM#%_ _%#DD#%_, 2006. It has been a pleasure to be involved in _%#NAME#%_'s medical care. Please do not hesitate to contact me with any further questions or concerns. In this sentence, BM means:","Bone Marrow.
+DISCHARGE INSTRUCTIONS: _%#NAME#%_ is scheduled to follow up with Dr.",bone marrow,Correct
+BM,"He states he has no difficulty urinating and that is PSA is also normal. He states he had diarrhea about three days ago and has had no BM since then; however, he states his appetite has not yet returned to normal. He did say he had gout several years ago in his left great toe, and though he does have arthritis in many joints, he had it significantly in his left knee a few years ago. In this sentence, BM means:","A.
+He states he has no difficulty urinating and that is PSA is also normal. He states he had diarrhea about",bowel movement,Incorrect
+BM,"Wound care per Plastics recommendation. We will continue the patient on 0.25% acetic acid dressing change q. shift with perineal irrigation after BM p.r.n. RN and ET nurse to teach the patient on how to perform her own dressing change prior to discharge to home. In this sentence, BM means:","bowel movement.
+The patient is to be on a low residue diet. The patient is to be on a low residue diet",bowel movement,Correct
+BM,"He does complain of dyspnea on exertion, anxiety, and tremor for about 2 years. He denied any palpitations between the episode 2 years ago, and the current episode. He reported 1 BM daily normally. Also complained of increased perspiration on the hands and soles for the last couple of years, and reported intermittent cough productive of yellow sputum for the last several years. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood malignancy
+D. Blood morphology
+E. Blood morphology",bowel movement,Correct
+BM,"INTERIM DIAGNOSES: 1. Pre B-cell ALL. 2. Hypofibrinogenemia. 3. Insomnia. 4. Hyponatremia. 5. Pulmonary nodule. PROCEDURES: 1. Diagnostic bone marrow biopsy on _%#MMDD2007#%_. BM revealed 100% cellularity with 96% blasts. The peripheral smear showed 94% blasts at this time. Flow cytometric analysis characterized this as a pre B-cell ALL. In this sentence, BM means:",1. Bone marrow. 2. Blood morphology. 3. Bone marrow biopsy. 4. B,bone marrow,Correct
+BM,"MOUTH/THROAT: Negative. LUNGS: Negative. HEART: Negative. GI: Negative, except the patient complains of having constipation on and off. She describes having a BM every 1 to 2 days, or every 3 days. GU: The patient states that she has symptoms of urgency, frequency, and incontinence over the past 2 months. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+Asked by J",bowel movement,Correct
+BM,"Feedings were started on _%#MMDD2005#%_ shortly after admission and she tolerated the increase in volume and strength of BM oral feeds and NG gavage Enfamil well. At the time of discharge, she was breastfeeding and bottling all of her feedings of 22 kcal BM and formula. Her weight at the time of discharge was 2318 gm with a head circumference of 35.5 cm and length of 45.5 Problem # 2: Jaundice _%#NAME#%_ had mild physiologic jaundice with a peak bilirubin of 7.6. She did not require any specific therapy. In this sentence, BM means:","A. Breast milk B. Bowel movement C. Blood meal D. Bone marrow
+Feedings were started on _%#",bowel movement,Incorrect
+BM,"He reports a history of shortness of breath for the past few days, but denies chest pain, palpitations, blurred vision or headache. He normally has a bowel movement every 2-3 days. His last BM was 2 days prior to this admission. In the emergency room the patient has received some Ativan and a dose of pain medication. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood count
+D. Blood type
+This question is part of Nursing",bowel movement,Correct
+BM,"Induction therapy, included intrathecal RSE, intrathecal methotrexate, vincristine, dexamethasone, daunorubicin, and PEG asparaginase. He had an LP and BM bone marrow on _%#MMDD2004#%_ that was negative for malignancy, and he has been unable to proceed with consolidation secondary to aspergillus and low blood counts. In this sentence, BM means:","
+A. Bone marrow
+B. Blood marrow
+C. Bone marrow biopsy
+D. Bone marrow",bone marrow,Correct
+BM,"Feedings were started on _%#MMDD2006#%_, and she tolerated the increase in volume and strength of. At the time of discharge, she was tolerating her feedings of BM to 24 kcal/oz with Similac HMF via NG tube, 17 mL every 2 hours. Her weight at the time of discharge was 1216 gm with a head circumference of 25.5 cm and length of 39 cm. In this sentence, BM means:","
+A. Breast milk
+B. Breast milk fortifier
+C. Breast milk with formula
+D. Breast milk with human",breast milk,Correct
+BM,"She passed the ABR hearing screen test on _%#MMDD2005#%_. Immunizations: Hepatitis B vaccine was given on _%#MMDD2005#%_. _%#NAME#%_ was discharged on BM or Enfamil 20 with Fe taking 15-60 ml every 2-3 hours and/or attempting breast-feeding every 2-3 hours ALD with minimal volumes. In this sentence, BM means:","
+A. Breast milk
+B. Blood meal
+C. Breast milk
+D. Blood meal
+This question is part of",breast milk,Correct
+BM,"2. Dyspnea. Denies dyspnea, has O2 per nasal cannula. Recommend Roxanol 5-10 mg p.o. sublingual q.2 hours p.r.n. at discharge. 3. Constipation. BM yesterday, will monitor. 4. Anxiety. Appears relaxed at this time. Recommend Ativan solution 0.5-1.0 mg p.o./sublingual q.4 hours p.r.n. at discharge. In this sentence, BM means:","A. Bowel movement. B. Blood pressure. C. Blood count. D. Blood type.
+3. Constipation. BM",bowel movement,Correct
+BM,"7. Ambien 5 mg every night p.r.n. insomnia. 8. Mylanta 30 mL every 4 hours p.r.n. 9. Milk of magnesia 30 mL by mouth every other day if no BM. 10. Fleet enema 133 mL every day p.r.n. constipation. 11. Oxycodone 5-7.5 mg every 4 hours p.r.n. pain. 12. Lidoderm patches 5% 1-2 patches apply to the skin on in the morning and off in the p.m. near the surgical site. In this sentence, BM means:",1. Bowel movement 2. Barium meal 3. Bone marrow 4. Blood meal 5. None,bowel movement,Correct
+BM,"GASTROINTESTINAL: Reports decreased appetite, negative for constipation. Does have some abdominal pain with recurrence of pancreatitis. Denies heartburn, last BM was earlier today. MUSCULOSKELETAL: He has left-sided weakness both upper extremity and lower extremity which is new. NEUROLOGIC: Reporting the same balance and dizziness issues related to the left field deficits on upper and lower extremities. In this sentence, BM means:","
+A. Bowel movement
+B. Bone marrow
+C. Blood pressure
+D. Blood morphology
+Asked by K",bowel movement,Correct
+BM,"Both of these studies were normal with no evidence of intracranial hemorrhage. Ongoing problems and suggested management: 1. FEN/GI: _%#NAME#%_ is tolerating gavage feeds of 45 cc of BM 24 q3 hours. He is also taking breastfeeds of 15-25 ml q 8 hours. 2. RESP: _%#NAME#%_ continues on caffeine citrate 10 mg PO/NGT qd. In this sentence, BM means:","1. 2. 3. 4.
+Blood meal Breast milk Bone marrow Bronchial muc",breast milk,Incorrect
+BM,"We were able to start parenteral nutrition on _%#MMDD2007#%_. He was maintained on this until _%#MMDD2007#%_, when he was tolerating enough feedings via the enteral route. Feedings were started on _%#MMDD2007#%_, and he tolerated the increase in volume and strength of BM and Enfamil 20 kcal/oz. At the time of transfer, he was bottling most of his feedings of Enfamil 20 kcal/oz with gavage supplementation, 37 mL every 3 hours as well as breastfeeding ad lib. In this sentence, BM means:","
+A. Breast milk
+B. Blood meal
+C. Bone marrow
+D. Breast milk
+Asked by",breast milk,Correct
+BM,"She was treated with 48 hours of ampicillin and gentamicin while her blood cultures were pending. This problem has resolved. Ongoing problems and suggested management: * FEN: _%#NAME#%_ is currently taking BM fortified with Enfacare to 24 kcal/oz. She is on an adlib schedule and is tolerating this very well. She also receives tri-vi-sol with iron. * CV/RESP: _%#NAME#%_ has been stable on room air for quite some time. In this sentence, BM means:","* A.
+B. Breast milk. C. Blood meal. D. Bone marrow.
+She was treated with 4",breast milk,Correct
+BM,"DISCHARGE MEDICATIONS: 1. Benefiber 1 packet p.o. t.i.d. for diarrhea in 60 mL of beverage of choice. 2. Immodium 2 mg p.o. q.i.d. and as needed for loose BM. Up to 16 mg/24 hours. 3. Zinc sulfate 220 mg p.o. daily. 4. Multivitamin with minerals, 1 daily. 5. Topamax 100 mg p.o. b.i.d. for seizures. In this sentence, BM means:","A. Bowel movement. B. Blood pressure. C. Body mass. D. Blood mucus.
+DISCHARGE MEDICATION",bowel movement,Correct
+BM,"She reports that _%#NAME#%_ is latching well and does swallow and suck. Mom also reports that her milk ""came in"" on the evening prior to admission. Mom noted one wet and one BM on the day of admission. _%#NAME#%_ had one wet and two stools on the day prior to admission. Her birth weight was 8 lb, 1 oz. Mom's blood type was A negative. In this sentence, BM means:","
+  1. Bowel movement
+  2. Breast milk
+  3. Blood type
+  4. Birth weight
+  5",bowel movement,Correct
+BM,"1. Continued growth and development: We recommend the breast milk feedings be fortified to 24 kcal/oz with human milk fortifier. She is currently receiving BM 24 kcal/oz, 24 cc every 3 hours. _%#NAME#%_ is a good candidate to receive Synagis during the upcoming RSV season. In this sentence, BM means:","
+A. Breast milk
+B. Blood meal
+C. Bone marrow
+D. Bone marrow
+This question is",breast milk,Correct
+BM,"He passed the ABR hearing screening test. Immunizations: none given _%#NAME#%_ was discharged on 24Kcal BM fortified with Enfacare on an ALD schedule. The parents were asked to make an appointment for their child to see you within one week. In this sentence, BM means:","A. Breast milk B. Blood meal C. Bone marrow D. Bowel movement E. None of the above.
+He",breast milk,Correct
+BM,"She has no specific history of TB exposure, no cardiac disease or diagnoses. Her GI review is positive for poor appetite, slight nausea. She has had no BM activity since her surgery. She has no history of diabetes, hypertension, or blood dyscrasia. She has no prior history of neuropathy. The patient describes a long history of left flank and back pain, both during and before her pregnancy, and was using ibuprofen and prescribed pain medications on a fairly regular basis. In this sentence, BM means:","
+A. Bowel movement
+B. Bone marrow
+C. Blood pressure
+D. Blood sugar
+E. Blood urea nit",bowel movement,Correct
+BM,"Jaundice should improve as baby tolerates full feeds and begins stooling. Discharge medications, treatments and special equipment: 1. Gavage BM feeds at 45mL every three hours until breast feeds are adequate. Discharge measurements: Weight 2770 gms; length 47 cm; OFC 33 cm. In this sentence, BM means:","breast milk.
+The nurse is caring for a client with a diagnosis of jaundice. The nurse would expect the client",breast milk,Correct
+BM,"He was out of bed and feeling much better. The patient was voiding well on his own within 2 days postoperatively, and began to pass gas and a BM indicating that we could advance his diet. He started with a clear liquid diet, and by the time of discharge he was tolerating a full liquid diet without incident. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+This question is part of",bowel movement,Correct
+BM,"PKU/galactosemia/hypothyroidism/hemoglobinopathy/adrenal hyperplasia screens were sent and the results are pending at discharge. She passed the ABR hearing screening test. Immunizations: none Brianna was discharged on TPN and beginning feeds of 5cc q 3 hours gavaged of BM. Thank you again for allowing us to share in the care of your patient. In this sentence, BM means:","Breast Milk.
+I have a friend who is a nurse and she told me that BM means bowel movement. I was shock",breast milk,Correct
+BM,"She reports stools that have become small and caliber and has been having to strain more frequently when she was having a BM. She was referred by her primary doctor as having a positive rectal examination. She then underwent a colonoscopy that showed an obstructing lesions in the distal colon. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement
+C. Bowel movement
+D. Bowel movement
+This question is part of",bowel movement,Correct
+BM,"A referral for future dosing has been sent to MVNA. Ongoing problems and suggested management: * FEN: _%#NAME#%_ was discharged on BM fortified with Enfacare to 22 cal/oz on an ad lib on demand schedule. For preterm infants with suboptimal post-natal growth or ongoing osteopenia, we suggest a fortified post-discharge formula. In this sentence, BM means:","breast milk.
+A referral for future dosing has been sent to MVNA. Ongoing problems and suggested management: * F",breast milk,Correct
+BM,"Her left upper quadrant abdominal pain which is crampy and has awoken her from sleep. She has positive nausea. No vomiting or diarrhea. Positive BM and passing gas. Pain is not relieved with Roxicet. PAST MEDICAL HISTORY: 1. Obesity. She has lost approximately 40 pounds since her 2002 Roux-en-Y gastric bypass at HCMC. In this sentence, BM means:","
+A. Bowel movement
+B. Biliary motility
+C. Bowel movement
+D. Bowel movement
+This question is",bowel movement,Correct
+BM,"Continue to work on speech and swallowing and cognition. He is stand- by assist with grooming. Mild complaint of left neck pain and mouth sores. Last BM was _%#MMDD2005#%_. PHYSICAL EXAMINATION: VITAL SIGNS: Temperature 96.6, pulse 77, respiratory rate 18, blood pressure 124/72, oxygen saturation 96% on room air. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Body mass
+D. Body mass index
+E. Body mass index
+This",bowel movement,Correct
+BM,"2. AMS - workup in progress 3. CMV viremia - treatment with Valcyte started 4. anemia/thrombocytopenia - high LDH and low haptoglobin suggests intravascular hemolysis (ie TTP-HUS) although no evidence on smear, pancytopenia could certainly be explained by active CMV viremia -> BM suppression, follow now but would treat if high clinical suspicion I was present and participated in this evaluation and agree with the fellow's note above. In this sentence, BM means:","bone marrow.
+1. AMS - workup in progress 2. CMV viremia - treatment with Valcy",bone marrow,Correct
+BM,"The patient denied any history of fevers, chills, hematochezia or melena. She is currently on a puree diet and has been tolerating it, aside from the pain. The last BM was the morning of presentation. Past medical history is significant for status post gastric bypass revision with ventral herniorrhapy in _%#MM#%_ of 2002, status post right inguinal hernia repair, status post cholecystectomy, status post appendectomy. In this sentence, BM means:","
+A. Bowel movement
+B. Barium meal
+C. Bone marrow
+D. Blood meal
+E. Bow",bowel movement,Correct
+BM,"My key findings: CC: ALL. HPI: Tibial pain led to MRI and biopsy confirming ALL in tibia. Rest of w/u for ALL (CNS and BM) Exam: Leg casted, no adenopathy or hepatosplenomegaly. In this sentence, BM means:","Bone marrow.
+What does BM mean? BM stands for Bone marrow. This definition appears very rarely.
+The meaning",bone marrow,Correct
+BM,"She remained on TPN until day of life 11. Enteral feeds were initiated on day of life #3 and at discharge she was taking BM ALD successfully. She also received intermittent diuretics for fluid overload. _%#NAME#%_ was started on iron supplements on day of life 18. 2. RESP: _%#NAME#%_ was initially intubated and received surfactant replacement therapy for respiratory distress prior to transport to FUMC. In this sentence, BM means:","A.
+B. C. D. E. F. G. H. I. J. K. L. M. N. O",breast milk,Incorrect
+BM,"He denies any further chest pain. Aside from this, he does describe a very sore mouth that has been bothersome over the last three to four days. He also notes ongoing constipation. He did take Milk of Magnesium Citrate approximately three days ago with a very large BM, however he denies any further bowel movement since that time. REVIEW OF SYSTEMS: Constitutional - he describes ongoing anorexia, as well as mild weight loss. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Body mass
+D. Body mass index
+E. Body mass index
+This",bowel movement,Correct
+BM,"GENERAL: Alert, cooperative, oriented to time and place. MUSCULOSKELETAL: No significant changes in strength sensation on the left. GENITOURINARY: Continent of urine. GASTROINTESTINAL: Last BM _%#MMDD2005#%_. CHEST: Clear. HEART: Regular rate and rhythm. When the patient was seen the patient had a decreased blood pressure, was tired, and had some blurred vision in therapy. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood count
+D. Blood sugar
+Asked by Jasmine,",bowel movement,Correct
+BM,"She was discharged to home after 2 days, but continued to have abdominal pain and returned with complaints of cramping and nausea and some vomiting of a nonbilious, nonbloody emesis. On the day of admission, she was unable to keep any of her medicine down. She reports her last BM was the day prior to her admission and that it was hard and painful, but nonbloody. She also complained of some mild dysuria. She denied fevers and also reports decreased p.o. intake in the last 24-48 hours. In this sentence, BM means:","
+A. Bowel movement
+B. Blood pressure
+C. Blood urea nitrogen
+D. Blood urea nitrogen
+",bowel movement,Correct
+BM,"Blood cultures obtained upon admission were negative. 3. _%#NAME#%_ was given TPN. Enteral feedings were initiated and advanced without difficulty. She is currently on full enteral feedings with BM fortified to 24 kcal/oz at 24 cc every 3 hours. Feedings were fortified on _%#MMDD2003#%_. 4. Neuro: _%#NAME#%_ received a head ultrasound on _%#MMDD2003#%_ at one week of age to rule out IVH. In this sentence, BM means:","A. Blood Meal B. Breast Milk C. Body Mass D. Brain Mass
+Blood cultures obtained upon admission",breast milk,Correct
+BM,"4. Darbepoetin 40 mcg injections, 1 injection subcutaneously weekly for anemia of chronic disease. 5. Theravac 283 mg enema rectally every other day if no BM. 6. Colace 200 mg tablets b.i.d. 7. Fondaparinux 2.5 mg injections subcutaneously daily for DVT prophylaxis. 8. Lasix 40 mg 1 tablet daily. 9. Apresoline 100 mg tablets 1 tablet q.i.d. for blood pressure, hold if systolic pressure is less than or equal to 90. In this sentence, BM means:","A. Blood pressure. B. Bowel movement. C. Body mass. D. Blood methylation.
+4. Darbepo",bowel movement,Correct
+BM,"Hematology recommended a peripheral blood smear, which showed marked normochromic normocytic anemia, moderate leukopenia, reactive lymphocyte morphology with occasional BM immunoblasts and pre-B cells. Given that _%#NAME#%_ is immunosuppressed decision was made to do a bone marrow biopsy, which did show HSV6. At the time of discharge _%#NAME#%_'s WBC was 2.3, hemoglobin 7.9 with an absolute neutrophil count of 0.1. PROBLEM #5: Dermatology: A Dermatology consultation was obtained and the rash was biopsied and found to be most likely a viral exanthem. In this sentence, BM means:","
+A. Bone marrow
+B. Bone marrow biopsy
+C. Bone marrow aspirate
+D.",bone marrow,Correct
+BM,"She is incontinent of both feces and urine. She does still have occasional urine output. However, this is chronic. She has no increased abdominal distention and is currently still passing flatus and did have some formed BM times two yesterday. REVIEW OF SYSTEMS: No cough, no shortness of breath, no focal pain. In this sentence, BM means:","
+A. Bowel movement
+B. Bowel movement times two
+C. Bowel movement times three
+D. Bowel movement times four",bowel movement,Correct
+BM,"Telemetry monitoring during the course of the hospitalization consistently demonstrated sinus rhythm with no ectopy or fibrillation. It was postulated that this was likely a vasovagal event, in association with her large BM. The patient underwent physical and occupational evaluation and was found to be somewhat weak and frail. In this sentence, BM means:","
+A. Body mass
+B. Bowel movement
+C. Blood pressure
+D. Blood sugar
+E. Blood urea nitrogen",bowel movement,Correct

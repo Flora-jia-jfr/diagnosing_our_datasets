@@ -1,0 +1,383 @@
+sf,input_text,generated_output,ground_truth,judgement
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise negative per 10 system review. PHYSICAL EXAMINATION: GENERAL: Well-developed elderly white female in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear with pale conjunctivae. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:"," C&S means ""Comprehensive and Systematic."" It is a term used in medical documentation to describe a thorough examination of a patient's body systems",conjunctivae and sclerae,Incorrect
+C&S,"3. Occasional diverticula seen. Suspect this is ischemic colitis, rule out Crohn's colitis, infectious colitis. PLAN: 1. Await stool for C&S. 2. Continue IV Cipro and Flagyl. 3. IV fluids and supportive care. 4. Check CT scan of abdomen and pelvis next. In this sentence, C&S means:","
+
+C&S stands for Culture and Sensitivity, which is a test performed on a sample of body fluid or tissue to determine the presence of specific",culture and sensitivity,Correct
+C&S,"I would check a factor V Leiden, a factor 2 mutation, and lupus anticoagulant when she is off anticoagulation. A factor C and protein C&S can be checked. I would recommend Lovenox 1 mg/kg b.i.d. for 6 weeks. The duration of anticoagulation can be prolonged. If any of the above factors are positive or she can be on a prophylactic dose of Lovenox after the six weeks if the above factors are positive. In this sentence, C&S means:","
+
+* Factor C and Protein C&S can be checked.
+
+The sentence is grammatically correct and the meaning is clear. The only",protein C and protein S,Correct
+C&S,"HABITS: Nonsmoker, no alcohol. REVIEW OF SYSTEMS: GI as noted, otherwise negative 10-point review for this particular admission. PHYSICAL EXAMINATION: GENERAL: A thin, elderly white female currently in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a 10-point review of systems. It is a systematic",conjunctivae and sclerae,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise negative per 10 system review. PHYSICAL EXAMINATION: GENERAL: Well-developed, overweight white female in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:"," C&S stands for ""Comprehensive and Systematic."" It is a term used in medical terminology to describe a thorough examination of a patient's body",conjunctivae and sclerae,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted, and otherwise non-contributory per 10 system review. PHYSICAL EXAMINATION: GENERAL: Sallow-complected white female in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:"," C&S stands for ""Cerebrals and Systemic,"" which is a mnemonic used to remember the components of a head and neck",conjunctivae and sclerae,Incorrect
+C&S,"Negative for hematologic, immunologic and endocrine problems. Negative for musculoskeletal and neuropsych. PHYSICAL EXAMINATION: GENERAL: Well-developed, elderly white male in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear, oropharynx benign. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+1. Complete blood count
+2. Comprehensive metabolic panel
+3. Cardiac examination
+4. Chest x-ray
+
+The answer",conjunctivae and sclerae,Incorrect
+C&S,"Estimated blood loss less than 20 cc. The patient is strongly advised and encouraged to quit smoking to prevent recurrent thrombosis. The hypercoagulability workup for protein C&S, homocysteine and factor V Leyden are pending at the time of dictation. Fasting lipid panel showed total cholesterol of 201, HDL 25, LDL 83 and triglycerides 467. In this sentence, C&S means:","
+
+A: Protein C&S
+
+B: Hypercoagulability workup for protein C&S, homocysteine and factor V",protein C and protein S,Correct
+C&S,"White count of 23,400, hemoglobin 8.7 and platelet count 474,000. Blood sugar is 85. Chest x-ray with stable moderate CF changes, with right upper lobe nodular opacities. Urine C&S is so far negative. Recent arterial blood gases with pH 7.47, pCO2 46, pO2 78, bicarbonate 33 on 3 liters of O2 with a 95% saturation. In this sentence, C&S means:","
+
+A. Culture and sensitivity
+B. Complete blood count
+C. Chest and sinus radiographs
+D. Urinary tract infection screen
+",culture and sensitivity,Correct
+C&S,"She has had a fibrinogen level of 395. Her liver panel is normal. Beta hCG is negative. Other lab tests that have been ordered by the hospitalist staff include factor V Leiden, prothrombin gene mutation, protein C&S, lupus anticoagulant, antithrombin III and anticardiolipin IgG and IgM. PHYSICAL EXAMINATION: GENERAL: She is a pleasant, somewhat apprehensive female, does not appear to be in any distress. In this sentence, C&S means:","
+
+A: C&S stands for Protein C&S, which are tests that have been ordered by the hospitalist staff to assess the patient",protein C and protein S,Correct
+C&S,"PHYSICAL EXAMINATION: GENERAL: Cachectic-appearing elderly white male with short-term memory difficulties in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion HEART: Regular rhythm. No murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals & Sensations."" It is a common abbreviation used in medical records to describe a",conjunctivae and sclerae,Incorrect
+C&S,"LABS: Yesterday, white count was 14,900 with hemoglobin at 14, oral platelet count, other labs unremarkable. Flex sig: Please see report. Stool of C&S, O&P positive for Gram stains, negative for O&P. C&S pending. ASSESSMENT: 1. Hematochezia. 2. Flexible sigmoidoscopy indicating ulcer and patchy inflammation in the sigmoid area. In this sentence, C&S means:","
+
+C&S stands for Culture and Sensitivity. It is a laboratory test that is performed to determine the susceptibility of a microorganism to different",culture and sensitivity,Correct
+C&S,"PHYSICAL EXAMINATION: GENERAL: Elderly white male with flat affect lying in bed in no acute distress. VITAL SIGNS: Stable, afebrile HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medicine to describe a comprehensive and systematic examination of a",conjunctivae and sclerae,Incorrect
+C&S,"Positive for gastrointestinal as noted. PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, well-nourished-appearing white male in no acute distress. VITAL SIGNS: Stable. Temperature 100.2 max last night. HEENT: C&S clear, oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. ABDOMEN: Mildly distended, soft with voluntary guarding left side, no organomegaly or masses detected. In this sentence, C&S means:","
+
+Answer: Clinical and surgical
+
+
+Question: Context: The patient is a female, a former smoker, who presented with a 2-",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed, uncomfortable-appearing white male lying in the ICU on a PCA pump. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S means ""Cerebrals and Sensations."" It is a term used in physical examination to assess the patient's level",conjunctivae and sclerae,Incorrect
+C&S,"Positive for musculoskeletal and positive for neuropsych, with depression. PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, well-nourished-appearing white male in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a term used in physical examination to describe the examination of the",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Elderly white female lying in bed wearing O2. Comfortable at rest. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion HEART: Regular rhythm with grade 2/6 systolic murmur heard throughout precordium. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medicine to describe a comprehensive and systematic examination of a",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed, well-nourished appearing elderly white female, alert and oriented in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S means ""Cerebrals and Systemic"" examination. It is a comprehensive examination of the patient's head and body.",conjunctivae and sclerae,Incorrect
+C&S,"Gastrointestinal as noted. PHYSICAL EXAMINATION: GENERAL: The patient is a demented, pleasant elderly white female in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx with poor dentition. NECK: Without masses. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a term used in physical examination to describe the examination of the",conjunctivae and sclerae,Incorrect
+C&S,"She will also need to establish herself with a primary care doctor within the next week to follow up on the pending lab results, protein C&S. She will need consultation with GYN. The patient will make that with Dr. _%#NAME#%_ _%#NAME#%_, is advised for tomorrow. She will need consultation with hematology. In this sentence, C&S means:","
+
+* **C&S** (C&S) stands for **C**hole **&** **S**tool examination.",protein C and protein S,Incorrect
+C&S,"CBC normal. Dilantin level is subtherapeutic at less than 3. Liver function test normal. Albumin 4.2. Calcium level is normal. Urine C&S is negative. Chest x-ray with cardiomegaly and hilar adenopathy, no focal lesions. CT of the head with encephalomalacia present in areas of previous metastases, post radiation. In this sentence, C&S means:","
+
+A: Urine Culture and Susceptibility (C&S) is a laboratory test that identifies the types of bacteria or fungi in a",culture and sensitivity,Correct
+C&S,"Otherwise noncontributory. PHYSICAL EXAMINATION: Well-developed, thin, elderly white female in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. No crepitus of thorax or neck area. LUNGS: Clear to A&P. CARDIAC: Regular rhythm. No murmurs, rubs or gallops. ABDOMEN: Soft, scaphoid, nontender without any organomegaly or masses. In this sentence, C&S means:","
+
+1. Complete and thorough examination
+2. Clear and open
+3. Confirm and verify
+
+The answer is 2. C&",conjunctivae and sclerae,Incorrect
+C&S,"4. Pelvic ultrasound with verbal report indicating left ovarian cyst versus ectopic pregnancy. PLAN: 1. GYN evaluation to be obtained. 2. Check for stool C&S and C. difficile toxin titer. 3. Hydration. 4. Further plans can then be made. In this sentence, C&S means:","
+
+A: Culture and sensitivity (C&S) is a laboratory test that identifies the specific bacteria or fungi causing an infection, and determines their",culture and sensitivity,Correct
+C&S,"CHIEF COMPLAINT: Patient noted to have frequent PVCs in the PACU following surgery. HISTORY OF PRESENT ILLNESS: The patient is a 78-year-old gentleman with history of pulmonary emboli, protein C&S deficiency, thoracic aneurysm and hypertension who presents for an outpatient repair by Dr. _%#NAME#%_ for a ruptured right quadriceps tendon. Intraoperatively, he was doing well. In this sentence, C&S means:","
+
+* Cerebral venous sinus thrombosis
+* Chronic venous insufficiency
+* Cerebral venous sinus thrombosis and protein C deficiency
+* Chronic venous",protein C and protein S,Incorrect
+C&S,"SOCIAL HISTORY: Otherwise, noncontributory. REVIEW OF SYSTEMS: GI as noted, otherwise noncontributory. PHYSICAL EXAMINATION: GENERAL: Well-developed, obese, elderly white female in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+Answer: C&S stands for ""Cerebrals and Systemic,"" which is a term used in physical examination to refer to the",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, pregnant white female in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a term used in medical terminology to describe a comprehensive physical examination",conjunctivae and sclerae,Incorrect
+C&S,"Will follow with serial troponins. An echocardiogram will be ordered accordingly and also receive Tylenol p.r.n. As for his gastroesophageal reflux disease, he will receive Zantac 75 mg p.o. daily. Fasting lipids as well as UA with micro and C&S has been ordered as well. Also, I will obtain a CMP, TSH, magnesium and phosphorous level. If the patient remains stable clinically, he can be discharged home and an outpatient stress test will continue ordered for him accordingly. In this sentence, C&S means:","
+
+* C&S stands for ""creatinine and sodium"" (which are part of the urinalysis results).
+
+* Tyl",culture and sensitivity,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well developed, thin white female in distress because of abdominal pain. She points to the right lower quadrant area. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to AP. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+A: C&S stands for ""Cerebrals and Systemic"", which is a term used in medical terminology to describe a comprehensive",conjunctivae and sclerae,Incorrect
+C&S,"FAMILY HISTORY: History of alcoholism in the family. REVIEW OF SYSTEMS: GI as noted, otherwise negative per 10 system review. PHYSICAL EXAMINATION: GENERAL: Obese tearful white female in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. No icterus. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""C&S"" which is an abbreviation for ""Comprehensive and Systematic."" It is often used in",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Elderly white male with fine ecchymoses located over her arms, upper chest. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear, no icterus. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Some crackles heard throughout. HEART: Irregular rhythm, no murmurs, rubs, gallops. Spider angiomata noted on anterior chest well. In this sentence, C&S means:","
+
+A: C&S stands for ""Cerebrovascular & Systemic"", which is a comprehensive examination of the patient's body systems,",conjunctivae and sclerae,Incorrect
+C&S,"She may have other causes for pain, including GYN, rule out abscess or other possibility. There is no current evidence of toxic megacolon on physical examination. Will check for C. Difficile and stool C&S for infectious ______________. CT scan of the abdomen will be obtained. PLAN: 1) CT scan of the abdomen and pelvis to be obtained. In this sentence, C&S means:","
+
+A: Culture and sensitivity
+
+Question:
+The CT scan of the abdomen and pelvis shows a dilated colon with air-fluid levels,",culture and sensitivity,Correct
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is an elderly, obese white male in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx with a left facial droop. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. Healed sternotomy. In this sentence, C&S means:","
+
+A: C&S stands for ""Comprehensive and Systematic,"" which is a term used to describe a physical examination that is thorough and",conjunctivae and sclerae,Incorrect
+C&S,"No specific change in management, however, would occur if this diagnosis were made at this point in time. RECOMMENDATIONS: 1. Continue advancing her diet. 2. Stool C&S mainly to check for enteropathogenic E. coli. 3. Colonoscopy in four weeks, will schedule this. 4. Oral antibiotics and at this point would consider her for Augmentin or Keflex. In this sentence, C&S means:","
+
+A: Stool Culture and Sensitivity (C&S) mainly to check for enteropathogenic E. coli. The doctor recommends continuing to",culture and sensitivity,Correct
+C&S,"5. Cerebrovascular accident with left hemiplegia and dysphagia. She has a feeding tube. 6. History of atrial fibrillation and deep venous thrombosis on Coumadin therapy for a hypercoagulable state with a protein C&S deficiency per her old record. 7. Thalamic hemorrhage stroke. She was seen in Mayo Clinic at that time at St. Mary's Hospital. 8. History of peptic ulcer bleeding. 9. Diabetes mellitus. In this sentence, C&S means:","
+
+* Cerebrovascular accident with left hemiplegia and dysphagia.
+* Feeding tube.
+* Atrial",protein C and protein S,Incorrect
+C&S,"No organomegaly or masses. Normoactive bowel sounds. Extremities unremarkable. Neurologic exam grossly intact. LABORATORIES: Normal white count and hemoglobin. Normal liver profile. Stool C&S pending. CT scan demonstrating thickened right- sided colon from cecum to hepatic flexure with some fat stranding and a few diverticula seen in the area. In this sentence, C&S means:","
+
+A. Culture and sensitivity
+B. Complete blood count
+C. Stool culture and sensitivity
+D. Computed tomography scan
+
+",culture and sensitivity,Correct
+C&S,"a. Hypercoagulable workup at that time was negative. This included normal antithrombin III, negative factor V Leiden, negative prothrombin mutation negative lupus inhibitor. Normal homocystine. Normal ANA. Normal protein C&S. studies. b. MRI/MRA of the brain showed proximal stenosis of the vertebral arteries bilaterally as well as distally at both vertebral arteries and the basilar artery secondary to her atherosclerosis versus fibromuscular dysplasia or vasculitis unchanged compared with _%#MMDD1999#%_ and acute infarct in the left lateral and posterior temporal lobe, left lateral occipital lobe, probably in the distribution of the left posterior cerebral artery and posterior temporal branch. In this sentence, C&S means:"," ""normal homocystine. normal protein C&S."" The patient's MRI/MRA of the brain showed the following:
+
+* Pro",protein C and protein S,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, well-nourished-appearing white female in no acute distress, anxious. VITAL SIGNS: Stable. Blood pressure and pulse unremarkable, temperature 101.3 orally. HEENT: C&S clear. Oropharynx benign. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a term used in medical terminology to describe a comprehensive physical examination",conjunctivae and sclerae,Incorrect
+C&S,"A hypercoagulable panel was drawn to evaluate for any hypercoagulable disease state. These included factor V Leiden, activated protein C, protein C&S, homocysteine, antithrombin III, G20210A mutation, lupus inhibitor, and anticardiolipin antibody. These are unlikely to reveal any positive findings, but should be followed up as an outpatient. In this sentence, C&S means:","
+
+* **C&S**: Complete blood count and coagulation profile.
+
+The patient was discharged home on the following medications:
+
+*",protein C and protein S,Incorrect
+C&S,"DISCHARGE DIAGNOSES: 1. Frequent premature ventricular contractions. 2. Status post quadriceps tendon repair. OTHER DIAGNOSES: 1. History of pulmonary emboli. 2. Glaucoma 3. Hypertension 4. Protein C&S deficiency 5. Tobacco abuse 6. Possible underlying chronic obstructive pulmonary disease. CONSULTS: None. IMAGING STUDIES: 1. Echocardiogram study shows no significant valve disease. In this sentence, C&S means:"," 1. Clinical and laboratory data.
+
+SOLUTION: Clinical and laboratory data (C&S) includes 1. Frequent premature ventricular contractions and",protein C and protein S,Incorrect
+C&S,"ABDOMEN: Slightly distended and tympanitic with palpable bowel loops and hyperactive bowel sounds, mild tenderness in the lower abdominal area without rebound or guarding, no organomegaly or masses. EXTREMITIES: 1+ peripheral edema. LABORATORY: Hemoglobin 10.2. Electrolytes unremarkable. Stool cultures negative for C. diff yesterday, C&S pending. ASSESSMENT: 1. Diarrhea in the context of longstanding as well as acute use of antibiotics. In this sentence, C&S means:"," Culture and sensitivity.
+
+2. Diarrhea with 1+ peripheral edema.
+3. Abdominal distention and hyperactive bowel sounds.
+",culture and sensitivity,Correct
+C&S,"3. I would check a hypercoagulable workup, including factor V genetic mutation and factor 20210A genetic mutation and also check an antithrombin activity, protein C&S, cardiolipin antibody and homocysteine level. 4. I would manage his pain with Percocet and if he needs IV medication, I would use morphine 2-4 mg IV q.3h. as needed for pain. In this sentence, C&S means:","
+
+* Checking protein C and protein S levels
+* Checking antithrombin activity
+
+The answer is: Checking protein C",protein C and protein S,Correct
+C&S,"She has not seen any red blood. She has had urgency and lower abdominal cramping. She has had some nausea without vomiting. Stool cultures have been negative for C&S and one negative for C. diff toxin titer. The patient has also been started on some other new medications as an outpatient for her heart, none of which have been thought to contribute to her current problem. In this sentence, C&S means:","
+
+A: Cultures of stool have been negative for common pathogens (C&S).
+
+
+Problem: Given the question: A patient presents",culture and sensitivity,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed, pale-appearing, white male, in no acute distress. VITAL SIGNS: Stable. Currently afebrile. HEENT: C&S clear with pale conjunctivae. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Specific."" It is a term used in medical terminology to describe a physical examination that includes a detailed",conjunctivae and sclerae,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted. Otherwise negative per 10-system review. PHYSICAL EXAMINATION: GENERAL: Well-developed, well-tanned-appearing, white male, with intermittent chest pain. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion. CARDIAC: Regular rhythm. No murmurs, rubs or gallops. In this sentence, C&S means:"," C&S means ""Comprehensive and Systematic."" It is a term used to describe a comprehensive and systematic review of a patient's medical history,",conjunctivae and sclerae,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted. Otherwise negative for constitution, negative for eyes except wearing contacts, negative for ear problems, negative for pulmonary, cardiac, hematologic, immunologic, endocrine, musculoskeletal, and neuropsych. Negative for GU. PHYSICAL EXAMINATION: Well-developed, overweight white male in no acute distress. Vital signs stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to A&P. CARDIAC: Regular with no murmurs, rubs, or gallops. In this sentence, C&S means:","
+
+A: Complete and proper (C&S) is a term that refers to a comprehensive and thorough physical examination of a patient. It is",conjunctivae and sclerae,Incorrect
+C&S,"2. History of multiple sclerosis. 3. Depressed gammaglobulins. PLAN: 1. Colonoscopy in a.m. 2. Prep this evening. 3. Stools for C&S, O&P in view of her IgG decrease. In this sentence, C&S means:","
+
+A: Cultures and Sensitivity (C&S) is a laboratory test that checks for the presence of bacteria, fungi, or other microorganisms",culture and sensitivity,Correct
+C&S,"PHYSICAL EXAMINATION: Pale, elderly white female in no acute distress in intensive care unit. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medicine to describe a comprehensive and systematic examination of a",conjunctivae and sclerae,Incorrect
+C&S,"Otherwise negative per 10-system review. PHYSICAL EXAMINATION: GENERAL: Well-developed, well-nourished-appearing, overweight, white female, currently in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion. CARDIAC: Regular rhythm. No murmurs, rubs or gallops. In this sentence, C&S means:","
+
+1. C&S means ""Cerebrals and Systemic"" in the context of a physical examination.
+
+2. C",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: A well-developed, well-nourished appearing white male in no acute distress. VITAL SIGNS: Stable. Afebrile. HEENT EXAM: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to A&P. CARDIAC: Regular rhythm. No murmurs, rubs, or gallops. ABDOMEN: Soft and scaphoid with mild tenderness without rebound or guarding in the right lower quadrant area in a small area. In this sentence, C&S means:","
+
+1. Complete blood count
+2. Cardiac examination
+3. Abdomen
+4. Stable vital signs
+5. A",conjunctivae and sclerae,Incorrect
+C&S,"He denies any fever or chills. The diarrhea has decreased in quantity, although he had four loose stools today, two during the night. Stool cultures are negative for C&S. He has not been on antibiotics. He had some foreign travel to Mexico a few months ago, not more recently. The patient denies any nausea or vomiting. Of note is that the patient did have several weeks of diarrhea in the _%#MM#%_ to _%#MM#%_ time frame. In this sentence, C&S means:","
+
+* C&S stands for ""culture and sensitivity,"" which is a test that is done to determine which antibiotics will be effective against a bacterial",culture and sensitivity,Correct
+C&S,"RECTAL: Deferred; apparently was heme positive in the Emergency Room, with stool cultures performed previously which were negative for C&S, O&P. EXTREMITIES: Unremarkable. NEUROLOGIC: Grossly intact. LABORATORY DATA: Normal CBC and urinalysis from the Emergency Room. In this sentence, C&S means:","
+
+* Culture and sensitivity (C&S)
+
+O&P means:
+
+* Organisms and Precipitins (O",culture and sensitivity,Correct
+C&S,"Interestingly, her baseline APTT is normal. She was started on 75 mg of Lovenox subq q.12h and was started on Coumadin per protocol. A homocysteine level, anticardiolipin, Factor V Leiden and lupus inhibitor was obtained. Protein C&S was not able because she was already given a dose of Lovenox. She remained otherwise hemodynamically stable and on the day prior to discharge was ambulatory in the hallways with little dyspnea or chest pain. In this sentence, C&S means:","  
+
+* **C&S** (short for **C**omplete **&S**tatus): Complete status, or a full",protein C and protein S,Incorrect
+C&S,"5. Benicar. 6. Zocor. 7. Trazodone. 8. Xanax. PHYSICAL EXAMINATION: Well-developed, somewhat lethargic white female due to pain meds, holding the upper abdomen. Vital signs stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Difficult to take deep inspirations. Clear to A&P. CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in nursing to describe a comprehensive and systematic examination of a",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: A well-developed, hyper-anxious appearing, white female in no acute distress. VITAL SIGNS: Stable. Afebrile. HEENT EXAM: C&S clear. No icterus. Pharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to A&P. CARDIAC: Regular rhythm. No murmurs, rubs, or gallops. ABDOMEN: Soft but mildly distended with mild tympany. In this sentence, C&S means:","
+
+1. Complete blood count
+2. Cardiac and respiratory examination
+3. Abdomen and pelvis examination
+4. Complete and detailed",conjunctivae and sclerae,Incorrect
+C&S,"Normoactive bowel sounds. Well-healed surgical scars. Bowel sounds normoactive. EXTREMITIES: Unremarkable. NEUROLOGIC: Grossly intact. LABORATORY: WBC 5100, hemoglobin of 12.4. Stool cultures for Giardia, O&P C&S and C. diff toxin titer and culture are negative. Fecal leukocytes none seen. CMP not noteworthy. It should be noted that the MCV is 82. In this sentence, C&S means:","
+
+A: C&S (culture and sensitivity) is a laboratory test used to determine the susceptibility of bacteria or fungi to different antibiotics. The",culture and sensitivity,Correct
+C&S,"CT scan of the abdomen will be obtained. PLAN: 1) CT scan of the abdomen and pelvis to be obtained. 2) Stool cultures for C&S and C. Difficile toxin titer to be obtained. 3) Full panel of labs will be checked and old records obtained from _%#CITY#%_ Hospital. In this sentence, C&S means:","
+
+* C&S is an abbreviation for ""culture and sensitivity,"" which is a laboratory test that is performed to determine which bacteria or fungi",culture and sensitivity,Correct
+C&S,"Total bilirubin is 1.5. This has been fractionated previously, consistent with Gilbert's syndrome. Electrolytes, with sodium 125, potassium 3.6. Stool cultures from last admission negative for O&P, C&S, and Clostridium difficile toxin titer. ASSESSMENT: 1. HIV/AIDS. 2. Chronic diarrhea. Now vastly improved after starting empiric Flagyl and Cipro. In this sentence, C&S means:","
+
+A: Culture and Sensitivity (C&S) tests. C&S tests are used to identify the specific bacteria or fungi causing an infection",culture and sensitivity,Correct
+C&S,"PHYSICAL EXAMINATION: A well-developed, well-nourished appearing white female in no acute distress. VITAL SIGNS: Stable. Afebrile. HEENT EXAM: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to A&P. CARDIAC: Regular rhythm. No murmurs, rubs, or gallops. ABDOMEN: Soft and scaphoid. Mild tenderness in left lower quadrant without rebound or guarding. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medical terminology to describe a comprehensive physical examination of a",conjunctivae and sclerae,Incorrect
+C&S,"Presently receiving Vancomycin and Levofloxacin for urinary tract infection and Methicillin resistant staphylococcus aureus in the blood _%#MMDD2002#%_ (subsequent cultures negative). She has a history of multiply resistant organisms in the urine. We will recheck a urinalysis with C&S obtain blood cultures times two, continue her present antibiotics for now and hold her in Methicillin resistant staphylococcus aureus isolation. In this sentence, C&S means:","
+
+* Culture and sensitivity test
+
+The sentence also mentions that the patient has a history of multiply resistant organisms in the urine. This suggests that",culture and sensitivity,Correct
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise noncontributory. PHYSICAL EXAMINATION: GENERAL: A well-developed elderly white female appearing younger than stated age in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion. She is status post right thoracentesis today. In this sentence, C&S means:","
+
+A: C&S stands for ""Comprehensive and Systematic."" It is a term used to describe a thorough physical examination of a patient",conjunctivae and sclerae,Incorrect
+C&S,"Lipase normal at 95. Blood cultures negative. Urinalysis unremarkable. Stool for C. diff toxin was negative. Stool for O&P and C&S both negative. Hemoglobin 10.5, platelets 212,000, white count 8.7. Her white count was 9.7 on admission and hemoglobin 12.3 at that time. In this sentence, C&S means:","
+
+* Culture and sensitivity (C&S)
+
+The patient was started on vancomycin and metronidazole. The patient's symptoms",culture and sensitivity,Correct
+C&S,"FAMILY HISTORY: Noncontributory. REVIEW OF SYSTEMS: Noncontributory. PHYSICAL EXAMINATION: GENERAL: Well-developed, well-nourished appearing white male in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Systemic,"" which is a term used in physical examination to describe the examination of the",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed elderly white female in no acute distress. VITAL SIGNS: Stable. She is afebrile. HEENT: C&S clear. No scleral icterus. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medical terminology to describe a comprehensive physical examination of a",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL; The patient is a well-developed, obese white male in no acute distress, anxious. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear, oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+A: C&S means ""Cerebrals and Systemic"" examination. It is a part of the general examination of a patient",conjunctivae and sclerae,Incorrect
+C&S,"We lack any other details. REVIEW OF SYSTEMS: Unable to obtain from patient. PHYSICAL EXAMINATION: Obese white male, intubated and unresponsive. Blood pressure 130/50, pulse 51, temperature 35.4 rectally. HEENT: C&S clear. Oropharynx is benign. NECK: Without masses or adenopathy. CHEST: Lungs are clear to auscultation and percussion. HEART: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+1. Complete blood count
+2. Cardiac examination
+3. Chest examination
+4. Sensory examination
+
+The answer is 3",conjunctivae and sclerae,Incorrect
+C&S,"IMPRESSION: 1. Acute right lower extremity DVT with prior history of DVT in a gentleman who has had multiple hospitalization and recent surgeries. Whether this patient has a hypercoagulable state is unclear, but would agree to admit the patient for observation, check his factor V Leiden, protein C&S, antithrombin activity and start him on Lovenox subq b.i.d. in addition to Coumadin. Will administer education for Lovenox therapy to be continued as an outpatient. In this sentence, C&S means:","
+
+a. Complete blood count
+b. Coagulation studies
+c. Protein C&S
+d. All of the above
+
+The",protein C and protein S,Correct
+C&S,"EXTREMITIES: Grossly unremarkable. NEUROLOGIC: Alert, short-term memory decreased, no gross cranial nerve deficits. LABORATORY: Hemoglobin 11.8, C diff toxin eight, negative times two, heme positive stool, C&S negative for bacteria. BMP - creatinine 1, BUN 32. ESR 111. ASSESSMENT: 1. Diarrhea, apparently resolving. 2. Heme positive stool of unclear etiology. In this sentence, C&S means:","
+
+A: C&S stands for Culture and Sensitivity, which is a laboratory test used to identify the microorganisms causing an infection and to determine the",culture and sensitivity,Correct
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise noncontributory. PHYSICAL EXAMINATION: GENERAL: Thin white male appearing somewhat disheveled and in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Conjunctivae mildly pale. Oropharynx: Poor dentition. NECK: Without masses. LUNGS: Clear to auscultation and percussion. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:"," C&S means ""Comprehensive and Systematic."" It is a term used to describe a thorough physical examination, where the physician systematically examines all body",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, pleasant elderly white female appearing younger than her stated age. VITAL SIGNS: Stable. HEENT: C&S clear, oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Sensations."" It is a term used in medical examinations to describe the patient's",conjunctivae and sclerae,Incorrect
+C&S,"2. Continue IV hydration with normal saline at 150 cc an hour, will bolus again if systolic blood pressure falls below 80. 3. Potassium protocol. 4. Ambien at bedtime. 5. Stools have been sent for white blood cell count, C&S and C. diff testing. 6. Zofran p.r.n. for nausea. 7. I would prefer to hold off on Lomotil at this time until stool white blood cell count has been completed. In this sentence, C&S means:","
+
+Answer: Culture and sensitivity
+
+
+Question: Context: 'Well, I suppose we could try to find some other way to make sure the",culture and sensitivity,Correct
+C&S,"Sputum Gram stain and culture has been sent as well as UA with C&S and micro, Tessalon Perles and guaifenesin with codeine p.r.n. for pain. As for her folliculitis the Zosyn will cover that as well, especially for staph infection, and Triamcinolone cream to be applied to affected area t.i.d. Overall the patient appears to be clinically stable at this time. In this sentence, C&S means:","
+
+* Culture and sensitivity
+
+The answer is Culture and sensitivity.",culture and sensitivity,Correct
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise noncontributory per 10 system review. PHYSICAL EXAMINATION: GENERAL: Thin, elderly white male in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion HEART: Irregular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:"," C&S means ""Comprehensive and Systematic."" It is a term used to describe a thorough examination of the patient's head, ear, nose",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Thin, elderly white female with memory difficulties, in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Neck without masses or adenopathy. LUNGS: Clear to auscultation and percussion HEART: Regular rhythm. No murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Specific."" It is a term used in medicine to describe a physical examination that is both comprehensive and",conjunctivae and sclerae,Incorrect
+C&S,"Anticardiolipin, IgG and IgM were negative. Antithrombin-3 was normal at 83. The ANA was negative. Antiphospholipid antibiotics and protein C&S were also checked; however, I do not have those results available to me at this time. These results will definitely need to be reviewed before the patient would ever attempt pregnancy in the future. In this sentence, C&S means:","
+
+* **C&S** (C&P, Coagulation & Sepsis) refers to the tests for **C**omplement",protein C and protein S,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted. Otherwise noncontributory. PHYSICAL EXAMINATION: Thin, very small, obviously mentally challenged white male with flexure contractures of arms and wrists. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx - There appears to be upper palate deformity, possibly high arch with a large tongue. NECK: Without masses. LUNGS: Clear to A&P. CARDIAC: Regular rhythm. In this sentence, C&S means:","
+
+1. Clear and stable
+2. C&S stands for ""C&S"" which means ""C&S"" (Comprehensive",conjunctivae and sclerae,Incorrect
+C&S,"REVIEW OF SYSTEMS: GI as noted, otherwise noncontributory. PHYSICAL EXAMINATION: GENERAL: Well-developed large African-American male in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. NECK: Without masses. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. ABDOMEN: Soft, mildly protuberant, nontender without any organomegaly or masses noted. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in physical examination to describe a detailed examination of all body",conjunctivae and sclerae,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed elderly white female in no acute distress. Being transfused currently. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion HEART: Irregular rhythm. No murmurs, rubs, gallops. ABDOMEN: Soft and scaphoid, nontender without any organomegaly or masses detected. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medical terminology to describe a comprehensive examination of the head",conjunctivae and sclerae,Incorrect
+C&S,"Repeat liver tests to be checked. 2. Ultrasound of the abdomen will be obtained. Depending on those results, an MRCP may be ordered. 3. Stool cultures for C&S and C. difficile toxin titer will be checked. Further plans will then follow. In this sentence, C&S means:","
+
+* Colony count and species identification
+* C. difficile toxin titer means:
+* The concentration of C. difficile toxin",culture and sensitivity,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, well-nourished-appearing white male in no acute distress. He feels now that the meat bolus has passed. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S means ""Cranial and Sensory."" It is a term used in physical examination to describe the examination of the cranial nerves and",conjunctivae and sclerae,Incorrect
+C&S,"ASSESSMENT: Elderly white male with fever and lethargy, etiology uncertain at this time. PLAN: Pan culture. Also, was sent for a UA with micro and C&S. I will consider the Vancomycin 1 gram IV q12h that will be followed pharmacy and continue Rocephin 1 gram IV q12h. In this sentence, C&S means:","
+
+C&S = Microbiology tests (such as culture and sensitivity) to determine the presence of bacteria, fungi, or other microorganisms in a",culture and sensitivity,Correct
+C&S,"She WOULD BE WILLING TO HAVE ELECTROCARDIOVERSION, HOWEVER IF NECESSARY. 3. Urinary tract infection by history. We will continue her Macrobid, recheck her urinalysis with C&S. 4. ?mediastinal widening on chest x-ray, more likely just rotation. No chest pain or back pain at present, will review with radiology In this sentence, C&S means:","
+
+A: C&S stands for Culture and Susceptibility, which is a test performed on a sample of bacteria or other microorganisms to determine",culture and sensitivity,Correct
+C&S,"Also, the patient's other medications that can cause mental status change including the Ambien, which is taken at bedtime p.r.n. In the interim, his prior medications will be renewed. A chest x-ray has been ordered to rule out any infiltrates, as well as a UA with micro and C&S. Nursing staff has been ordered to do blood cultures x2 if he has temperature greater than 100.4. The patient is clinically stable at this time and symptoms have resolved. In this sentence, C&S means:"," ""culture and sensitivity.""
+
+Answer: The patient's mental status change is likely due to the Ambien, which is taken at bedtime p",culture and sensitivity,Correct
+C&S,"1. Pulmonary embolism. Will admit and start anticoagulation; prior to this initiation will obtain usual hypercoagulable workup including factor V Leiden, prothrombin gene mutation, antiphospholipid antibody, homocystine level, antithrombin III deficiency and protein C&S levels. Continue to avoid tobacco and will discontinue her NuvaRing. 2. Pulmonary sarcoidosis; the patient is at the end of a prednisone taper; will continue at last dose for the next two days. In this sentence, C&S means:","
+
+* Continuing at last dose for the next two days.
+* Checking and monitoring levels.
+
+3. Chronic obstructive pulmonary disease",protein C and protein S,Incorrect
+C&S,"Alternatively, this could be another infectious agent versus acute appendicitis versus less likely IBD. PLAN: 1. A consultation with surgery to follow with us. 2. Continue supportive care. 3. Await stool C&S results. In this sentence, C&S means:","
+
+C&S stands for Culture and Sensitivity, which is a laboratory test used to identify the bacteria or fungi causing an infection. The test involves",culture and sensitivity,Correct
+C&S,"This is not consistent with Giardiasis acutely or chronically, and affects the small bowel and not the colon. We will need to look for other causes for colitis. Stools are negative for Clostridium difficile toxin titer ana C&S. 3. Elevated liver tests. These appear to be improving, and will need to continue to follow. PLAN: We will need to speak with the wife tomorrow in order to obtain informed consent to perform a paracentesis and flexible sigmoidoscopy to further await the above findings. In this sentence, C&S means:", Culture and sensitivity. Paracentesis is a procedure to drain fluid from the abdomen. Flexible sigmoidoscopy is a procedure to examine the lower,culture and sensitivity,Correct
+C&S,"Gastrointestinal as above. PHYSICAL EXAMINATION: GENERAL: The patient is an elderly white female in no acute distress, lying in bed. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals and Sensations."" It is a term used in physical examination to assess the patient's",conjunctivae and sclerae,Incorrect
+C&S,"Alkaline phosphatase 64, ALT 54, AST 59. INR 1.07. Troponin < 0.07. IMPRESSION: One day of bloody diarrhea and cramps, likely ischemic colitis. PLAN: 1. Stool C&S. Rule out enterotoxigenic E. coli. 2. Limited colonoscopy in a.m. to further evaluate. In this sentence, C&S means:","
+
+C&S stands for Culture and Sensitivity. It is a laboratory test that is performed to identify the microorganisms causing an infection and to determine the",culture and sensitivity,Correct
+C&S,"Positive for hematologic. Negative for immunologic. PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed white male with multiple tattoos in no acute distress, NG tube in place, distended abdomen. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear, oropharynx benign. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+Answer: Clinical and Sensory
+
+
+Question: Sentence: The patient is a well-developed white male with multiple tattoos in no",conjunctivae and sclerae,Incorrect
+C&S,"Due to the patient's underlying Goodpasture's syndrome/vasculitis, Dr. _%#NAME#%_ thought to be appropriate to initiate a hypercoagulable workup. Labs including antithrombin III, prothrombin G, mutation factor V Leiden, protein C&S and a antiphospholipid antibody syndrome. Labs were sent and pending at the time of discharge. The patient will follow up with Dr. _%#NAME#%_ _%#NAME#%_, her primary care physician for further evaluation. In this sentence, C&S means:","
+
+* **C&S:** Complete blood count and coagulation studies
+
+The patient was discharged to home with the following instructions:
+
+*",protein C and protein S,Incorrect
+C&S,"PHYSICAL EXAMINATION: GENERAL: The patient is a well-developed, uncomfortable-appearing white female wearing a wig and unable to speak English. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. Neck without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+A: C&S means ""Cerebrals and Systemic"", which is a term used to describe a comprehensive physical examination of the",conjunctivae and sclerae,Incorrect
+C&S,"Calcium is 8.6. Liver function tests are normal except for an albumin of 3.2. Lipase is 21. At the doctor's office, Southdale Pediatrics, he has had stools for C&S, Clostridium difficile, and ova and parasites. The urinalysis is negative. IMPRESSION: This patient presents with an acute to subacute colitis with significant blood loss, rule out inflammatory bowel disease, especially ulcerative colitis. In this sentence, C&S means:","
+
+A: C&S stands for Culture and Sensitivity. It is a laboratory test that is performed to identify the microorganisms causing an infection and to",culture and sensitivity,Correct
+C&S,"His MRI is negative. I suspect that he has had an acute worsening due to some sort of metabolic derangement or infection causing the recent worsening. We will start him on Reminyl. We will check a chemistry profile, urinalysis, C&S. Dr. _%#NAME#%_ will see him for a general physical. We have occupational therapy, physical therapy see him. Social service will get involved. He will obviously need some sort of placement. In this sentence, C&S means:","
+
+A: Chemical and Structural Study (C&S) refers to a laboratory test that analyzes a urine sample to determine the presence of various",culture and sensitivity,Incorrect
+C&S,"HABITS: Nonsmoker, no alcohol. REVIEW OF SYSTEMS: GI as noted, otherwise negative per complete system review. PHYSICAL EXAMINATION: GENERAL: Well-developed, well-nourished-appearing white male in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. No icterus. Oropharynx clear. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""C&S"" which is an abbreviation for ""Comprehensive and Systematic."" It is often used in",conjunctivae and sclerae,Incorrect
+C&S,"The patient has no personal history of a blood clot, but was on NuvaRing and had just completed a 20-hour car ride shortly before admission. She does have a family history of a protein C&S deficiency in a cousin who had a stroke at age 35. For full details of the history of present illness, past medical history and physical examination, please refer to the H&P from the date of admission. In this sentence, C&S means:","
+
+Answer: Protein C and S deficiency
+
+
+Question: Context: The patient is a female with a history of a right hip replacement and a",protein C and protein S,Correct
+C&S,"PHYSICAL EXAMINATION: GENERAL: Thin, elderly white female, alert, highly anxious, repetitively asking questions. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medical examinations to describe a thorough and organized assessment of",conjunctivae and sclerae,Incorrect
+C&S,"WBC count is 8.6, hemoglobin 10.6 with normochromic, normocytic indices, normal platelet count and blood sugar is 107, INR 1.28. Liver function tests normal except for reduced albumin. Urine C&S with mixed colonies, low count and sputum so far negative to date. There are no organisms on sputum Gram stain and few polys are present. In this sentence, C&S means:","
+
+A: Culture and Susceptibility
+
+Q: What is the meaning of the term ""Culture and Susceptibility"" as it relates",culture and sensitivity,Correct
+C&S,"ABDOMEN: This is mildly distended but soft and completely nontender. Liver does not appear enlarged. LABORATORY DATA: Hemoglobin 11, white count 11.2. Other labs are relatively unremarkable. Stool C&S O&P and C. diff have all been obtained and are all pending. IMPRESSION: This patient clearly has had a pancolitis. Biopsies are consistent with ulcerative colitis. In this sentence, C&S means:","
+
+1. Stool culture and sensitivity
+2. Stool C&S (O&P)
+3. Stool culture and sensitivity",culture and sensitivity,Correct
+C&S,"PHYSICAL EXAMINATION: GENERAL: Well-developed, elderly, white female, appearing younger than stated age, in no acute distress. VITAL SIGNS: Stable. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to auscultation and percussion CARDIAC: Regular rhythm, no murmurs, rubs, gallops. In this sentence, C&S means:","
+
+C&S stands for ""Comprehensive and Systematic."" It is a term used in medical examination to describe a thorough and detailed examination of",conjunctivae and sclerae,Incorrect
+C&S,"Positive for neuropsych. PHYSICAL EXAMINATION: GENERAL; The patient is a well-developed, well-nourished-appearing white female in no acute distress. VITAL SIGNS: Stable, afebrile. HEENT: C&S clear. Oropharynx benign. NECK: Without masses or adenopathy. LUNGS: Clear to percussion and auscultation. CARDIAC: Regular rhythm, no murmurs, rubs or gallops. In this sentence, C&S means:","
+
+C&S stands for ""Cerebrals & Sensations."" It is a part of the general examination of the patient, which",conjunctivae and sclerae,Incorrect

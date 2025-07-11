@@ -1,0 +1,836 @@
+sf,input_text,generated_output,ground_truth,judgement
+MP,"4. History of factor V Leiden mutation (homozygous). 5. History of bilateral PE and DVT diagnosed _%#MM2006#%_. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a pleasant 52-year-old lady with history of ulcerative colitis, being maintained on 6 MP recently and steroids. History of DVT, PE, homozygous factor V Leiden, plus ET as diagnosed on bone marrow biopsy. She was seen by my colleague, Dr. _%#NAME#%_ in the clinic, where she is monitored regularly for INR and also her other blood work while on hydroxyurea. In this sentence, MP means:","6-mercaptopurine.
+5. History of factor V Leiden mutation (homozygous). 6.",mercaptopurine,Correct
+MP,"RIGHT UPPER EXTREMITY: Reveals significant ecchymosis and bruising in the thumb. He has a palpable Stener lesion at the thumb MP joint and he opens up about 80 to 90 degrees at the MP joint with deviation stress. IMPRESSION: Acute ulnar collateral ligament tear. PLAN: Ulnar collateral ligament repair under Bier block anesthesia. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"HEENT is unremarkable. LUNGS: Clear to auscultation. HEART: Regular rate and rhythm. No audible murmurs. ABDOMEN is benign. Left upper extremity demonstrates a 2 cm transverse laceration just proximal to the MP joint with obvious distal ends of the tendons. Trajectory is distal with evidence of possible laceration into the MP joint with traumatic arthrotomy. In this sentence, MP means:","
+A. Medial patella
+B. Medial patellar
+C. Medial patellar
+D. Medial patell",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"He does not smoke. He quit about four years ago. FAMILY HISTORY: Negative for GI problems. MEDICATIONS: 1. Avapro. 2. Hydrochlorothiazide. 3. 6 MP. 4. Nexium. 5. Dilantin. 6. Aspirin. 7. Rhinocort. 8. Multivitamin. 9. B6. 10. B12. 11. Vitamin C. 12. Tolmetin. PHYSICAL EXAMINATION: Reveals an adult male in no distress. In this sentence, MP means:",A. Methylprednisolone. B. Methylprednisone. C. Methylprednisolone. D,mercaptopurine,Incorrect
+MP,"She does have in her left hand ecchymosis and swelling over the ulnar border of the hand including between the third between the fourth and fifth metacarpals. This is mildly restricts the flexion in the MP joint, but not substantially. There is no diminished sensation. Color and circulation is good in the fingers and hand other than the ecchymotic sites. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"CT of the cervical spine demonstrated no fracture. There were degenerative changes at multiple levels, greater at C5-C6. Left wrist x-ray demonstrated marked degenerative arthritis at first and second MP joint. X-ray of the facial bones were negative. Lumbar spine x-ray demonstrated grade 1 to 2 spondylolisthesis at L4 and L5, unchanged since _%#MM#%_ _%#DD#%_, 2005. In this sentence, MP means:","
+A. Metacarpal phalangeal
+B. Metatarsal phalangeal
+C. Metacarpal ph",metacarpophalangeal,Incorrect
+MP,"HEART: Regular rate and rhythm. LEFT UPPER EXTREMITY: No pain or tenderness over the radial, ulnar, or collateral ligaments and stable to deviation stress at the interphalangeal (IP) and MP joint. He does not have pain at the volar aspect of the MP joint. No crepitus there with range of motion. Large bony osteophytes prominent at the carpometacarpal (CMC) joint. Positive grind maneuver. He has pain with pressure over the volar and radial aspect of his CMC joint. In this sentence, MP means:","metacarpophalangeal joint. CMC means: carpometacarpal joint.
+HEART: Regular rate and rh",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"4. Fluids, electrolytes, nutrition. NPO currently. Change fluids to D5 normal saline with 20 KCL at 70 cc per hour. Repeat the MP as scheduled for 1800 today, _%#MMDD2006#%_. 5. Presurgical clearance. The patient's activity level and general health suggests acceptable risk. In this sentence, MP means:",A. Magnesium phosphate. B. Magnesium phosphate. C. Magnesium phosphate. D. Mag,metabolic panel,Incorrect
+MP,"It is nice and warm. The infection is obviously under control. There is a minimal amount of opening of the wound. There is no pus or sign of infection at his MP joint. His ulcer on the lateral aspect is superficial. It has good blood supply at the base and looks like it will heal with proper treatment. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Her right foot at the MP joint also has some mild swelling and erythema with some mild tenderness but no fluctuance and no significant pain with motion at the IP and MP joint. The right calf has a 3 cm in diameter ulcerative lesion with multiple pustules along the skin with purulent drainage expressed from within the subcutaneous space with some areas of very dusky and necrotic appearing skin in this region, mild periphery having erythema but no significant ascending lymphangitis or cellulitis. In this sentence, MP means:","
+A. Medial plantar
+B. Medial posterior
+C. Medial posterior
+D. Medial posterior
+This question is part",metatarsophalangeal,Incorrect
+MP,"He is examined lying in his bed. His right lower extremity is twisted and externally rotated at the level of the ankle. He has large three cm. wide blisters on the dorsum of his foot at the level of the MP joints. There is no signs of infection around these blisters. They are clear. They are sterilely prepped and lanced and this partial thickness skin was debrided and sterilely dressed. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial posterior
+D. Medial posterior",metatarsophalangeal,Correct
+MP,"REQUESTING PHYSICIAN: _%#NAME#%_ _%#NAME#%_, MD _%#NAME#%_ _%#NAME#%_ is a 65-year-old man with a history of Crohn's disease diagnosed in 2000 treated with prednisone with some improvement, tapered off prednisone several times over the last year but always relapses, on prednisone in varying doses for 6-7 months of this year. Also on 75 mg of 6 MP. Apparently had epistaxis in higher doses. Also takes calcium for osteoporosis. He was on Remicade this year and took at least two courses, but developed some type of itching. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"MEDICATIONS: 1. Zyrtec. 2. Singulair. 3. Prednisone as an outpatient. Since being in the hospital, he has been treated with steroids as well as 6- MP and was recently started on Remicade. He additionally is on metronidazole and ceftazidime. He reports no allergies. FAMILY HISTORY: Inflammatory bowel disease in a maternal great aunt, otherwise unremarkable. In this sentence, MP means:","6-mercaptopurine.
+The patient is a 16-year-old male who presents with a history of Crohn",mercaptopurine,Correct
+MP,"On the plantar surface of the left foot over the MP joints, there is a large ischemic, soft, black ulcer. This extends laterally over the MP joint and comes to about the midfoot dorsally. In the right foot, there is a 4 x 4 cm ischemic ulcer over the lateral aspect of the 5th MP joint and there is a small nearly healed ulcer over the great toe on the medial aspect. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"There is blistering of the skin distally. There is flexion deformity of the distal phalanx and substantial role granulation and mounding of tissue at the base of the nail. The skin proximal to the MP joint is intact. There is faint erythema over the dorsum of the foot that seems to be receding based on his descriptions. In this sentence, MP means:",A. Metatarsophalangeal B. Metacarpophalangeal C. Metatarsalphalangeal D. Met,metacarpophalangeal,Incorrect
+MP,"Subluxation appears much greater than that noted on the adjacent MP joints. IMPRESSION: Volar dislocation, probably complex, MP joint grade III. As I was unable to reduce this patient's injury in a closed fashion in the office, she therefore presents at this time for possible surgical management by my partner, Dr. _%#NAME#%_. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He suggested there has been a retreat of the erythema and swelling from the marked margins even over the past 12 hours. Clinical examination demonstrates no evidence of subcutaneous abscess formation. Passive and active motion of the MP joint does not demonstrate extreme synovial irritability suggestive of a septic arthritis. There is no evidence of abscess formation. Active flexor hallucis longus and active extensor hallucis longus are intact without signs of tenosynovitis. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Her uterus was very difficult to examine secondary to the procedures felt small with no masses. LABORATORY DATA: Hemoglobin 17.3. She does have an ethanol level today that was 0.04. The MP, LFTs, and coags were for the most part normal. ASSESSMENT: This is a 46-year-old P0 patient of Dr. _%#NAME#%_ with heavy vaginal bleeding. In this sentence, MP means:","
+A. Mucus plug
+B. Mucus plug
+C. Mucus plug
+D. Mucus plug
+E",metabolic panel,Incorrect
+MP,"As noted Dr. _%#NAME#%_ did colonoscopy which on biopsy proved to show Crohn's disease. The patient was treated with steroid and also we added Remicade and 6- MP to her regimen. Within a few more days her bowel pattern started to improve and at the time of discharge bowels are still a little bit more frequent but are formed. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"At this time since the patient is improving _%#NAME#%_ has opted for medical treatment. This will consist of prednisone 30 mg a day, 6- MP 50 mg per day, Cipro and Flagyl for one week. He will have a follow-up abdominal and pelvic CT scan and the patient will be seen again by Dr. _%#NAME#%_ on _%#MMDD2002#%_. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"PAST MEDICAL HISTORY: 1. Ulcerative colitis diagnosed in summer of 2002. She is seen by Dr. _%#NAME#%_. She had been on 6 MP, Pentasa, and Colestid. Her last colonoscopy was in 2006 when she was hospitalized. She has recently increased her dose of steroids and is maintained on 6 MP. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"He does have tenderness over the distal radius, but no ecchymosis or bruising there. He has a left ring and small finger hyperextension at the MP joint, but he does not have any clawing. He can make a fist. He has normal capillary refill and gross motor is intact. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"He really can't tell me why but he thinks it was a good idea too. ALLERGIES: He doesn't have any true allergies but allegedly had 6- MP in the past and it sounded like he was immunosuppressed and he says he ""had to have 13 antibiotics to survive."" MEDICATIONS: The only medicine he knows that he takes for sure is a proton pump inhibitor but he is not sure of the name. In this sentence, MP means:","""methylprednisolone"" and 6-MP means: ""6-mercaptopurine.""
+He has been on",mercaptopurine,Correct
+MP,"LABORATORY: White count 13.5 with 84% neutrophils. Hemoglobin 14.4. Platelet counts 242. Coags and D-dimer, troponin, and BMP all within normal limits. The MP is within normal limits with exception of glucose elevated at 184. Head CT is within normal limits. Chest CT is within normal limits. In this sentence, MP means:","
+A. Metabolic panel
+B. Myeloproliferative panel
+C. Metabolic profile
+D. Myelop",metabolic panel,Correct
+MP,"She sustained an injury just over 24 hours ago with trauma sustained to the right index finger. Puncture wounds are distal to the MPJ on the dorsal aspect of the digit and at the level of the MP joint volarly. She has developed ascending lymphangitis to the level of the axilla. She is admitted for IV antibiotics and is splinted. Initial examination demonstrated some cellulitis extending proximally. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"3. Status post C-section. 4. Status post appendectomy. MEDICATIONS: 1. 6 MP 75 mg daily. 2. Birth control pills. 3. Cholestyramine one scoop daily. 4. Multivitamin. ALLERGIES: None known. HABITS: Rare alcohol. In this sentence, MP means:",1. Methylprednisolone. 2. Methylprednisolone. 3. Methylprednis,mercaptopurine,Incorrect
+MP,"On the dorsum of the interphalangeal joint, there appears to be an ulcer or wound with surrounding erythema and signs of infection and redness that are also proximal to the level of the MP joint on the dorsolateral aspect of the foot. He is unable to flex his DIP joint. He flexes his MP and PIP joint. The areas are nontender. They are firm, indurated, distal of this toe. The others toes on this foot are not infected, nor is there swelling of the rest of the foot. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He was having one to two stools a day without any blood in the stool. The plan was to taper him a little more slowly and then to add an immunosuppressant drug such as 6- MP or azathioprine. By _%#MMDD2005#%_ the patient had tapered down to 5 mg of prednisone. On _%#MMDD2005#%_ he noted the onset of blood in his stools and on the _%#MMDD2005#%_ he called our office and was told to increase to 10 mg of prednisone. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"Sensation is intact to light touch. Gait is within normal limits. LABORATORY DATA: UAC, MP, and CBC are within normal limits. ASSESSMENT/PLAN: 1. Depression. History and diagnosis is per Dr. _%#NAME#%_. In this sentence, MP means:","A.
+The nurse is caring for a client with a diagnosis of depression. The nurse is aware that the client is at",metabolic panel,Incorrect
+MP,"I was able to visualize basically that he had a full thickness and complete tear of the extensor tendon just distal to the MP joint. I repaired this with 3 figure-of-eight 5-0 Prolene sutures and this was able to bring the tendon back nicely. I did some further debridement and irrigation of the wound. In this sentence, MP means:","metacarpophalangeal joint.
+I was able to visualize basically that he had a full thickness and complete tear of the",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"GENITORECTAL: Deferred. EXTREMITIES: Upper extremities negative. Lower extremities: Bilateral bunion deformities as noted in the present illness. Complete findings are deferred to her operating surgeon. IMPRESSION AT THIS TIME: Bunion, left foot, fifth MP joint. LABORATORY FINDINGS: Hemoglobin 12.6 gm percent. WBC was 9,400 with 50 neutrophils, 40 lymphs, 8 monos, 1 eosinophil, 1 basophil. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metarsophalangeal,Correct
+MP,"HEART: Regular rate and rhythm. LEFT UPPER EXTREMITY: No pain or tenderness over the radial, ulnar, or collateral ligaments and stable to deviation stress at the interphalangeal (IP) and MP joint. He does not have pain at the volar aspect of the MP joint. No crepitus there with range of motion. Large bony osteophytes prominent at the carpometacarpal (CMC) joint. In this sentence, MP means:","metacarpophalangeal joint.
+HEART: Regular rate and rhythm. LEFT UPPER EXTREMITY: No",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is an 18-year-old male who was diagnosed with ALL in _%#MM2002#%_. He underwent induction chemotherapy and is currently receiving daily MP, weekly methotrexate, and monthly vincristine and prednisone therapy. He is now postoperative day #2, status post right femoral head resurfacing hemiarthroplasty secondary to avascular necrosis related to the prednisone therapy with postoperative course complicated by a fever and neutropenia, without swelling and erythema at the incision site. In this sentence, MP means:","
+A. Methotrexate and prednisone
+B. Methotrexate and prednisone
+C. M",mercaptopurine,Incorrect
+MP,"DIAGNOSTIC DATA: X-ray examination of the right hand revealed demineralization throughout the bones of the entire hand. ____________ degenerative changes particularly in the thumb. There is chondrocalcinosis in multiple joints including the first MP joint. There is no definite evidence of osteomyelitis on the plain x-ray. ASSESSMENT: Right hand pain, swelling and mild erythema which appears to be an inflammatory arthritis of the first metacarpophalangeal joint. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"This patient has pain along the right little finger MP joint. She has swelling and limitation of motion. She denies numbness, however. There is no prior history of right hand problems. _%#NAME#%_ denies pain in her wrist. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"No tenderness to palpation along the spinal column. LABORATORY: The MP was within normal limits except for an elevated glucose of 539. LFTs are within normal limits. Lipase was less than 10. In this sentence, MP means:","
+A. Mean Platelet
+B. Mean Plasma
+C. Mean Platelet
+D. Mean Plasma
+E. Mean",metabolic panel,Incorrect
+MP,"The thumb reveals osteoarthritic changes as do the other fingers. The thumb has normal motion. The ulnar forefingers, however, have volar dislocation of the MP joints. There is no swelling and no significant tenderness. I am unable to extend the ulnar three MP joints at all. The index finger MP joint can almost be completely extended but it does not stay in place. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"BRIEF CLINICAL HISTORY: This is a 27-year-old male who presented to the Fairview-University Medical Center Emergency Department on _%#MMDD2004#%_. One week prior to presentation, he cut his hand over the dorsum of the MP joint area of the right small finger while working on his car. He presented to _%#COUNTY#%_ _%#COUNTY#%_ Medical Center and was treated. In this sentence, MP means:","metacarpophalangeal joint.
+He was given a tetanus shot and was prescribed Keflex 500 m",metacarpophalangeal,Correct
+MP,"The patient is being discharged to be seen in the office by myself in about two weeks time. DISCHARGE MEDICATIONS: 6 MP as before plus Keflex 500 mg tid for 7 days for the wound infection and Percocet for pain. DISCHARGE DIAGNOSIS: 1. Stricture of the terminal ileum secondary to Crohn's status post ileocolostomy. In this sentence, MP means:","
+A. Methylprednisolone
+B. Mesalamine
+C. Methylprednisolone
+D.",mercaptopurine,Incorrect
+MP,"PROBLEM #2: Oncology. Daniel has a history of pre-B-cell acute lymphocytic leukemia and was originally treated with chemotherapy in 2001. He has done quite well since then and is currently in his fifth maintenance cycle. He is getting 6 MP on a daily basis and methotrexate weekly; as well as vincristine once a month. He is getting methotrexate intrathecally once every three months. He is also getting dexamethasone x 5 days per month. In this sentence, MP means:","
+A. Methotrexate and prednisone
+B. Methotrexate and prednisolone
+C.",mercaptopurine,Incorrect
+MP,"He will follow up with Dr. _%#NAME#%_ _%#NAME#%_ at Fairview Milaca Clinic in one week. He is to follow up in Transplant Clinic with Dr. _%#NAME#%_ in two weeks. Follow-up laboratories: Hemoglobin A1C, ANC, MP, magnesium, CBC with platelets in 1-2 weeks. The patient's surgical wound is to be kept clean and dry. Accu-Cheks q.i.d. with coverage of Regular insulin with sliding scale. In this sentence, MP means:","
+A. Mean platelet
+B. Mean pressure
+C. Mean platelet
+D. Mean pressure
+This question is part of Endocr",metabolic panel,Incorrect
+MP,"On the left side, there is redness and erythema with induration extending to mid calf. On the plantar surface of the left foot over the MP joints, there is a large ischemic, soft, black ulcer. This extends laterally over the MP joint and comes to about the midfoot dorsally. In this sentence, MP means:","
+A. Medial plantar
+B. Medial posterior
+C. Medial posterior
+D. Medial posterior
+E. Medial",metatarsophalangeal,Incorrect
+MP,"DISCHARGE DIAGNOSIS: 1. Left pubic rami fracture, the patient will be treated conservatively. 2. Volar dislocation, right 2 through 5 MP joints, old. The patient will be treated conservatively. The patient did not want surgery. 3. Left elbow contusion. 4. Anemia, B12 deficiency. In this sentence, MP means:","metacarpophalangeal joints.
+The patient is a 75-year-old female who was involved in a motor vehicle",metacarpophalangeal,Correct
+MP,"The opposite right index finger has no swelling, tenderness or limitation of motion. IMPRESSION: 1. Arthrosis, left index MP joint, inflammatory versus infectious. This appears to be of acute onset. 2. Pancreatitis with cholecystitis and pancreatic pseudocyst. In this sentence, MP means:","metacarpophalangeal joint.
+The opposite right index finger has no swelling, tenderness or limitation of motion.
+I",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He has undergone a small bowel resection for small-bowel obstruction secondary to Crohn's in 1990 and underwent partial right-sided colon resection in 1990 following obstructive symptoms secondary to his Crohn's disease at that time. He is followed by Dr. _%#NAME#%_ _%#NAME#%_ Minnesota GI _%#CITY#%_ Clinic. He has been stable on her 6 MP along with Colestid for diarrhea. He occasionally has a flare as described above which is thought to be related to his Crohn's disease or possible intermittent resolving diverticulitis. In this sentence, MP means:","
+A. Methylprednisolone
+B. Mesalamine
+C. Methylprednisolone
+D.",mercaptopurine,Incorrect
+MP,"No apparent cardiomegaly. ABDOMEN: Soft, flat and easily palpable, without palpable liver, kidney, spleen or other abdominal masses. GENITORECTAL: Deferred. UPPER EXTREMITIES: Negative. LOWER EXTREMITIES: Some generalized swelling and significant loss of motion, first MP joint, right foot. Complete findings are deferred to his operating surgeon. IMPRESSION: Hallux rigidus, right foot first metatarsophalangeal joint. In this sentence, MP means:","metatarsophalangeal.
+Hallux rigidus is a disorder of the joint located at the base of the big toe",metatarsophalangeal,Correct
+MP,"He is right-hand dominant. PHYSICAL EXAMINATION: On examination, the patient is a healthy- appearing 30-year-old male. He has a 1-cm laceration over his fourth MP joint. There is some purulent material in the wound and there is swelling and it is quite tender. He also has some mild erythema radiating up into the fourth finger, proximal phalanx, and also an area of redness on his palm below the fourth finger. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Will also place a volar wrist splint today for the hand and radius in case he has a nondisplaced radius fracture. If he does not have a radius fracture, I am going to write an order for the hand therapist to make him a lumbrical _____ splint with the MP joints flexed 20 degrees at the low profile splint that prevents those ring and small finger MP joints from hyperextending. So at this point we will do the sling and Ace wrap for the shoulder. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsal
+D.",metacarpophalangeal,Correct
+MP,"He is retired. Worked at 3M in chemicals and fiberglass. He may have had a rare asbestos exposure but he does not believe it was significant. He was an army MP, had no exposures there. ALLERGIES: No known drug allergies. He has had a chest x-ray which I have not been able to view. In this sentence, MP means:","Military Police.
+He is retired. Worked at 3M in chemicals and fiberglass. He may have had a rare asbest",military police,Correct
+MP,"EXTREMITIES - remarkable for extreme deformity particularly in the MP joints. This is very obvious in the hands but extremely prominent in the feet particularly on the right side of the first MP joint. There is some overlying inflammation and callous at what amounts to an extreme bunion on that side. Aside from that, she has CN II-XII intact and formal testing of visual fields and hearing. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Incorrect
+MP,"She is unable to actively extend her DIP joint but she has full passive extension at the DIP joint as well as the PIP and MP joints. Her finger is somewhat stiff in flexion because of being in the splint but she is able to flex her finger without too much discomfort. In this sentence, MP means:","
+A. Metacarpophalangeal joint
+B. Metatarsophalangeal joint
+C. Metatarsalphal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Examination of his left hand reveals he has got tenderness over the MP joint and PIP joint where the area is erythematous. However, passive range of motion of the MP joint and PIP joint are unremarkable. He has no tenderness over the flexor tendon sheaths themselves. I should say that over the PIP joint, he has some mild tenderness to range of motion but nothing that appears restrictive. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"8. Marinol 2.5 mg q.a.m. 9. 6-MP 100 mg p.o. Monday to Friday and 75 mg p.o. Saturday and Sunday through day 41, which is _%#MMDD2007#%_. FOLLOWUP: Follow up in Oncology Clinic on _%#MMDD#%_ with Dr. _%#NAME#%_ for CBC, differential, MP and nurse visit for chemotherapy on day 42. Chemotherapy consolidation per protocol CCG-_%#PROTOCOL#%_. Thank you, it was a pleasure taking care of the patient during this hospitalization. In this sentence, MP means:","6-MP.
+9. 6-MP 100 mg p.o. Monday to Friday and 75 m",metabolic panel,Incorrect
+MP,"He does not smoke, he drinks alcohol occasionally, is followed by Dr. _%#NAME#%_ at _%#CITY#%_ _%#CITY#%_ Medical Center and Dr. _%#CITY#%_ Minnesota GI Clinic, _%#CITY#%_, Minnesota. MEDICATIONS: 1. Lisinopril 5 mg daily. 2. 6 MP I believe exact dose unknown. He thinks it is 50 mg a day. 3. Colestid 2 tablets b.i.d. 4. Sudafed p.r.n. takes this approximately daily. He took 2 tablets yesterday. In this sentence, MP means:","6-mercaptopurine.
+He does not smoke, he drinks alcohol occasionally, is followed by Dr. _%#",mercaptopurine,Correct
+MP,"EXTREMITIES: There was no edema. She has good peripheral pulses. There is a synovial cyst on third and fourth extensor tendons at the level of the MP joints on the right hand. LABORATORY DATA: EKG done in _%#MM#%_ is normal. Hemoglobin today is 13.6, potassium 5.2. Urinalysis is negative. In this sentence, MP means:","
+A. metacarpal
+B. metatarsal
+C. metopic
+D. metacarpophalangeal",metacarpophalangeal,Correct
+MP,"There is mild abrasion on the lateral edge of the right foot but no erythema. There may be a bit of generalized swelling. There is no tenderness to the first ray or MP joint. LABORATORY DATA: Creatinine this morning is 2.6, white count is steady at 13,700. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Medial plantar
+C. Medial posterior
+D. Medial posterior
+",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Consider C. diff, would recommend checking stools. Would hold on colonoscopy at this time, especially in light of pancytopenia and platelets of 16,000 if the C. diff is negative consider continuing the Imodium versus adding Questran p.r.n. The other issue is this patient is already immunosuppressed therefore would not be a candidate for prednisone or six MP or Remicade which are the mainstay of treatment for active Crohn's disease. Currently would recommend treating the diarrhea symptomatically, rule out infection, monitor, further recommendations to follow. In this sentence, MP means:","mesalamine, prednisone, and azathioprine.
+I'm not sure what the question is. I'm",mercaptopurine,Incorrect
+MP,"She is in no acute distress. HEENT: Normocephalic atraumatic. LUNGS: Clear. HEART: Regular rate and rhythm. EXTREMITIES: Examination of right upper extremity when compared to left upper extremity reveals three lacerations, one is on the volar aspect of the thumb just distal to the MP crease and then there are two in the thenar area with nylon sutures. She has full FDL ______ to the thumb. She has good capillary refill. In this sentence, MP means:","
+A. Metacarpal
+B. Metatarsal
+C. Metacarpophalangeal
+D. Metatars",metacarpophalangeal,Correct
+MP,"PHYSICAL EXAMINATION: On physical examination, he has a good femoral pulse, very weak popliteal pulse, and absent dorsalis pedis and posterior tibial pulses on the right. The left side is unremarkable. The toe itself is gangrenous and a bit malodorous. The skin below the MP joint looks healthy. IMPRESSION: Ischemic right leg with gangrenous right great toe. In this sentence, MP means:","
+A. Medial plantar
+B. Medial phalanx
+C. Medial phalangeal
+D. Medial",metatarsophalangeal,Incorrect
+MP,"I have discussed with the family a repeat reduction maneuver, and they agree to this. With the current ulnar nerve block, I have performed a reduction maneuver flexing at the MP joint and adducting at the fracture site. A repeat splint is applied with the ring and small fingers in an intrinsic plus position. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"X-rays of the left foot demonstrate erosion along the MP joint of the metatarsal and IP joint of the distal phalanx with underlying arthritic changes of the MP joint noted with joint space narrowing sclerotic changes and osteophytes. X-rays of the right foot demonstrates some arthritic change of the first MP joint, no obvious osteomyelitis or erosions. IMPRESSION: 1. Left foot great toe osteomyelitis and abscess formation. In this sentence, MP means:",1. metatarsophalangeal 2. metacarpophalangeal 3. metatarsalphalangeal,metatarsophalangeal,Correct
+MP,"All fingers are well-perfused. She has obvious degenerative changes of the DIP joints. The splint goes a bit distal to the MP joints. I am therefore not able to evaluate the more proximal joints. She reports sensation on each of the fingertips. I reviewed the Emergency Department notes. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Femoral, DP, PT pulses normal. ______ normal. Normal patellar reflexes, 2+. SKIN: Normal. Well-healed scar right knee. Some inflammation of the MP joints of the hands. LABORATORY DATA: INR 0.97, hemoglobin 15.7, white count 11,900 and dropped to 6800. In this sentence, MP means:","
+A. Medial patellar
+B. Medial patella
+C. Medial patellar
+D. Medial patella",metacarpophalangeal,Incorrect
+MP,"11. Acute respiratory failure, requiring intubation. 12. Anemia. 13. Hypernatremia. 14. Depression. 15. Deconditioning. 16. Aspiration pneumonia. 17. Arthrosis of the left index MP joint, inflammatory versus infectious. HISTORY OF PRESENT ILLNESS: Please see the admission history and physical. In this sentence, MP means:","metacarpophalangeal joint.
+18. Atelectasis. 19. Acute respiratory failure, requiring",mercaptopurine,Incorrect
+MP,"The right calf has a 3 cm in diameter ulcerative lesion with multiple pustules along the skin with purulent drainage expressed from within the subcutaneous space with some areas of very dusky and necrotic appearing skin in this region, mild periphery having erythema but no significant ascending lymphangitis or cellulitis. Her ankle has good range of motion without pain. The left foot demonstrates some moderate swelling and edema with erythema and induration along the foot at the level of the MP joint of the great toe extending to the IP of the great toe and to the mid metatarsal region along the great toe. In this sentence, MP means:","
+A. Medial plantar
+B. Medial phalanx
+C. Medial proximal
+D. Medial posterior
+",metatarsophalangeal,Incorrect
+MP,"Sensation intact to light touch Strength 5/5 bilaterally. Gait within normal limits. Reflexes +2/4 bilaterally. LABORATORY DATA: CBC, UA, AST, MP and GGT are all pending. Results from _%#MMDD#%_ include a urine drug screen which is positive for cocaine and alcohol, and a breathalyzer test done in the Emergency Room with the results at .164. In this sentence, MP means:","
+A. Mental status
+B. Mental patient
+C. Mental problems
+D. Mental patient
+This question is part of",metabolic panel,Incorrect
+MP,"Neuropsychiatry: No headaches or double vision. Back: No chronic back pain. Musculoskeletal: She does have joint pains in her MP joints of the hands and the PIP joints of the fingers, shoulders, feet and ankles. She really has no significant problem with her left knee and has had a recent right total knee arthroplasty. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"HOSPITAL COURSE: PROBLEM #1 . Bone marrow transplantation: Patient received a nonmyeloablative double-cord transplant on _%#MMDD2005#%_. Both double cords were 4 out of 6 HLA matches. Myeloablative preparatory regimen included ATG, MP, fludarabine, TBI. Day #21 biopsy showed cellularity of less than 5% with evidence of erythroid and myeloid hematopoiesis. Pancytopenic. Marrow biopsy dated _%#MM#%_ _%#DD#%_, 2005 showed variable marrow cellularity overall 10% with good evidence of erythroid and myeloid hematopoiesis and scant evidence of megakaryocytopoiesis. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisolone and prednisone
+C. Methyl",mercaptopurine,Incorrect
+MP,"PAST HISTORY: Significant for a knee surgery and tonsils, history of depression FAMILY HISTORY: His father has had ulcerative colitis. MEDICATIONS: On admission included prednisone, Fluoxetine, 6 MP. SOCIAL HISTORY: He does not smoke. ALLERGIES: NONE. PHYSICAL EXAMINATION: GENERAL: This is a healthy appearing male in no distress. In this sentence, MP means:",A. 6-mercaptopurine. B. 6-methylmercaptopurine. C. 6-,mercaptopurine,Correct
+MP,"ABDOMEN: Soft, flat and easily palpable without palpable liver, kidney, spleen or other abdominal masses. GENITORECTAL: Deferred. EXTREMITIES: Upper extremities are negative. Lower extremities reveal typical bunion deformity first MP joint, left foot, and also typical hammertoe type deformity with considerable callus on the dorsal aspect of her second toe. Complete foot findings are deferred to the operating surgeon. IMPRESSION: Left foot, first MP bunion, second toe hammertoe deformity. In this sentence, MP means:","metatarsophalangeal joint.
+The most common cause of bunions is wearing shoes that are too tight. The condition",metatarsophalangeal,Correct
+MP,"There is no evidence of metatarsal head involvement. I discussed with the patient the probable need for amputation of the great toe through the MP joint. He understood the surgical plan. I have appraised him the risks, benefits, advantages, disadvantages and complications. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metatarsal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Correct
+MP,"HISTORY OF THE PRESENT ILLNESS: The patient was at his lake cabin on _%#MMDD2005#%_ and stepped on a nail. It went through the sole of his shoe and entered the sole of his foot near the MP flexion crease of the great toe. He did receive a tetanus shot at urgent care site and also received some antibiotics. In this sentence, MP means:","
+A. Medial plantar
+B. Medial posterior
+C. Medial posterior
+D. Medial plantar
+E. Med",metatarsophalangeal,Incorrect
+MP,"The swelling does, however, involve in his right hand. Skin and subcutaneous tissues show no signs of laceration. He has ability to flex his MP joint at that finger, equal compared to the contralateral side, but he cannot flex his PIP or DIP without pain. He is stable at his MP joint. Strength is 5/5 in finger flexion and extension. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"Range of motion: The patient is not able to flex at the IP joints of the right fourth and fifth digits. Flexion and extension of the MP joints is intact, however, bilaterally. ASSESSMENT: 47-year-old female status post tendon repair of the fourth and fifth digits of the right hand following a knife wound and status post partial amputation of the right fourth digit just to the IP joint now with a 2-week history of ulcerations on the palmar aspect of the right fourth and fifth digits at the IP joints with exposed suture noted over the fifth digit. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"There is swelling present over the distal forefoot and into the great toe. She has motion at the IP joint and at the MP joint without guarding today. IMPRESSION: 1. Newly diagnosed diabetic as of yesterday. 2. Osteomyelitis proximal phalanx right great toe with a small adjacent soft tissue abscess. In this sentence, MP means:","
+A. Metatarsophalangeal joint
+B. Metacarpophalangeal joint
+C. Metatarsalphal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"While patient was placed on antibiotics, Orthopedics evaluated the patient and felt that this was consistent with gout rather than septic joint. The patient underwent injection of the left wrist and left third MP and PIP joints with marked improvement of her symptoms. Additionally, patient had an elevated creatinine upon admission which resolved with appropriate treatment. In this sentence, MP means:","metacarpophalangeal joint. PIP means: proximal interphalangeal joint.
+The patient was discharged home with",metacarpophalangeal,Correct
+MP,"LUNGS: Clear. HEART: Regular rate and rhythm. LEFT UPPER EXTREMITY: Reveals a laceration along the dorsal radial aspect of the MP joint. She is unable to fully extend the IP joint. IMPRESSION: EPL extensor tendon injury. PLAN: Direct repair under Bier block anesthesia. The risks and benefits of the surgery were described to the patient and she fully consented. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"This demonstrated Crohn's of the colon in the distal ileum The patient was treated with prednisone and initially with 6-MP. On 6- MP, she was unable to wean herself off the prednisone. She subsequently went to the Mayo Clinic, where she was placed on 250 mg of Imuran. In this sentence, MP means:","
+A. Mycophenolate mofetil
+B. Mycophenolate mofetil
+C. Mycoph",mercaptopurine,Incorrect
+MP,"On after admission, he was started on Zosyn and Podiatry was consulted to evaluate the ulcer. An x-ray was obtained which showed soft tissue swelling over the lateral foot at the level of the 5th MP joint. No evidence of osteomyelitis was seen; however, the ulcer base looked necrotic and there was serosanguineous discharge. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"She has no rotational deformity. She has no flexion contractures. She has full profundus and superficialis pulses. She has slow active extension at the DIP, PIP, and MP joints. X-RAYS: Review of her x-rays show a small impacted fracture to the proximal phalanx of the small finger. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"HEART: Regular rate and rhythm. RIGHT UPPER EXTREMITY: Reveals a laceration of the thumb along the volar aspect at the MP crease and carried into the first web space. He has full flexion of his SPL tendon. He has normal two-point discrimination along the radial border to 4 mm on the ulnar border to greater than 14 mm. In this sentence, MP means:","
+A. Metacarpal phalangeal
+B. Metacarpal phalangeal
+C. Metacarpal ph",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He is status post right first metatarsal osteotomy, right phalangeal osteotomy, right second toe proximal interphalangeal resection and extensor lengthening at the MP joint of the right second toe. The operation was performed without complication per report and he currently feels relatively well. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metatarsal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Correct
+MP,"The joint was not tapped but was treated successfully with indomethacin. Since that time, he has had several other episodes, usually involving the first MP but occasionally involving the ankle and knee. He has stored up some Indocin and usually aborts attacks by treating with a few Indocins. In this sentence, MP means:","
+A. Metatarsophalangeal joint
+B. Metacarpophalangeal joint
+C. Metatarsal ph",metatarsophalangeal,Correct
+MP,"She has maceration between the 4th and 5th toe and between the 3rd and 4th toe. She has some cracking and in fact even a small open laceration over her the pad of her 1st metatarsal at the MP joint. She also has another little area on the plantar aspect of her foot that looks suspicious for a possible entry place for bacteria. In this sentence, MP means:","
+A. Metatarsal phalangeal joint
+B. Metacarpal phalangeal joint
+C. Metatars",metatarsophalangeal,Incorrect
+MP,"X-RAYS: X-rays of the right hand (multiple views) taken in the emergency room yesterday reveal diffuse osteopenia. There are no fractures. She does, however, have volar dislocation of the ulnar four MP joints. X-rays of the pelvis and the left hip reveal a superior pubic ramus fracture. In this sentence, MP means:","
+A. Metacarpal phalangeal
+B. Metatarsal phalangeal
+C. Metacarpal ph",metacarpophalangeal,Incorrect
+MP,"He has good strong pulses and his edema is non-pitting and is at the 2+ level, but is chronic and old. His left big toe MP joint has an open wound approximately 2 cm long, draining what appears to be uric acid crystals, and is purulent as well. In this sentence, MP means:","
+A. Medial plantar
+B. Medial posterior
+C. Medial proximal
+D. Medial posterior
+E. Med",metatarsophalangeal,Incorrect
+MP,"9. ARDS. 10. Hypertension. 11. History of pericarditis. 12. History of pancreatitis. 13. History of depression. MEDICATIONS: 1. Micafungen. 2. Levofloxacin. 3. Nystatin. 4. MP. 5. Nicardipine 6. Ceftazidime. 7. G-CSF. 8. Dilaudid drip. 9. Ativan drip. 10. Albuterol. 11. Protonix. 12. Carafate. 13. Zoloft. 14. Urso. 15. Platelet drip. 16. Insulin drip. In this sentence, MP means:",1. Methylprednisolone. 2. Methylprednisolone pulse. 3. Methyl,mercaptopurine,Incorrect
+MP,"She indicates that her left shoulder is much improved over the status that she noted yesterday. EXTREMITIES: Examination of the upper extremities reveals MP joint synovitis of both of her hands. She has some mild ulnar drift to her fingers. Examination of the left shoulder reveals marked swelling about the shoulder joint. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"Femoral pulses normal, posterior tibialis is very weak on the left, no dorsalis pedis on the left. Venous stasis dermatitis changes the left foot is edematous, the distal 50% is erythematous, over the first MP joint left foot is a fluctuant 2 cm mass with a black 6 mm eschar on it. She has some tinea pedis. Joints without inflammation. NEUROLOGIC: Patellar reflexes unobtainable. In this sentence, MP means:","
+A. Medial plantar
+B. Medial patellar
+C. Medial posterior
+D. Medial posterior tibial
+",metatarsophalangeal,Incorrect
+MP,"2. Status post terminal ileal resection 15 years ago. 3. ""Stricture plasty"" in 1999, approximately 30 cm involved. 4. Hyperlipidemia. ALLERGIES: Penicillin, Remicade and 6 MP. CURRENT MEDICATIONS: 1. Pentasa 1,000 mg q.i.d. 2. Calcium plus vitamin D two tablets daily. In this sentence, MP means:",A. Methylprednisolone B. Methylprednisone C. Methylprednisolone D. Meth,mercaptopurine,Incorrect
+MP,"She has tenderness, two ulcerative lesions with some dry eschar over this with some purulent drainage expressed from within the subcutaneous spaces. She has pain with any movement of the IP or MP joint of the great toe. The lesser toes have benign appearance and no significant ascending cellulitis or lymphangitis. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"The right is obviously swollen. A soft dressing is removed and he has an L-shaped incision over the MCP joint where there is abundant purulence draining. He has difficulty flexing the MP joint beyond 45 degrees. This is likely a joint infection secondary to human hand bite, a common organism would be Eikenella corrodens. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"EXAMINATION: Examination of the right hand reveals ulnar drift of the fingers at the MP joints. She has full flexion of all digits and full extension of all fingers but for the middle digit. The middle finger MP joint lacks 45 degrees of full extension. There is no swelling. She does not have any tenderness over the extensor hood of the MP joint, which would lead me to believe she has a ruptured sagittal band. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"Any attempts to grip give him sharp pain. At rest he has dull pain. He has no numbness or tingling. The pain is mostly around the MP joint. He also suffered some bruising to the arm and forearm, but no other significant injuries. PAST MEDICAL HISTORY: Remarkable for appendectomy. He has had a greater tuberosity fracture of the shoulder. In this sentence, MP means:","
+A. Medial process
+B. Medial plate
+C. Medial plateau
+D. Medial process
+E. Medial",metacarpophalangeal,Incorrect
+MP,"X-rays of the right hand (multiple views) recently taken demonstrate no obvious fractures. IMPRESSION: 1. Sagittal band rupture, right middle finger MP joint. I reviewed the anatomic nature of the patient's problem with her. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"Straight leg raising is negative. EXTREMITIES: Remarkable for nodularity in PIP and DIP joints throughout both hands. None in the MP joints however. Has fairly good range of motion throughout these joints. The remaining joints throughout the body unremarkable aside from some crepitus in both knees. In this sentence, MP means:",A. Metacarpophalangeal B. Metatarsophalangeal C. Metacarpalphalangeal D. Met,metacarpophalangeal,Correct
+MP,"GENITORECTAL: Deferred. Upper extremities negative. Lower extremities: Prominent. Hard bony lump present at the dorsum of her first MP joint right foot. Complete findings are dorsum of her first MP joint right foot, obvious limitation of dorsi flexion of her right first toe. Complete findings are deferred to her operating surgeon. In this sentence, MP means:","metatarsophalangeal.
+GENITORECTAL: Deferred. Upper extremities negative. Lower extremities: Prominent.",metatarsophalangeal,Correct
+MP,"ABDOMEN: Benign. NEUROLOGIC: He is neurologically intact. EXTREMITIES: Left thumb is grossly swollen, and he is quite tender around the MP joint. The digit is well perfused and sensate, but he is unstable to varus and valgus stress. I ordered and interpreted AP and lateral radiographs of the thumb. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"On exam, done by Dr. _%#NAME#%_, he was found to have severe ulcerative colitis with ulcerations through the entire colon. He was started on 6 MP and prednisone 40 mg a day but since then, there has been no change in his symptoms. In the last two days the prednisone was increased to 60 mg a day but he developed nausea, retching and was unable to keep food or liquids down. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"HEENT: Normocephalic, atraumatic. CHEST: Lungs are clear HEART: Regular rate and rhythm EXTREMITIES: Examination of his right upper extremity reveals significant ecchymosis and bruising extending from the MP joint proximally towards the wrist. He does have palpable Stener lesions over the MP joint and with deviation stress, he opens up to 90 degrees without any pain. In this sentence, MP means:","
+A. Medial patella
+B. Medial patellar
+C. Medial patellar
+D. Medial patell",metacarpophalangeal,Incorrect
+MP,"He has minimal residual neurological deficit is manifested by slow processing of information and balance irregularity. Mr. _%#NAME#%_ continued on a maintenance chemotherapy including Vesanoid and 6 MP, apparently he was intolerant of the Methotrexate. By _%#MM2003#%_, he was considered to be in a morphologic remission. In _%#MM2004#%_, his original diagnostic slides were reviewed here. He was felt to have microgranular variant of APL. In this sentence, MP means:","
+A. Methotrexate
+B. Methylprednisolone
+C. Methylprednisone
+D",mercaptopurine,Incorrect
+MP,"2. Oliguria of unclear etiology. Will check basic metabolic panel stat and increase IV fluids to 100 mL until the MP results are available. 3. Anemia secondary to surgical blood loss. PLAN: The patient will remain in the ICU. We will change the IV rate as per above and check a stat basic metabolic panel. In this sentence, MP means:",A. Metabolic panel. B. Metabolic profile. C. Metabolic pathway. D. Metabolic pathology.,metabolic panel,Correct
+MP,"DOB: _%#MMDD1979#%_ HISTORY: A 24-year-old otherwise healthy young man sustained an injury at work with a saw as the saw blade went in through the nondominant left index finger along the MP joint. He had acute onset pain; also abrasion and a small laceration to the dorsal aspect of the thumb. He was brought to the emergency room where there was evidence of ______ saw injury down to the bone along the proximal phalanx with neurovascular injury. In this sentence, MP means:","
+A. Metacarpophalangeal joint
+B. Medial phalanx
+C. Medial phalangeal joint",metacarpophalangeal,Correct
+MP,"She was on multiple immunosuppressive medication in the past, including prednisone, 6 MP, Remicade, Rifaximin and methotrexate. Her current immunosuppression medication is Humira 40 mg every 2 weeks. She admitted to Internal Medicine Service for pain control and evacuation of diarrhea. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methotrexate
+C. Mesalamine
+D. Mes",mercaptopurine,Incorrect
+MP,"She has a tender painful nodule at the MP joint, likely the remnant of her flexor profundus. She is stable to radial and ulnar deviation at the DIP and PIP joint as well as at the MP joint. She has full active extension at therapy MP, PIP and DIP joint. IMPRESSION: Flexor tendon laceration that is only retracted to the MP joint level. In this sentence, MP means:","metacarpophalangeal joint.
+I have a question about the word ""retracted"".
+I think it means ""pul",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He has recently, as of 2 weeks ago, healed an ulcer in the IP region with nonsurgical treatment. He previously also had a second toe MP joint level amputation. This ulcer once closed within a few days became swollen, red and began to drain to the previous ulcer hole on the plantar surface. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial posterior
+D. Medial posterior",metatarsophalangeal,Correct
+MP,"It was felt that the patient had a flare-up of her ulcerative colitis. She will be maintained on her same maintenance treatment with 6 MP 75 mg a day, along with her Rowasa enema and Canasa suppository and her Asacol 4800 mg a day divided in three doses at 1600 mg three times a day. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"The patient is status post induction chemotherapy with vincristine, dexamethasone, daunorubicin, and intrathecal ARA-C, and intrathecal methotrexate. He is also status post consolidation chemotherapy with 6- MP, ARA-C, vincristine, cyclophosphamide, and multiple intrathecal methotrexate doses. Last chemotherapy was vincristine 2 weeks ago in _%#CITY#%_ _%#CITY#%_. Last bone marrow biopsy was _%#MM#%_ _%#DD#%_, 2005, which showed only 2% blasts and erythroid predominance with left shifted myeloid cell. In this sentence, MP means:","
+A. Methotrexate
+B. Methylprednisolone
+C. Methylprednisone
+D",mercaptopurine,Incorrect
+MP,"She had had increased doses of Glargine insuline, and while in the hospital she actually had some low blood sugars. She was found to have a red and swollen first MP joint of the left foot and an elevated uric acid of 8.7. She was treated with colchicine, and at discharge this was discontinued. In this sentence, MP means:","metatarsophalangeal.
+She was found to have a red and swollen first MP joint of the left foot and an elev",metatarsophalangeal,Correct
+MP,"The erythema extends pretty much up to the calf. The leg is warm. He has tenderness over toe, but it is not particularly exquisite. He is able to move the toe through the MP joint, but not through the IP joint. The IP joint simply seems to be very stiff rather than severely painful. He has good pulses in the foot. The toe is sensate and well perfused. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"Flexible cystoscopy showed some increased blood vessels at the bladder neck. There is a questionable this small hyperemic area in the floor of the bladder. An MP 22 was negative. I ordered up a CT scan of the abdomen and pelvis to evaluate the upper tracts. That CT scan was done late last week and showed no evidence of any mass lesions but in fact he had a nonobstructive left upper ureteral stone about 4 mm in size. In this sentence, MP means:","
+A. Mucosal Prolapse
+B. Mucosal Proliferation
+C. Mucosal Protrusion",metabolic panel,Incorrect
+MP,"He was given shoe inserts, which helped. The corn ultimately resolved, and he did fine for a time, but then pain became more prominent in the bottom of his first MP joint on the right foot. The pain spread across his metatarsal heads in the same foot. He did have a surgical procedure in the past, which involved his metatarsal heads. In this sentence, MP means:","metatarsophalangeal joint.
+He was given shoe inserts, which helped. The corn ultimately resolved, and he did fine",metatarsophalangeal,Correct
+MP,"No skin lesions appreciated. NEUROLOGIC: Cranial nerves II through XII are intact with +2 deep tendon reflexes in all extremities. MUSCULOSKELETAL: Deformities are noted in the right first MP joint from arthritic changes. There are also changes noted in the right third toe which is swollen from gouty change. ADMISSION LABORATORY DATA: White count 14.9. Hemoglobin 15.7. Hematocrit 49.4. Platelets 205. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metacarpophalangeal,Incorrect
+MP,"_%#NAME#%_ tolerated his chemotherapy well with minimal nausea and no emesis. At the time of discharge, he was in no apparent distress and was afebrile. He went home with daily doses of 6 MP which they plan to crush, at home, to help swallowing. Also at the time of his discharge he was switched from dapsone to Bactrim, which was also to be crushed and mixed in with his food for PCP prophylaxis. In this sentence, MP means:","
+A. Methotrexate
+B. Mercaptopurine
+C. Methylprednisolone
+D.",mercaptopurine,Correct
+MP,"She has full superficialis pull through, but she had no profundus pull through. She has a tender painful nodule at the MP joint, likely the remnant of her flexor profundus. She is stable to radial and ulnar deviation at the DIP and PIP joint as well as at the MP joint. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"X-RAYS: Review is suggestive of a complex dislocation of the MP joint and, give her lack of motion there, it is my impression that is what she has. IMPRESSION: Complex dislocation of MP joint. PLAN: Open reduction, MP dislocation, and Dr. _%#NAME#%_ got her scheduled for Friday at the _%#CITY#%_ Campus, so I am dictating the preoperative history and physical. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"The patient has had two prior resections for Crohn's disease in 1993 and 1999 respectively. The patient had been placed on 6-MP in _%#CIT#%_, but she discontinued the 6- MP of her own accord in the spring of 2003. EXAMINATION: Vital signs are normal. There is no icterus. Cardiopulmonary exam was normal. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"She is a healthy-appearing 69-year-old female. She is afebrile. Her right foot dressing was taken down. She has two open wounds. One is over the dorsomedial aspect of her first MP joint. It measures approximately 3 cm long. There is fibrinous base. There is no evidence of any purulence. There is another smaller wound in the first web space, which appears deeper. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a nulligravid female who has a significant problem with scleroderma and associated with that has inflammatory arthritis associated with significant malformation of her left foot with dislocation and varus angulation on the left toe MP joints and destructive arthritis. Patient did have surgery done on her right foot in _%#MM#%_ and now is in for repair of her left foot. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metarsophalangeal,Correct
+MP,"She has no passive range of flexion at the MP joint, has no numbness in the tip, and is able to fire her flexor pollicis longus (FPL) tendon. X-RAYS: Review is suggestive of a complex dislocation of the MP joint and, give her lack of motion there, it is my impression that is what she has. IMPRESSION: Complex dislocation of MP joint. PLAN: Open reduction, MP dislocation, and Dr. _%#NAME#%_ got her scheduled for Friday at the _%#CITY#%_ Campus, so I am dictating the preoperative history and physical. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"He was concerned about a possible dislocation and therefore referred this patient to me. I saw this patient in my office on _%#MMDD2002#%_. After examining her, I felt that she had somehow sustained a volar MP joint dislocation, which was locked. She therefore presents at this time for surgical intervention. Of note is that in the office I reviewed this patient's x-rays. In this sentence, MP means:","metacarpophalangeal.
+The patient was taken to the operating room and placed in the supine position. The right hand was pre",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"During his last hospitalization in late _%#MM#%_ he underwent I&D of the area for which staph aureus was grown from the MP joint with a significant surgical wound infection occurring. The patient was treated with clindamycin initially and then vancomycin. He tolerated these well and the area gradually improved. He was discharged from the hospital on _%#MMDD2002#%_ with IV vancomycin as an outpatient. In this sentence, MP means:","
+A. Medial patella
+B. Medial patellar
+C. Medial patellar
+D. Medial patell",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a delightful 53-year-old female who has had chronic pain in her left MP joint and thumb. She has been under the care of Dr. _%#NAME#%_ who recommended tendon repair. She has decided to move forward with this and have it repaired. In this sentence, MP means:","
+A. Medial patellar
+B. Medial patellar
+C. Medial patellar
+D. Medial pat",metacarpophalangeal,Incorrect
+MP,"His disease has been difficult to control per the patient with 6-7 courses of steroids. He was given 6 MP, but then he developed leukopenia. He had been on steroids for less than a couple of months. However, tried to taper and developed cramps and diarrhea. Several days prior to discharge, he reports that he had tapered himself down to 5 mg a day, developed cramps, nonbloody diarrhea of at least approximately 5 stools a day. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"This is from the knee down. Bone scan was ordered by Dr. _%#NAME#%_ and reviewed. It showed significant up take in the right great toe and the left first MP joint which correlates very well with the areas of his ulcers and infection. IMPRESSION: 1. Diabetic ulcers with osteomyelitis right great toe and first metatarsal phalangeal joint, possibly second. In this sentence, MP means:",metatarsal phalangeal joint.,metatarsophalangeal,Correct
+MP,"There is no erythema on the other aspects of the hand or the forearm; however, there is cellulitis about 15 x 6 cm over the biceps of the upper extremity which is very tender to palpation and slightly warm, and he also has tenderness in the left armpit. The patient is able to flex and extend the DIP, the PIP and the MP of all digits on the left hand. His range of motion is normal in the wrist as well. His sensation is intact. He has positive radial pulses. There does seem to be a fluctuance under the volar and radial aspect of the distal phalanx. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"There was mild swelling in the joint. However, this would promptly resolve. Gradually, this increased in severity over the years and he developed some involvement in his right first MP joint. In the last six months he has had rather marked increase in symptoms, however. He finds that he simply cannot step off as normally as he did in the past. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"ABDOMEN: Soft and nontender. No hepatosplenomegaly. RIGHT HAND: Examination reveals mild swelling. There is tenderness and ecchymosis centered over the little finger MP joint. There is no rotational malalignment however. NEUROLOGICAL EXAM: Intact. X-rays of the right hand (three views) taken in my office on _%#MMDD2003#%_ reveal an oblique fracture of the fifth metacarpal head. In this sentence, MP means:","
+(A) metacarpal phalangeal
+(B) metacarpal phalanx
+(C) metac",metacarpophalangeal,Incorrect
+MP,"He is employed at Lenox Frame and Finishing. PHYSICAL EXAMINATION: A healthy-appearing gentleman with obvious injury to the left index finger with a 4- to 5-cm oblique laceration extending along the dorsal aspect and radial aspect of the MP joint extending down volarly. Active flexion with the FDP is intact. The collateral ligament appears to have some laxity, although difficult to assess secondary to pain and guarding. In this sentence, MP means:",A. Metacarpophalangeal joint B. Medial phalanx C. Medial phalanx joint D. Met,metatarsophalangeal/metacarpophalangeal,Correct
+MP,"GENITORECTAL: Deferred. UPPER EXTREMITIES: Negative. LOWER EXTREMITIES: Large callus present on the plantar surface of his first MP joint, right foot. Complete findings of his right foot are deferred to his operating surgeon. IMPRESSION AT THIS TIME: Chronic right foot pain. LABORATORY FINDINGS: Hemoglobin 15.2 gm percent, WBC 6,300 with 64 neutrophils, 27 lymphs, 6 monos, 2 eosinophils, 1 basophil. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial phalangeal
+D.",metatarsophalangeal,Correct
+MP,"Her two point discrimination measures 4 mm on both sides. She cannot fire her IP joint. She has no flexion there. She has tenderness proximal to the MP joint. IMPRESSION: Left thumb flexor tendon injury. PLAN: Is to do a left thumb flexor tendon repair. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"DOB: ADMISSION DIAGNOSIS: MP joint septic arthritis, left second MPT joint. CONSULTATIONS: Cardiology for murmur, Family Practice for medical management, and Infectious Disease for antibiotic recommendations. In this sentence, MP means:","
+A. Medial patellar
+B. Medial patellar
+C. Medial patellar
+D. Medial pat",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"He presents electively to our clinic to consider surgical resection of the cyst so he could discontinue his antiepileptic medication and so he could enlist in the army as an MP. The MRI reveals close proximity of the medial wall of the cyst to the lateral ventricle. The plan is for the patient to come for elective decompression and fenestration of the cyst. In this sentence, MP means:","
+A. Military Police
+B. Magnetic Pulse
+C. Magnetic Resonance Imaging
+D. Magnetic",military police,Correct
+MP,"He has got swelling on the ulnar border of his hand with gentle range of motion of his fingers, his small finger completely rotates underneath his ring finger when flexed down at the MP joint. He has full profundus and superficialis pull through. He also has full extension. Review of his x-rays show a oblique spiral fracture to the fifth metacarpal neck with it shifted ulnarly. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"DOB: _%#MMDD1984#%_ REASON FOR CONSULTATION: Cellulitis, right foot, MP joint to the hallux. HISTORY: This is an 18-year-old male who approximately five days ago sustained a puncture wound from a nail through the medial border of the foot in the region of the MP joint and the hallux. In this sentence, MP means:","
+(A) Medial plantar
+(B) Medial phalanx
+(C) Medial phalangeal
+(",metatarsophalangeal,Incorrect
+MP,"She essentially has a bunion of her right first MP joint, which has not caused particular alarm, though is obviously enlarged visibly. She also has bunions on her left feet, but the first MP joint and the fifth MP joint. At this particular time, the bunion deformity causing the most deformity is the outer aspect of her left foot, that is her fifth metatarsophalangeal joint. In this sentence, MP means:","metatarsophalangeal joint.
+She has had a history of pain in the left foot, which has been treated with orthotics",metarsophalangeal,Correct
+MP,"ABDOMEN: Soft, nontender. No hepatosplenomegaly. EXTREMITIES: Examination of the right hand reveals a 2.0 cm oblique laceration almost directly over the index finger MP joint. He has a 20 degree extensor tendon lag. There does not appear to be any infection in the wound. Neurovascular exam is intact. IMPRESSION: Laceration, right dorsal hand with underlying tendon injury. In this sentence, MP means:",A. Medial phalanx B. Metacarpal phalanx C. Metacarpal phalangeal D.,metacarpophalangeal,Incorrect
+MP,"When I attempt to move his toe at the IP joint he has minimal symptoms until I try to extend his MP joint. He has increase in plantar pain at the MP joint. There is a small poke hole on the plantar central aspect of the first MTP joint. There is no purulence there but the entire right great toe is swollen and reddened and very tender to touch. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"The back had no CVA tenderness. The extremities showed no cyanosis, clubbing, or edema. LABORATORY: On admission, white blood count 15 with 79% neutrophils, 12% lymphocytes, hemoglobin 15.5, platelets 277,000. The MP sodium was 135, potassium 3.8, chloride 99, bicarbonate 23, BUN 12, creatinine 1.2, and glucose 137. The abdominal CT in the emergency room showed a 3-mm stone at the ureter vesicular junction with right hydronephrosis and extravasation of fluid around the right kidney. In this sentence, MP means:","
+A. Mean platelet
+B. Mean pressure
+C. Mean pulse
+D. Mean potassium
+E. Mean plasma",metabolic panel,Incorrect
+MP,"He was initially diagnosed after presenting for short stature, and CBC revealed pancytopenia. He presents for a double umbilical cord blood transplant per protocol MP _%#PROTOCOL#%_ and currently feels well. PAST MEDICAL HISTORY: 1. Fanconi anemia. 2. ADHD diagnosed at age 9, and currently not being on treatment. In this sentence, MP means:",1. Myelodysplastic syndrome. 2. Myeloproliferative disorder. 3. Myelop,mercaptopurine,Incorrect
+MP,"EXTREMITIES: Her right arm is in a long arm splint with the elbow fairly straight. CMS is intact in the hand. Specifically radial nerve function is good with good extension at the wrist and MP joints as well as the IP joint of the thumb. There are no other apparent injuries to her other upper extremity or lower extremities. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"The patient has had a recurrent ulceration on the bottom of his right foot under the 1st MP for the past several months. The patient states that this heals and then becomes sore and ulcerated off and on and the surgeon has decided it is time to surgically correct this. In this sentence, MP means:","
+A. Metatarsal phalangeal joint
+B. Metatarsal phalangeal joint
+C. Metatars",metatarsophalangeal,Incorrect
+MP,"Since that time she has undergone an extensive evaluation. About 5-7 days ago, this patient states that she was using her walker whereby she stumbled and fell forward, her right fist hitting the wall. As such, she noted pain and swelling of the dorsal aspect of the middle finger MP joint. In addition, since this patient's injury, she has noted ability to make a full fist, but inability to actively fully extend her middle finger. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"It is friable measuring 8 x 8 mm. X-RAY: AP and lateral x-ray of the left thumb were reviewed and demonstrated dislocation of the left thumb MP joints. Sesamoids were non-visible. IMPRESSION: Left thumb MP dislocation, left long finger mass. In this sentence, MP means:","metacarpophalangeal joint.
+I am not sure what the word ""friable"" means in this context.
+I am not",metacarpophalangeal,Correct
+MP,"I doubt it is related to her new blood pressure pill even though the timing was right. RECOMMENDATIONS: At this point I would like to increase her 6- MP as she has a very aggressive Crohn's disease and have her follow up with Dr. _%#NAME#%_ likely for a repeat colonoscopy. I wonder whether she might benefit from Remicade at some point. In this sentence, MP means:","
+A. Methylprednisolone
+B. Mesalamine
+C. Methotrexate
+D. Mer",mercaptopurine,Incorrect
+MP,"-CHIEF COMPLAINT: Scheduled for right wrist surgery. -HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 72-year-old female who on _%#MMDD2007#%_ will undergo anesthesia and right wrist CMC excisional arthroplasty with MP fusion by Dr. _%#NAME#%_ _%#NAME#%_ at Fairview Southdale Hospital. -PAST MEDICAL HISTORY: 1. Osteopenia. 2. Reactive airway disease. 3. Borderline hypercholesterolemia with normal LDL cholesterol. In this sentence, MP means:","A. Medial plate. B. Medial platelet. C. Medial plateau. D. Medial plateau.
+-CH",metatarsophalangeal,Incorrect
+MP,"At that time, she was prescribed cortisone, corticosteroids, and weaned successfully. According to old records, she has good compliance with her current 6- MP and Pentasa. Her last flexible sigmoidoscopy was in _%#MM#%_ 2004 which showed minimally active Crohn's disease. No flares since _%#MM#%_ 2003. 2. History of low albumin per Dr. _%#NAME#%_. In this sentence, MP means:","
+A. Methylprednisolone
+B. Mesalamine
+C. Methotrexate
+D. M",mercaptopurine,Incorrect
+MP,"He works in the cleaning department at Northwest Airlines. He is right-hand dominant. EXAMINATION: The patient is a healthy appearing 41-year-old male. He has a small abrasion over the fourth MP joint and a puncture wound over the shaft of the fifth metacarpal, it appears clean. His hand is swollen but there is no obvious deformity. In this sentence, MP means:","
+A. Metacarpal phalangeal
+B. Metacarpal phalangeal
+C. Metacarpal ph",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"There is superficial skin cracking running in a transverse fashion across the flexion crease at the DIP joint but no full thickness skin break. There is no drainage. There is mild surrounding cellulitis and stiffness in the DIP joint. She has full PIP and MP joint motion and there is no extension of tenderness or swelling down along the finger into the palm. I have recommended that Mrs. _%#NAME#%_ undergo open incision and drainage and debridement of this area. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"3) Recent fistula problems, although now improved on Flagyl. 4) Undocumented loss of 20 pounds. 5) Lack of response to Remicade, 6-MP, although not clear about the 6- MP compliance. PLAN: 1) Colonoscopy will be checked tomorrow. 2) IV steroids started. In this sentence, MP means:",1) Methylprednisolone 2) Methylprednisone 3) Methylprednisolone ,mercaptopurine,Incorrect
+MP,"Hemoglobin 11.6 and WBC 9.0 with normal differential. Culture of the wound shows ________ coagulase negative staph. X-ray of the left foot shows probable osteomyelitis of the MP joint of the left great toe. Chest x-ray - lung fields are clear. MRI of the left foot - edema around the head of the first metatarsal, amputation of the great left toe, and changes suspicious for osteomyelitis. In this sentence, MP means:","
+A. Medial plantar
+B. Medial phalanx
+C. Medial proximal
+D. Medial posterior
+",metatarsophalangeal,Incorrect
+MP,"Left first toe is markedly deviated, almost at 90 degree angle to the joint. Left foot is not as severely affected. Both hands have severe MP joint involvement, less involvement of phalangeal joints. Verbal report, head CT scan shows no evidence of hemorrhage or bleeding. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsal
+D.",metarsophalangeal,Incorrect
+MP,"PHYSICAL EXAM: Pleasant healthy appearing gentleman. He has noted swelling, erythema, induration of his right hand overlying the dorsal ulnar aspect of the hand just proximal to the MP joint. He has good range of motion of the MP joint with only minimal discomfort and no evidence of joint involvement. In this sentence, MP means:","
+A. Medial and posterior
+B. Medial and proximal
+C. Metacarpal and phalangeal
+D.",metacarpophalangeal,Incorrect
+MP,"PHYSICAL EXAMINATION: He is a tall well-developed, well- nourished gentleman who is alert and oriented x three in no acute distress. Examination of his left upper extremity when compared wit the right upper extremity reveals a laceration beginning proximal about 2.0 cm proximal to the MP joint level and then carried from the ulnar to the radial side longitudinally. His FDL is intact. His ulnar digital nerve is intact with two-point discrimination measuring 4.0 mm. In this sentence, MP means:","
+A. Medial plantar
+B. Medial patellar
+C. Medial popliteal
+D. Medial proxim",metacarpophalangeal,Incorrect
+MP,"He does have motion at the DIP and PIP joint without pain. He has 2+ swelling of the entire digit. He does not have tenderness over the flexor sheath at the MP joint or at the index at the proximal phalanx level. He is stable the radial ulnar deviation stress. IMPRESSION: Cellulitis. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"PAST MEDICAL HISTORY: Sensitivity to Fentanyl which has dropped her heart rate and blood pressure. She also has sensitivity to 6- MP. Her last blood transfusion was 1985. She has had no significant medical illnesses except for the Crohn's disease. The rest of her past history and physical examination aside from the rectovaginal fistula and the presence of anal and rectal Crohn's disease is normal. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"PAST MEDICAL HISTORY: Lymphocytic leukemia, Ommaya reservoir and previously prior meningitis and prior splenectomy. MEDICATIONS: 6 MP, Ativan, hydromorphone. ALLERGIES: PENICILLIN ALLERGIC. HE HAS TOLERATED THE OTHER ANTIBIOTICS HE HAS RECEIVED TO DATE. In this sentence, MP means:","6-mercaptopurine.
+The patient is a 14-year-old male who presents with a history of lym",mercaptopurine,Correct
+MP,"X-rays were reviewed, showed a severe destructive and lytic process throughout the proximal and distal phalanx of the great toe. Does not appear to be involving the MP joint. LAB WORK: White count 5.4, sed rate 48. IMPRESSION: A 62-year-old with acute on chronic draining and erythematous left great toe with x-rays consistent with osteomyelitis. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"His CNS and testicles were negative at diagnosis and he was thought to have standard risk ALL and was started on COCG protocol _%#PROTOCOL#%_. This was complicated by a mild VOD and the 6TG was changed to 6 MP therapy was completed in _%#MM2001#%_. One month later, he developed bilateral testicular enlargement and was found to have testicular relapse. In this sentence, MP means:","
+A. Methotrexate
+B. Mercaptopurine
+C. Methylprednisolone
+D.",mercaptopurine,Correct
+MP,"The middle finger MP joint lacks 45 degrees of full extension. There is no swelling. She does not have any tenderness over the extensor hood of the MP joint, which would lead me to believe she has a ruptured sagittal band. Neurovascular exam is intact. X-rays of the right hand (three views) taken at Suburban Imagining on _%#MMDD2002#%_ reveal volar subluxation of the long finger MP joint. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"3. Obstructive sleep apnea. 4. Stressed-induced hives occasionally treated with prednisone. 5. Left wrist fusion and graft. 6. Right thumb MP fusion. 7. Tenosynovectomy in _%#MM2006#%_. ALLERGIES: Penicillin; Ceftin. SOCIAL HISTORY: She lives in _%#CITY#%_ with her husband. In this sentence, MP means:","
+A. Metacarpal
+B. Metatarsal
+C. Metatarsophalangeal
+D. Metacarp",metacarpophalangeal,Incorrect
+MP,"Hemoglobin was 17.4 gm %. FAMILY HISTORY: The patient's sister, _%#NAME#%_ _%#NAME#%_, had a cerebrovascular accident in her 40s. SOCIAL HISTORY: The patient has 100% disability, as he is a Vietnam veteran. He was an MP in Vietnam. His family is unsure as to what happened, but he had some kind of skin cancer of the right leg, but now has a ""disease in the right leg"" and cannot balance on it, occasionally almost falling. In this sentence, MP means:","
+A. Military Police
+B. Military Personnel
+C. Military Physician
+D. Military Psychiatrist
+E. Military Psychologist",military police,Correct
+MP,"No guarding or rebound. EXTREMITIES: Shows swelling, redness and erythema of her right ankle as well as the first MP joint. The patient does have pain with motion about the ankle. She has dystrophic nails. The left ankle though not red, is warm and she does have some mild discomfort with movement of the ankle. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"X-rays of the pelvis and the left hip reveal a superior pubic ramus fracture. There is no fracture of the proximal femur. IMPRESSION: 1. Left elbow contusion/abrasion. 2. Volar dislocations, right 2-5 MP joints, old. 3. Stable left superior pubic ramus fracture. RECOMMENDATIONS: 1. In regard to this patient's left elbow, I would recommend continued sterile dressing. In this sentence, MP means:",A. Medial patella B. Medial patellar C. Medial patellar ligament D. Medial patellar lig,metacarpophalangeal,Incorrect
+MP,"He is unemployed currently; he normally works in construction. He is right-hand- dominant. PHYSICAL EXAMINATION: On examination, the patient has swelling and tenderness localized primarily over the dorsum of his left hand, over the third MP joint; he is exquisitely tender over this area, and there is mild swelling over the entire dorsum of the hand, but his fingers are not swollen, and although he does have some tenderness in his palm, there does not appear to be much swelling in his palm. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"No abnormalities were seen. She was however, advised to follow up with me immediately. I saw this patient in my office early this afternoon. I felt that she had a septic MP joint and therefore she is admitted for surgical drainage. This patient denies prior history of left hand problems. This is an isolated injury. In this sentence, MP means:","metacarpophalangeal joint.
+The patient is a 25-year-old female who presents with a chief complaint of",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"This extends through the middle phalanx of the long finger. The index finger appears spared. Arthritic changes are noted in the PIP and MP joints but no injury proximal to this site. X-rays, AP, lateral and oblique were reviewed and confirm the traumatic amputations through the levels of the DIP joints. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Both flexor and extensor tendons have also been lacerated. Small abrasions to the superficial ulnar aspect of the digits of the index and ring finger also are noted, but active flexion and extension of all digits - index, long, ring, and small - are all intact. X-RAYS: AP and lateral demonstrate an oblique laceration and fracture with segmental wick of the saw blade through the length of the proximal phalanx extending from the radial aspect of the IP joint past the ulnar aspect of the MP joint; some dorsal comminution as well. IMPRESSION: Complex table saw injury to the left thumb with (1) near-complete amputation, (2) open fracture, (3) flexor and extensor tendon lacerations, and (4) both radial and ulnar neurovascular bundles lacerated with devitalized distal thumb tip. In this sentence, MP means:","
+A. Metacarpophalangeal joint
+B. Metatarsophalangeal joint
+C. Medial plantar joint",metacarpophalangeal,Correct
+MP,"4. The Medicine Service should see her for preoperative clearance. 5. Occupational therapy will be consulted for a wrist extension block splint, as well as passive inactive range of motion of the MP, PIP, DIP joints. In this sentence, MP means:",A. Metacarpophalangeal joint B. Metatarsophalangeal joint C. Metacarpal joint D. Met,metatarsophalangeal/metacarpophalangeal,Correct
+MP,"If her creatinine is significantly above her baseline value of 1.3 then we may wish to postpone the idea of angiography until this acute renal dysfunction is sorted out. PLAN: 1. Check the MP today. If creatinine is less than 1.5 proceed with renal angiography tomorrow. 2. If creatinine is greater than 1.5 then we will have to hold further angiography and evaluate further what this acute decline in renal function may be related to. In this sentence, MP means:",A. Myocardial perfusion. B. Magnetic resonance. C. Magnetic pulse. D. Magnetic,metabolic panel,Incorrect
+MP,"She has difficulty walking forward and taking a stride with her left foot because of pain when she strides forward with the left leg because of pain and stiffness in the right great toe. On examination, she has visible and palpable marginal spurring about the MP joint of the right great toe. The right great toe is actually in a plantarflexed position and does not even extend to a neutral position. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial phalangeal
+D.",metarsophalangeal,Correct
+MP,"There is a white eschar covering this and it does not appear infected. On his right foot he has an ulcer measuring 3 to 4 cm in diameter over the plantar aspect of his first MP joint. This has been present for a year, according to the patient's wife. There is some fibrinous exudate within the wound and a necrotic base, but there is no exposed bone. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial phalangeal
+D.",metatarsophalangeal,Correct
+MP,"Examination demonstrates a mallet deformity of 30 degrees. The remainder of his hand exam is unremarkable. He has no pain over the PIP or MP joints. He has full digital flexion. He has intact flexor digitorum, profundus, and superficialis function. He is neurovascularly intact, with intact two point discrimination in his radial and ulnar digital nerves. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpal
+D.",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"Neurovascular status is intact. There is a complex 3 cm laceration with avulsion along the skin with some partial thickness and full thickness skin loss over the dorsal aspect of the MP joint. This communicates directly with the fracture. X-RAYS: Three views of the left hand were reviewed, which demonstrate a comminuted fracture of the metacarpal neck, the index finger with flexion deformity and shortening. In this sentence, MP means:","
+A. Metacarpal phalangeal
+B. Metacarpal phalangeal
+C. Metacarpal ph",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"3. Crohn's disease, for surgery done in 1981. 4. Status post cholecystectomy and hysterectomy. MEDICATIONS: 1. Entocort. 2. 6 MP. 3. Altace 5 mg p.o. q day. 4. Hydrochlorothiazide 25 mg p.o. q day. 5. Toprol XL 50 mg p.o. q day. 6. Kay Ciel 20 mEq p.o. q day. 7. Protonix 40 mg p.o. q day. In this sentence, MP means:",1. Methylprednisolone. 2. Methylprednisolone pulse. 3. Methyl,mercaptopurine,Incorrect
+MP,"6. _______ syndrome. 7. Anemic of chronic renal disease. PROCEDURES PERFORMED: 1. Inpatient hemodialysis _%#MMDD2002#%_ and _%#MMDD2002#%_. 2. Left hand plane films. 3. Combination right index MP amputation and right thumb P-I amputation performed on _%#MMDD2002#%_ without apparent complication. HOSPITAL COURSE: 1. End stage renal disease. Patient known chronic renal failure patient who undergoes three times per week maintenance hemodialysis. In this sentence, MP means:",1. Metacarpal. 2. Metatarsal. 3. Metaphysis. 4. Metatarsoph,metacarpophalangeal,Incorrect
+MP,"He has a lot of tenderness over the olecranon bursa. Examination of his left hand reveals he has got tenderness over the MP joint and PIP joint where the area is erythematous. However, passive range of motion of the MP joint and PIP joint are unremarkable. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"In follow up, examination in the hospital it became more apparent there was a likelihood of an involvement of his index MP joint. For that reason he underwent I&D. Appropriate antibiotics initially were started and were appropriately addressed based on the cultures positive for beta hemolytic Strep. In this sentence, MP means:","metacarpophalangeal joint.
+The patient was seen in follow up in the office on 01/15/20",metacarpophalangeal,Correct
+MP,"ASSESSMENT AND PLAN: Diffuse large cell lymphoma residual mass density in the spleen after R-CHOP and ICE chemotherapy treatment. The patient is scheduled to have bone marrow transplantation on the local MP protocol _%#PROTOCOL#%_, which requires total body irradiation 1320 cGy in 8 treatments over 4 days. The patient has no contraindication for the TBI and will plan to schedule. In this sentence, MP means:","
+A. Myeloablative protocol
+B. Myeloprotective protocol
+C. Myeloproliferative protocol
+D",mercaptopurine,Incorrect
+MP,"Examination of the right hand: Reveals significant swelling of the right thumb with moderate redness as well and warmth. The patient keeps the thumb flexed at the MP and IP joints, and is unwilling to move it much at all due to pain. Redness extends up her arm to just below the elbow, and measures at its widest diameter at 2.5 to 3 cm. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"DOB: _%#MMDD1946#%_ This 56-year-old white male has had problems with his big toe joints for several years, perhaps even for a decade. Initially this was rather mild and he simply noticed some aching in his first MP joint of his left toe when he would be on his feet too much or walk a great deal. There was mild swelling in the joint. However, this would promptly resolve. In this sentence, MP means:","
+A. Medial plantar
+B. Medial phalangeal
+C. Medial proximal
+D. Medial posterior
+",metatarsophalangeal,Incorrect
+MP,"He is able to actively extend the finger as a portion of the extensor mechanism is still intact. He has good motion in his PIP and MP joint. His defect measures about 1 cm wide and about 16 to mm in length. He has full profundus superficialis pulsar is normal two point discrimination. In this sentence, MP means:","
+The patient is a 25-year-old male who sustained a laceration to his right index finger. He is able to",metatarsophalangeal/metacarpophalangeal,Incorrect
+MP,"It starts at about the mid-portion of the back of the hand, and emanates towards but just proximal to the little finger MCP joint. He has good intrinsic muscle function in that he can extend his IP joints but he cannot actively extend the MP joints of the ring and little fingers. The rest of the fingers have normal motion and extension. He does not have any sensory loss and all digits are well perfused. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metacarpal
+C. Metacarpal phalangeal
+D",mercaptopurine,Incorrect
+MP,"The patient was started on prednisone therapy and had some improvement but continued with symptoms. She was seen in consultation by Dr. _%#NAME#%_ (Gastroenterology) who recommended 6- MP which was started. She had undergone previous flexible sigmoidoscopy with biopsy which revealed changes typical of ulcerative colitis. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"PELVIC AND RECTAL: Deferred not indicated. EXTREMITIES: Normal pedal pulses, no edema. Severe rheumatoid arthritis with marked abnormalities at MP joints both hands and feet. Left first toe is markedly deviated, almost at 90 degree angle to the joint. Left foot is not as severely affected. Both hands have severe MP joint involvement, less involvement of phalangeal joints. In this sentence, MP means:","metacarpophalangeal joints.
+PELVIC AND RECTAL: Deferred not indicated. EXTREMITIES",metarsophalangeal,Incorrect
+MP,"ALLERGIES: PEG-asparaginase causes rash or shortness of breath. Dapsone causes cyanosis. MEDICATIONS: 1. Foscarnet. 2. Levaquin. 3. Meprin. 4. 6 MP. 5. Neurontin. 6. Phenergan. 7. Vfend. 8. Zoloft. 9. Zofran. GROWTH AND DEVELOPMENT: _%#NAME#%_ is the product of a full-term pregnancy. In this sentence, MP means:",A. Methylprednisolone. B. Methylprednisone. C. Methylprednisone. D.,mercaptopurine,Incorrect
+MP,"Further discussions can then ensue regarding increasing the 6 MP dose as a possible preventative maintenance therapy and considering the addition of Remicade. In this sentence, MP means:","methotrexate.
+I'm not sure what the ""6 MP dose"" is.
+I'm not sure what",mercaptopurine,Incorrect
+MP,"She is in a splint and I have been instructed to leave the splint on. She has good finger and thumb motion at the DIP, PIP, and MP joints. There is no evidence of distal instability. Strength is 5 out of 5 in all finger flexors, deep and superficial, both sides, as well as finger extensors and all extrinsics. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"She has good palpable bounding pulses and sensibility to her distal digits was intact as well. X-rays of the left foot demonstrate erosion along the MP joint of the metatarsal and IP joint of the distal phalanx with underlying arthritic changes of the MP joint noted with joint space narrowing sclerotic changes and osteophytes. In this sentence, MP means:","metatarsal phalangeal joint.
+The patient was treated with a steroid injection to the left foot and was given a prescription",metatarsophalangeal,Correct
+MP,"ADMITTING DATE: _%#MMDD2007#%_ DISCHARGE DATE: _%#MMDD2007#%_. ADMITTING DIAGNOSIS: Infected MP joint at ring finger. HOSPITAL COURSE: _%#NAME#%_ _%#NAME#%_ is a 42-year-old male who had an I&D of his long and ring finger MP joints, and an I&D of his long finger flexor sheath. In this sentence, MP means:","
+A. Medial plantar
+B. Medial phalanx
+C. Medial phalangeal
+D. Medial",metacarpophalangeal,Incorrect
+MP,"Bowel sounds are normoactive. Examination of the EXTREMITIES: No edema is noted. There is some localized tenderness in the right foot at the MP joint region. IMPRESSION: 1. Chronic foot pain. 2. Well-adult exam. Preoperative labs include a hemoglobin of 15.4 g%. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"Reveals a 4 mm. puncture wound/laceration along the radial aspect of the MP joint, dorsal to the course of the radial digital nerve. There is moderate swelling and mild erythema around the MP joint. There is pain with any MP joint motion. There is no tenderness over the flexor tendon sheath and no pain with passive motion of the DIP or PIP joints. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"X-rays of the left hand (multiple views) taken in the Emergency Room earlier today reveal an absolutely shattered proximal phalanx in its mid portion. It almost has the appearance of a gun shot wound. There does not appear to be any extension into either the MP or PIP joints, however. IMPRESSION: Crush injury, left V, with probable neurovascular compromise. _%#NAME#%_ will be taken to the operating room for exploration of his wound. In this sentence, MP means:","
+A. Metacarpal
+B. Metatarsal
+C. Metaphysis
+D. Metacarpophalangeal",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"In the Emergency Department at Fairview Southdale Hospital, he was found to have the infected tophi that was actively draining in his left foot, the big toe MP joint. He was also found to have some skin breakdown in his groin and lower abdomen. He was also found to have significant venostasis disease of both lower legs and he was felt to have gout in his knees as well as his feet, and being unable to bear any weight. In this sentence, MP means:","metatarsophalangeal joint.
+He was admitted to the hospital for IV antibiotics and pain control. He was started on",metatarsophalangeal,Correct
+MP,"The problem started approximately 20 years ago when he developed pain in a ""corn"" on the medial aspect of his first MP joint of his right foot. He was given shoe inserts, which helped. The corn ultimately resolved, and he did fine for a time, but then pain became more prominent in the bottom of his first MP joint on the right foot. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial phalangeal
+D.",metatarsophalangeal,Correct
+MP,"However, he voluntarily holds his wrist in flexion to keep tension off his index finger. The hand reveals a dorsal angulation of the index MP joint. Metacarpal head is prominent volarly. He is unable to move the finger without pain. There is tenderness over the MP joint and no where else. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metacarpalphalangeal",metacarpophalangeal,Correct
+MP,"Since _%#NAME#%_'s absolute neutrophil count remained below 1000 at the time of his discharge, he was discharged home on a reduced dose of 6 MP 25 mg per day. This is down from his usual 25 and 50 on alternating days. This dose can be adjusted up after he has his blood counts drawn in follow up if revealing a recovering white count. In this sentence, MP means:","
+A. Methotrexate
+B. Methylprednisolone
+C. Methylprednisone
+D",mercaptopurine,Incorrect
+MP,"His glucose control has been somewhat more difficult because of the infection but typically it is in good control with metformin. He has no surgical history on his feet, but of note has had this chronic ulcer on the MP joint of the great toe. MEDICATIONS: He is on Lipitor, lisinopril, metformin, and Maxzide. HABITS: He smokes occasionally. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"The hand reveals a dorsal angulation of the index MP joint. Metacarpal head is prominent volarly. He is unable to move the finger without pain. There is tenderness over the MP joint and no where else. Skin is intact. Neurovascular exam is normal. The opposite left hand and wrist have no swelling, tenderness or limitation of motion. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"He has diminished 2-point sensation in the radial digital nerve distribution with the laceration extending just along the palmar radial aspect of the index finger. Extension of the MP joint appears intact. X-rays demonstrate bony injury to the proximal phalanx at the site of the insertion and site of the collateral ligament. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"She has difficulty with shoe wear because of it. On examination, there is no dorsiflexion to the left great toe at all. She has marginal spur formation that is both visible and palpable so that the MP joint of the left great toe is much larger than the right. X-rays demonstrate some narrowing of the MP joint space together with marginal spurs. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"The x-rays I will have to look at. I could not find them on the PAX viewer on the 6th floor so I will look at those and then I will see her in the morning. Certainly, from an expeditious standpoint to amputate the right third toe at the third MP joint would be reasonable since she has ongoing troubles with this. I think her vascular support is adequate so this would work. In this sentence, MP means:","metatarsophalangeal joint.
+I am not sure what the “ongoing troubles” are. I have not seen her for a",metatarsophalangeal,Correct
+MP,"It is noted the patient has had a previous respiratory arrest after Remicade and thus she is not a candidate for future Remicade use. She will be discharged on Prednisone 40 mg daily and 6 MP 100 mg daily in addition to her usual medications. She will follow-up with Dr. _%#NAME#%_ in two weeks. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"INR 0.93, PTT less than 20. Total protein 6.3, uric acid 2.6, phosphorus 2.7, magnesium 2.5. HOSPITAL COURSE: PROBLEM #1: Prep: Cytoxan x1, fludarabine x5, ATG x3 days, MP x4 days, allopurinol x6 days. PROBLEM #2: BMT: Transplant _%#MM#%_ _%#DD#%_, 2004. CD-34 dose: 5.08 x10 to the _%#DD#%_. GCSF was started on _%#MM#%_ _%#DD#%_, 2004. PROBLEM #3: GVHD: Patient on CsA while hospitalized. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisolone and prednisone
+C. Methyl",mercaptopurine,Incorrect
+MP,"DISCHARGE MEDICATIONS: MS Contin 100 mg bid, Zantac 150 mg bid, Prinivil 20 mg q day. New medications upon discharge include 6- MP 125 mg po beginning today _%#MMDD#%_ and continuing through _%#MMDD#%_, Compazine 10 mg po q4-6h prn nausea. Peri-Colace one tab bid, Ibuprofen 600 mg po qid times eight doses and then qid prn pain, Hickman flushes 200 units per Hickman lumen q 24 hours. In this sentence, MP means:","
+A. Methylprednisolone
+B. Methylprednisone
+C. Methylprednisolone
+",mercaptopurine,Incorrect
+MP,"7. Myelodysplastic syndrome with monosomy 7. 8. Unrelated single-cord blood transplant with 6 out of 6 matched donor on _%#MMDD2006#%_, per protocol MP _%#PROTOCOL#%_. Preparatory regimen included fludarabine, Cytoxan and 4 days of total body irradiation. 9. Hickman central line. SOCIAL HISTORY: _%#NAME#%_ lives with his mother and father and 2 sisters. In this sentence, MP means:",1. Myelodysplastic syndrome with monosomy 7. 2. Unrelated single-cord blood transplant with,mercaptopurine,Incorrect
+MP,"She has a history of chronic venous stasis and probably has some vascular insufficiency to that foot, although, she is not a diabetic. She developed an ulcer under the great toe MP joint which probably got infected and caused a severe infection in her foot, the cellulitis, and the sepsis. On examination today, she has an open draining wound under the first metatarsal in the sesamoid area and at the base of the great toe. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metatarsal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Correct
+MP,"PAST MEDICAL HISTORY: Insulin dependent diabetes, obesity. PHYSICAL EXAM: Morbidly obese woman, pleasant and cooperative, complaining of left foot pain and swelling. Her right foot at the MP joint also has some mild swelling and erythema with some mild tenderness but no fluctuance and no significant pain with motion at the IP and MP joint. In this sentence, MP means:","
+A. Medial plantar
+B. Medial posterior
+C. Medial posterior
+D. Medial plantar
+E. Med",metatarsophalangeal,Incorrect
+MP,"Bone marrow biopsy had 70% cellularity. Fish was negative for BCR ......and normal cytogenetics. The second induction of chemotherapy included 6 MP, Cytoxan, cytarabine, vincristine, and intrathecal methotrexate, which was completed on _%#MMDD2004#%_. Two days later, she had a fever of 101.5 and a large right IJ clot associated with her Hickman. In this sentence, MP means:","
+A. Methotrexate and prednisone
+B. Methotrexate and procarbazine
+C.",mercaptopurine,Incorrect
+MP,"SKIN: No evidence of tenting. X-ray examinations of the left right finger, AP, lateral and oblique that were ordered and obtained in the emergency room and I reviewed show a fifth MP dislocation with a sesamoid present within the joint. ASSESSMENT: Left probable complex MP dislocation. PLAN: I attempted a closed reduction using the classic technique of hypertension dorsally directed pressure and closing reduction maneuver which was unsuccessful in the emergency room, had been unsuccessful previously by the ER physician. In this sentence, MP means:","metacarpophalangeal joint.
+The patient was taken to the operating room and placed in the supine position. The left hand was",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"ABDOMEN: Soft, nontender, nondistended, good bowel sounds. EXTREMITY exam: The left extremities, second, third, fourth and fifth toes are normally aligned and benign. The wound on the plantar aspect of the foot is completely healed. The great toe is erythematous to the level of the MP joint. Tenderness to the skin palpation diffusely around the great toe. The tip of the great toe has a callus on the distal aspect and this callus was sharply debrided in the clinic and purulent material was expressed. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"The MP joint has significant callus with a small ulcer that does not seem to track very deeply. On probing on the lateral aspect over the MP joint of the foot though, he has a greater ulcer and some skin necrosis overlying it. I am unable to express any purulence with some effort and the packing that was removed from that ulcer was relatively clean. In this sentence, MP means:","
+A. Metatarsophalangeal
+B. Metacarpophalangeal
+C. Metatarsalphalangeal",metatarsophalangeal,Correct
+MP,"SOCIAL HISTORY: He was born in Indiana, not certain the extent of his education, may have finished high school. He was an MP during World War II, serving in both European and Pacific theaters. He has been married three times, has six children, one by his first marriage, three by second and two by his third. In this sentence, MP means:","
+(A) Military Police
+(B) Military Personnel
+(C) Military Psychiatrist
+(D) Military Psychologist
+(",military police,Correct
+MP,"On the dorsum of the interphalangeal joint, there appears to be an ulcer or wound with surrounding erythema and signs of infection and redness that are also proximal to the level of the MP joint on the dorsolateral aspect of the foot. He is unable to flex his DIP joint. He flexes his MP and PIP joint. In this sentence, MP means:","
+A. Metatarsophalangeal joint
+B. Metacarpophalangeal joint
+C. Metatarsalphal",metatarsophalangeal,Correct
+MP,"ABDOMEN: Abdomen is soft and nontender. No hepatosplenomegaly. EXTREMITIES: Examination of the left hand reveals a 1.5 cm transverse laceration in line with the middle finger, just proximal to the MP joint. He has a 20 degree MP joint extensor lag. There is full flexion of the digit, however. Neurovascular exam is intact. IMPRESSION: Left III extensor tendon laceration, dorsal hand. In this sentence, MP means:",A. Metacarpophalangeal joint B. Metatarsophalangeal joint C. Metacarpal bone D.,metatarsophalangeal/metacarpophalangeal,Correct
+MP,"There is an extended puncture wound in the palm along the third ray which appears clean without drainage; this is about 5.0-mm in length. There is tenderness around this area and some extending up to the MP joint. There is no tenderness extending up into the finger, however. There is no circumferential swelling of the digit and no pain with passive motion. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"Previous surgery is compliant to wisdom teeth. ALLERGIES: Noted on his chart. EXAMINATION: The right great toe is erythematous and swollen from the MP joint distally. He has diminished sensation to his feet. No pulses are palpable about the right foot. He has active flexion and dorsi flexion of the right great toe. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Medial plantar
+C. Medial phalangeal
+D.",metatarsophalangeal,Correct
+MP,"At this time, endocrine did not feel that she was appropriate for insulin therapy. DISCHARGE MEDICATIONS: 1. Gatifloxacin 400 mg p.o. daily through _%#MM#%_ _%#DD#%_, 2005. 2. Altace MP 6-7 tablets with meals 3 to 4 with snacks. 3. Azithromycin 250 mg 1 p.o. q. day. 4. Betacarotene 25,000 units 1 p.o. q. day. In this sentence, MP means:","1. 2. 3. 4.
+A. B. C. D. Morning and evening. Morning and no",mercaptopurine,Incorrect
+MP,"In brief, however, patient was admitted to the hospital with back pain as well as a history of swelling of his 1st MP joint. I reviewed all imaging studies and examined him. Pertinent findings on examination are the presence of swelling of his great toe. In this sentence, MP means:","metatarsophalangeal joint.
+The patient was admitted to the hospital with back pain as well as a history of swelling of his",metatarsophalangeal/metacarpophalangeal,Correct
+MP,"There was nodularity and scarring. The foot in general was quite swollen and deformed. In addition, there was a 5 x 5 mm ulceration on the plantar surface of the left foot at the MP joint of the third toe. ADMISSION LABORATORY DATA: Admission labs were remarkable for: White count 10.3. Hemoglobin 7.5. Platelets 501. In this sentence, MP means:","
+A. Metatarsal phalangeal
+B. Metacarpal phalangeal
+C. Metatarsal ph",metatarsophalangeal,Incorrect
+MP,"PHYSICAL EXAMINATION: The patient's left hand has some moderate swelling. There is a small incision which was made in the emergency room over the palmar aspect of the index finger MP joint. There is no active drainage at this time. There is swelling in this area. There is also swelling generally over the dorsum of the hand in this area. In this sentence, MP means:","
+A. Metacarpophalangeal
+B. Metatarsophalangeal
+C. Metatarsalphalangeal",metacarpophalangeal,Correct
+MP,"Sensation intact, 2+ pulses, normal reflexes and motor tone. On the contralateral side hip, knee and ankle motion are good, however, when I dorsiflex his ankle he has increased pain radiating to the right great toe. When I attempt to move his toe at the IP joint he has minimal symptoms until I try to extend his MP joint. He has increase in plantar pain at the MP joint. There is a small poke hole on the plantar central aspect of the first MTP joint. In this sentence, MP means:","
+A. Metatarsal phalangeal joint
+B. Medial plantar joint
+C. Medial phalangeal joint",metatarsophalangeal,Correct

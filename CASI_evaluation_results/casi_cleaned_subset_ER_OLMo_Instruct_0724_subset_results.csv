@@ -1,0 +1,552 @@
+sf,input_text,generated_output,ground_truth,judgement
+ER,"He was unable to keep any food down and states that he had lost about 25 pounds within 2 weeks and so he came to the emergency room because he was feeling so weak. In the ER, his blood pressure apparently was below 100 systolic and after some IV fluids, the patient began to feel a little bit better. In this sentence, ER means:","
+
+A. Emergency Room
+B. Emergency Room
+C. Emergency Room
+D. Emergency Room
+
+The answer is A. Emergency Room",emergency room,Correct
+ER,"She denied any associated dyspnea or other areas of rash or blistering but the pain had gotten somewhat more progressive and she presented to our ER for evaluation. In the ER, Dr. _%#NAME#%_ did discuss the case with numerous specialties including the burn specialist, general surgery and radiology as well as orthopedic surgery. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: The patient was a female, age ____ years, who presented to the ER with a chief complaint",emergency room,Correct
+ER,"HOSPITAL COURSE: Ms. _%#NAME#%_ was admitted to station 30 north, adult mental health treatment unit. On admission, Cogentin 1 mg daily, Depakote ER 1500 mg daily at bedtime and amitriptyline 20 mg daily at bedtime were reordered. Her Cymbalta dose was clarified and ordered at 60 mg daily, as she had been previously taking. In this sentence, ER means:","
+
+a. Extended release
+b. En-suite room
+c. Early release
+d. Emergency room
+
+The answer is a.",extended release,Correct
+ER,"An ultrasound guided thoracentesis at that time, however, revealed a metastatic adenocarcinoma. Additional immuno stains showed that the tumor was negative for BRST-2, ER and PR but was cytokeratin CA positive most consistent with an adenocarcinoma of non-breast origin. At any rate over the last month, the patient has done relatively well, but has now been readmitted to the hospital with increasing dyspnea and fatigue as well as weakness. In this sentence, ER means:","
+
+A. Estrogen Receptor
+B. Erythropoietin
+C. Erythrocyte
+D. Endocrine",estrogen receptor,Correct
+ER,"COURSE TO DATE: In _%#MM2001#%_, _%#NAME#%_ _%#NAME#%_ was diagnosed with breast cancer. A needle biopsy revealed infiltrating ductal carcinoma grade 2 of 3, ER positive, PR negative. She had a bone scan at that time that was negative, a CT scan at that time which was negative. In this sentence, ER means:","
+
+* Est-ce que l'on a effectué une biopsie au moyen d'un aiguilard?",estrogen receptor,Incorrect
+ER,"LABORATORY DATA: Labs show a urinalysis with many bacteria. A white count and urine culture was sent. Blood cultures were sent x 2. A head CT was negative per ER doctor, as were an abdominal x-ray. A Foley was placed, and 1600 cc of urine was returned. Other labs showed normal electrolytes, other than a creatinine of 2.8 and BUN 36. In this sentence, ER means:"," Emergency Room.
+
+SOLUTION: The patient presented to the Emergency Room (ER) with symptoms of urinary tract infection (UTI), and the",emergency room,Correct
+ER,"Please see his dictated H&P for past medical history and presenting complaints. HOSPITAL COURSE: The patient presented with decreased mental status and consciousness. Upon arrival to the ER she was found to have elevated cardiac enzymes. Chest x-ray demonstrated right lower lobe infiltrate. A CT scan of the head shows an acute or subacute right occipital infarct. In this sentence, ER means:", Emergency Room. The patient was started on broad spectrum antibiotics and was placed on mechanical ventilation. The patient's mental status improved and she was able to follow,emergency room,Correct
+ER,"The patient felt a lump in her breast on _%#MM#%_ _%#DD#%_, went directly to the doctor. She was found to have a Nottingham grade 3/3 with 0 of 2 lymph nodes positive, greater than 90% ER positive, greater than 30% PR positive, and negative by FISH. She has no family history because she is adopted and does not know her family. In this sentence, ER means:","
+
+* Estrogen receptor
+* Endocrine receptor
+* Estrogen receptor protein
+* Estrogen receptor status
+
+The correct answer is:",estrogen receptor,Correct
+ER,"HOSPITAL COURSE: The patient was admitted through the emergency room with uncontrolled pain at home. She was evaluated by the pain clinic with TLC team and was started on OxyContin ER t.i.d. 20 mg added IV or p.o. Dilaudid for breakthrough pain. She was also given Ativan 0.5 mg q.4. hours p.r.n. and gradually her pain came under control. In this sentence, ER means:","
+
+* Extended-release
+* Emergency room
+* End-stage
+
+The answer is: Extended-release.
+
+### HOS",extended release,Incorrect
+ER,"He did require 02 at 1 liter to keep saturation at a reasonable level in the mid 90s. Respiratory rates were initially in the 60s, but came down to the 40s with the above-mentioned interventions. Temperature in the ER was 101. PAST MEDICAL HISTORY: No hospitalizations, surgeries or major medical illnesses. In this sentence, ER means:","
+
+* Emergency room
+
+* Extracorporeal membrane oxygenation
+
+* Oxygen saturation
+
+* Respiratory rate
+
+*",emergency room,Correct
+ER,"TIMI-3 flow without residual stenosis. DISMISSAL MEDICATIONS: 1. Plavix 75 mg daily for nine months. 2. Aspirin 325 mg daily. 3. Diltiazem ER 240 mg daily. 4. Lasix 40 mg daily. 5. Wellbutrin 150 mg daily. 6. Lisinopril 40 mg daily. 7. Vytorin 10/80 daily. In this sentence, ER means:","
+
+Answer: Extended-release
+
+
+Question: Sentence: The patient's TIMI-3 flow without residual stenosis was noted. DISMISS",extended release,Correct
+ER,"On _%#MMDD2003#%_, the patient had a right modified mastectomy which demonstrated infiltrating ductal carcinoma 4 cm in greatest dimension, grade 3. It extended to the skin and the closest margin was 0.2 cm. Lymphatic vascular invasion was absent. The tumor was ER negative, PR negative and HER-2/neu negative. The patient also underwent an axillary dissection at that time and 0 of 7 lymph nodes were positive for disease. In this sentence, ER means:","
+
+A: Estrogen Receptor
+
+The Estrogen Receptor (ER) is a protein found in the cells of female breasts. It",estrogen receptor,Correct
+ER,"All were normal except as above. ALLERGIES: Sulfa. HABITS: Tobacco negative, alcohol negative. MEDICATIONS: 1. Vicodin 5/500, 1-2 p.o. q.4-6h. p.r.n. 2. Morphine sulfate ER 15 mg 2-3 times a day (discontinued recently). 3. Ambien 10 mg q.h.s. p.r.n. 4. Tizanidine 4 mg 1-3 times a day p.r.n. In this sentence, ER means:","
+
+A. Extended release
+B. Enema
+C. Enzyme
+D. Emergency
+
+The answer is A. Extended release.",extended release,Correct
+ER,"It turns out that was indomethacin. Again he is quite clear in saying no antibiotics were used for his coughing episodes in early _%#MM#%_. In the ER the patient had laboratory work including CBC basically normal other than 18% eosinophils in his white count. His total WBC count was 7900. His electrolytes were within normal limits, the glucose 110, creatinine 1.2, liver function tests normal except the protein a little elevated at 8.5, with an albumin of 4.5. The urinalysis was within normal limits with no white cells. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: He was treated with a course of oral prednisone 40 mg daily for 5 days, followed by",emergency room,Correct
+ER,"The patient was treated aggressively on the University campus and then discharged back to the _%#CITY#%_ campus. ALLERGIES: Effexor. OUTPATIENT MEDICATIONS: 1. Remeron. 2. Flovent MDI. 3. Depakote ER 500 mg p.o. b.i.d. 4. Ativan p.r.n. 5. Benadryl 50 mg p.o. q.h.s. 6. Protonix 40 mg p.o. daily. 7. Iron sulfate 325 mg p.o. daily. 8. Synthroid 25 mcg p.o. daily. In this sentence, ER means:","
+
+A. Emergency Room
+B. Extended Release
+C. Emergency Medical Technician
+D. Emergency Room Technician
+
+Solution:
+",extended release,Incorrect
+ER,"For control of her ventricular response, I would recommend using a combination of long-acting metoprolol and digoxin. Thus the following cardiovascular medications have been ordered: 1. Metoprolol ER 50 mg p.o. each day. 2. Digoxin 0.125 mg p.o. each day. I would recommend obtaining a digoxin level in 1 week. In this sentence, ER means:","
+
+A: Extended-release (ER)
+
+
+Problem: Given the question: The following cardiovascular medications have been ordered: 1. Metop",extended release,Correct
+ER,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is in today for follow-up of a well differentiated, infiltrating lobular carcinoma and LCIS, diagnosed _%#MMDD2004#%_, grade 1/3, lymph node negative, ER greater than 90%, PR greater than 80%. REVIEW OF SYSTEMS: GENERAL: No fevers, sweats, weight change, or fatigue. In this sentence, ER means:"," Estrogen Receptor, PR means: Progesterone Receptor, and LCIS means: Lobular carcinoma in situ.
+
+\textbf{",estrogen receptor,Correct
+ER,"She broke a Pyrex pie plate and then apparently unintentionally slashed her right forearm in the process. She did require several stitches in the ER. _%#NAME#%_ denies weakness or numbness of her right hand. In this sentence, ER means:","
+
+A) Emergency Room
+B) Emergency Room technician
+C) Emergency Room doctor
+D) Emergency Room nurse
+
+Answer: A)",emergency room,Correct
+ER,"DISCHARGE MEDICATIONS: 1. Aspirin 325 mg p.o. q. day. 2. Lipitor 20 mg p.o. q. day. 3. Toprol-XL 50 mg p.o. q. day. 4. Depakote ER 1500 mg p.o. nightly. 5. Keppra 1500 mg p.o. b.i.d. 6. Lisinopril 2.5 mg p.o. q. day. 7. Lansoprazole 30 mg p.o. q. day. In this sentence, ER means:","
+
+Answer: Extended Release
+
+
+Question: Context: The following is a list of the last U.S. citizen to be put to death",extended release,Correct
+ER,"HISTORY: _%#NAME#%_ _%#NAME#%_ is a 74-year-old postmenopausal female who was found to have right breast abnormality on mammogram and ultrasound showed a 1.2 cm lesion at the 10 o'clock position, 7 cm distant from the nipple. She had a biopsy which showed invasive carcinoma, grade 2, ER positive, HER-2/neu negative. She underwent surgical resection with bilateral mastectomy on _%#NAME#%_ _%#DD#%_. Final pathology is pending including the lymph node status. She has moderate pain in her mastectomy area and had nausea and emesis today which responded to antiemetics. In this sentence, ER means:"," _%#ER#%_ Estrogen Receptor, HER-2/ne-u means: _%#HER2#%_ Human",estrogen receptor,Correct
+ER,"On _%#MMDD2006#%_ his hemoglobin stabilized at 9.9. He was converted to normal sinus rhythm since _%#MMDD2006#%_ with stable rate. We decided to send him home on Lovenox 1 mg/kg subcutaneous b.i.d. and Cardizem ER 120 mg p.o. daily. Antibiotics were initiated in IV form during his hospitalization the setting of possible postobstructive pneumonia and it will be continued as oral antibiotics at home. In this sentence, ER means:","
+
+A. Extended Release
+B. Enzyme-linked Immunosorbent Assay
+C. Electrocardiogram
+D. None of the above",extended release,Correct
+ER,"9) Cholecystectomy. 10) Open reduction and internal fixation right femur. MEDICATIONS: 1. Lasix 40 t.i.d. 2. Depakote ER 1000 every day. 3. Kay Ciel 40 daily. 4. Lisinopril 10 a day. 5. Neurontin 600 t.i.d. 6. Zanaflex 8 at bedtime. In this sentence, ER means:","
+
+A. Enzyme receptor
+B. Extended release
+C. Enzyme replacement
+D. Endocrine receptor
+
+Answer: B.",extended release,Correct
+ER,"The risks and benefits of this were reviewed for the patient as were her prognosis without chemotherapy. It was also explained to the patient that with her ER PR negative cancer that hormonal therapy would be of no benefit to her. Recommendations would be that the patient undergo chemotherapy and then radiation therapy. In this sentence, ER means:","
+
+Answer: Estrogen Receptor
+
+Ex Input:
+Context: The patient was a female with a history of breast cancer who had undergone",estrogen receptor,Correct
+ER,"DISCHARGE DIAGNOSIS: Low back pain. HISTORY OF PRESENT ILLNESS: The patient is a 73-year-old female with a history of rheumatoid arthritis and history of sciatica who presented to the ER with a sudden onset of right low back and buttock pain which he characterized as sharp and stabbing with 10/10 severity, nonradiating. Sensation was similar to previous episode of sciatica, but she rated this pain as being much worse. In this sentence, ER means:","
+
+* Emergency room
+* Emergency room department
+* Emergency room service
+* Emergency room unit
+
+The answer is: Emergency room department.",emergency room,Incorrect
+ER,"We think that this is a reasonable plan. 2. Follow up with cardiology in 2 weeks to discuss restarting medication that was discontinued while hospitalized including Cardura and Atenolol. DISCHARGE MEDICATIONS: 1. Imuran 200 mg q.h.s. 2. Niaspon ER 500 mg q.h.s. 3. Zetia 10 mg daily. 4. Aggrenox one tablet b.i.d. 5. Prednisone 30 mg b.i.d. 6. Lantus 20 units subcutaneous b.i.d. In this sentence, ER means:"," Extended Release.
+
+SOLUTION: extended release (ER)
+
+PROBLEM: Subject: [Medication] Cardura (d",extended release,Correct
+ER,"On _%#MMDD2003#%_, she had a left modified mastectomy which demonstrated grade 3 cancer involving all areas of the breast. The largest tumor focus was 4.5 cm. The margins were positive. The tumor is ER PR negative. She had a prophylactic right simple mastectomy which was negative. She received two more cycles of Adriamycin and Taxol. Her last dose was given approximately 14 days prior to the consultation. In this sentence, ER means:","
+
+A) Estrogen Receptor
+B) Estrogen Receptor Status
+C) Estrogen Receptor Protein
+D) Estrogen Re",estrogen receptor,Correct
+ER,"1. The patient has been admitted. 2. Will assess to see if she can return to assisted living. 3. Will start aspirin. 4. Continue antibiotic started in the ER and observe how she does. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: Context: 'Well, I think it's a great idea,' the Architect said, 'but I",emergency room,Correct
+ER,"1. Psychiatric illness. 2. Polysubstance abuse. 3. Hypertension. 4. History of motor vehicle accidents in the late 1980s and late 1990s, for which the patient has chronic neck and low back pain. MEDICATIONS: 1. Paxil 40 mg daily. 2. Atenolol 50 mg daily. 3. Procardia ER at 30 mg daily. 4. Allegra 60 mg b.i.d. 5. Geodon 80 mg q.h.s. 6. Naprosyn on a p.r.n. basis. ALLERGIES: Medication allergies are to cortisone which she states causes a rash. In this sentence, ER means:", 1. Extended release. 2. Enteral feeding tube. 3. Erythromycin. 4. Erythritol. The answer is,extended release,Correct
+ER,"He has had a steady and significant decline in his cardiovascular function and overall quality of life prior to admission and presented to the ER with shortness of breath on the day of admission. Please see my dictated history and physical for details regarding the patient's presentation. In this sentence, ER means:","
+
+* Emergency Room
+
+* Emergency Response
+
+* Emergency Room
+
+The answer is: Emergency Room. The patient presented to the Emergency",emergency room,Correct
+ER,"There was vascular invasion identified as well as an area of high-grade DCIS with necrosis, comedo type. As mentioned before, the tumor was ER positive, PR negative, and HER2/neu negative. The margins were negative. The largest area of metastases was in the sentinel node that measured 1.6 cm in diameter. In this sentence, ER means:","
+
+A: Estrogen Receptor (ER) is a protein found on the surface of some breast cancer cells that respond to the female sex hormone",estrogen receptor,Correct
+ER,"PRIMARY CARE PROVIDER: _%#NAME#%_ _%#NAME#%_, MD. CHIEF COMPLAINT: Shortness of breath. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 77-year-old female, presenting to the ER with cyanosis and respiratory distress. She was treated in the ER for COPD exacerbation by Dr. _%#NAME#%_ after a CT for PE was negative. The patient was placed on BiPAP in the emergency department with improvement in her symptoms. In this sentence, ER means:","
+
+* Emergency Room
+* Emergency Response
+* Emergency Room
+
+The answer is: Emergency Room. The patient is presenting to the ER (",emergency room,Correct
+ER,"The patient had been admitted to _%#CITY#%_ Hospital and was discharged on _%#MMDD#%_. Because of continued symptoms, she came to Fairview Southdale Hospital ER on _%#MMDD#%_. She has known severe aortic stenosis with a gradient that is around 45-46 mmHg with a valve area of 0.4. She was previously thought to have an ejection fraction of 30-35% but her current echo shows an EF of 50-55%. In this sentence, ER means:","
+
+* Emergency Room
+* Emergency Room Department
+* Emergency Room Service
+* Emergency Room Unit
+
+Answer: Emergency Room Service
+
+The",emergency room,Correct
+ER,"The specimen showed infiltrating lobular carcinoma, which measured about 0.7 x 0.6 x 0.4, grade 2, with angiolymphatic invasion and associated LCIS. The margin was clear with 6.0 mm from nearest margin. Tumor revealed strongly positive ER and negative PR. Her ......was negative. Two sentinel nodes were taken, which showed no tumor. The patient is staged at stage 1 breast cancer, left sided T1 N0 M0 infiltrating lobular carcinoma with an ER receptor positive. In this sentence, ER means:","
+
+A) Estrogen receptor
+B) Estrogen receptor protein
+C) Estrogen receptor negative
+D) Estrogen receptor positive
+
+",estrogen receptor,Correct
+ER,"REQUESTED BY: _%#NAME#%_ _%#NAME#%_, MD ASSESSMENT: 1. Dementia with delirium. The patient has been quite lethargic since admission to the ER following a period of extreme agitation at the nursing home. She apparently received only 1 mg Ativan on top of her usual oral medications. In this sentence, ER means:", Emergency Room. Nursing Home. 2. MD ASSESSMENT: 1. Dementia with delirium. The patient has been quite lethargic since,emergency room,Correct
+ER,"Appears to be in moderate respiratory distress. Most likely has pneumonia with concomitant CHF. The patient was given Tequin 400 mg IV in the Emergency Room. Has been hypotensive in the Emergency Room which required the ER physician to start Dopamine drip at 10 mics per hour and her blood pressure has been stabilized. Her oxygenation and ventilation seems adequate but appears to be tiring out. In this sentence, ER means:","
+
+A: Emergency Room
+
+The patient was given Tequin 400 mg IV in the:
+
+A: Emergency Room. The patient",emergency room,Correct
+ER,"Supplies were given in the form of prescription for self-catheterization including Betadine, K-Y Jelly, and female catheter. She should follow up with Dr. _%#NAME#%_ in 2 to 4 weeks. DISCHARGE MEDICATIONS: 1. Depakote ER 750 mg PO b.i.d. 2. Lithium 400 mg PO at night. 3. Seroquel 200 mg PO at night. 4. Temazepam 15 to 30 mg PO at night. In this sentence, ER means:","
+
+A. Extended release
+B. Enema
+C. Enzyme
+D. Error
+
+The answer is A. Extended release.",extended release,Correct
+ER,"This is my read and not the formal read. ASSESSMENT AND PLAN: 1. Brain mass. The etiology of this mass is uncertain. The next step is to get an MRI. The ER physician has already ordered it. In the differential would be bleed, stroke, malignancy or infectious lesion. He is at higher risk of opportunistic infections and lymphoma, given his methotrexate and Humira use. In this sentence, ER means:", Emergency Room. MRI means: Magnetic Resonance Imaging. 2. The patient has a history of Crohn’s disease. He has had a colon,emergency room,Correct
+ER,"ALLERGIES: Sulfa, Macrodantin, penicillin, erythromycin, Seldane, and Novocaine. CURRENT MEDICATIONS: 1. Zocor 20 mg p.o. every day. 2. Diltiazem ER 240 mg p.o. every day. 3. Hydrochlorothiazide 25 mg p.o. every day. 4. K-Dur 20 mEq p.o. every day. 5. Protonix 40 mg p.o. every day. 6. Flonase nasal spray p.r.n. In this sentence, ER means:","
+
+A. Enzyme
+B. Erythromycin
+C. Extended-release
+D. Hydrochlorothiazide
+
+The",extended release,Correct
+ER,"He has had congestive heart failure in the past, chronic atrial fibrillation status-post pacemaker, diabetes mellitus, mild chronic renal failure, remote history of tobacco use 22 years ago, hypertension, dyslipidemia, arthritis, not active. In 2003, he had an ejection fraction of 45-50%. MEDICATIONS: On admission: 1. Niaspan ER 1,000 mg q h.s. 2. Coreg 25 mg b.i.d. 3. Lisinopril 40 mg q.d. 4. Spironolactone 25 mg a day. 5. Furosemide 40 mg a day. 6. Potassium chloride 20 mEq a day. In this sentence, ER means:","
+
+1. Extended-release
+2. Enteric-coated
+3. Enzyme-resistant
+4. Endocrine-regulating
+",extended release,Correct
+ER,"She has had back pain more on the right side, chills, aches with the fever, urinary frequency but this is not new for her, however, she notes that last week she was not voiding as often as she usually does. No dysuria. No other symptoms. In the ER, her blood pressure actually decreased after a liter of fluid. PAST MEDICAL HISTORY: Is remarkable for hypertension, stress incontinence, possible mild arthritis. In this sentence, ER means:"," Emergency Room.
+
+SOLUTION: Based on the patient's symptoms and past medical history, what is the most likely diagnosis for this patient?
+",emergency room,Correct
+ER,"The left breast is without any masses, skin ulcerations, skin edema or nipple retraction. IMPRESSION: T1c, N0 infiltrating ductal carcinoma, status post lumpectomy. The tumor is ER positive, PR negative,HER2/neu negative. The patient is going to have ovarian ablation by Dr. _%#NAME#%_. PLAN: We discussed with the patient the benefit of radiation therapy and lumpectomy with the patient. In this sentence, ER means:", Estrogen Receptor PR means: Progesterone Receptor HER2/neu means: Human Epididymis protein 4 (HER2/ne,estrogen receptor,Correct
+ER,"On the date of admission, the patient developed severe crushing chest pain, 5/10, in the substernal area with no shortness of breath and the chest pain had been at rest. The patient went into the ER with 1 nitro sublingual and the chest pain relieved. HOSPITAL COURSE: 1. Chest pain. The patient was ruled out MI by serial negative troponin. In this sentence, ER means:","
+
+* Emergency Room
+
+2. Renal failure. The patient had a history of chronic kidney disease and was on dialysis. The patient developed",emergency room,Correct
+ER,"He has his first one scheduled for _%#MM#%_ _%#DD#%_, 2004. On _%#MM#%_ _%#DD#%_, 2004, an order was written to begin a taper of the Depakote ER and then to be discontinued after the taper. A meeting was held on _%#MM#%_ _%#DD#%_, 2004, with the staff from the facility with the case manager and his physician. In this sentence, ER means:","
+
+* **E**lectroconvulsive **R**esponse
+* **E**lectroconvulsive **T**reatment
+*",extended release,Incorrect
+ER,"She had a CT scan, which showed possible diverticulitis, was put on ciprofloxacin, Flagyl, and Dilaudid, with the urine culture showing possible E. coli later. On _%#MMDD2004#%_, though she developed rash and intense itching, came back to the ER for her distress. No nausea, vomiting, diarrhea, or constipation. Did have some urinary frequency. Temperature 100. She was admitted because of her abdominal pain, possible diverticulitis, and possible pyelonephritis, as well as allergic reaction. In this sentence, ER means:","
+
+* Emergency Room
+
+The patient was admitted to the hospital on _%#MMDD2004#%_, and her condition was monitored",emergency room,Correct
+ER,"She has problems with ambulation secondary to rheumatoid arthritis. She was stepping on into the snow earlier on the day of presentation which was on _%#MM#%_ _%#DD#%_, 2006, and fell on the snow in her front yard. She was lying there for about 2 hours until somebody called 911, and she was brought to the ER. In the ER, her EKG showed nonspecific ST-T changes, mild ST elevation in I, aVL, and V6. The patient had a recent adenosine thallium stress test in _%#MM#%_ 2005 which was negative for ischemia. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: The patient was a female, age ____ years old, who presented to the ER with a chief",emergency room,Correct
+ER,"It went to 184 and he developed a headache and he called a nurse at the V-A. She told him to check it again and when it was over 200 she told him to go to the ER. In the emergency room here at Fairview Southdale Hospital the patient's blood pressure was noted to be elevated at 215/109. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: Passage: The patient was a 30-year-old male who had been experiencing chest pain for",emergency room,Correct
+ER,"Despite that she has had persistent problems with worsening facial swelling, pain and bilateral tender anterior chain cervical adenopathy. As a result she came to the emergency room for evaluation. In the ER she was seen to have fairly substantial facial cellulitis that by history has been getting worse. On that basis she is admitted for IV antibiotics. She tells me that she does a lot of things to prevent cellulitis from developing. In this sentence, ER means:","
+
+* Emergency room
+
+* Emergency room department
+
+* Emergency room physician
+
+* Emergency room nurse
+
+* Emergency room technician
+",emergency room,Correct
+ER,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 53-year-old woman who is in today for followup of her infiltrating ductal carcinoma, diagnosed _%#MMDD2000#%_, grade III of III, 14 of 23 lymph nodes positive, ER positive at 47%, PR positive at 50%, HER-2/neu positive. REVIEW OF SYSTEMS: GENERAL: No fevers, sweats, weight change, or fatigue. In this sentence, ER means:"," Estrogen Receptor, PR means: Progesterone Re�器, and HER-2/neu means: Human Epididymis Protein 4",estrogen receptor,Correct
+ER,"The patient awoke at 5 a.m. on the day of admission, drank Pedialyte and then had a red emesis. The patient proceeded to have 2 more episodes of red emesis so the patient's mother brought the patient to _%#CITY#%_ ER. On the drive to the ER the patient had 2 more episodes of brown emesis. The patient did have 1 black tarry stool the day prior to admission. In this sentence, ER means:","
+
+* Emergency Room
+
+The answer is: Emergency Room.",emergency room,Correct
+ER,"She told the ER doctor that she was not able to go to the pharmacy and she tells me that the pharmacy did not carry fentanyl and was going to order it for her. After this event happened yesterday, patient decided to come into the ER this evening in the hopes of being admitted with complaints of inability to walk, however I must mention at this time that the patient did walk into the emergency room herself. In this sentence, ER means:","
+
+* Emergency room
+
+In the context of the sentence, the term ER refers to the emergency room of the hospital. The patient was unable",emergency room,Correct
+ER,"She has history of hyperlipidemia, hypertension, glaucoma, osteopenia, diverticulitis and anxiety. MEDICATIONS: Isosorbide 60 mg in the morning, lisinopril 10 mg in the morning and 20 mg in the afternoon, Glucophage 500 mg b.i.d., Toprol XL 100 mg daily, Lipitor 20 mg daily, aspirin 81 mg daily, Zetia 10 mg daily, Glipizide ER 2.5 mg in the morning, lorazepam as needed, folate 400 mg a day. ALLERGIES: MORPHINE, MACRODANTIN AND BUPRENEX, unknown reactions. FAMILY HISTORY: Not helpful at this time. In this sentence, ER means:"," Emergency Room.
+
+### D. Patient's Current Medications
+
+1. Isosorbide 60 mg in the morning
+2. Lis",extended release,Incorrect
+ER,"At this time, a treatment modality for this tumor has not been completely decided upon. It is felt that if the ER receptor types were positive in this cancer that the patient should be started on Femara 2.5 mg orally daily for treatment of this tumor. In this sentence, ER means:","
+
+A: Estrogen Receptor
+
+The answer is: Estrogen Receptor. The sentence states that if the ER receptor types were positive",estrogen receptor,Correct
+ER,"This was fairly steady, though did wax and wane slightly, it was constant, it did not go away. He was able to sleep, but it was still present this morning so he presented to the ER. It did finally go away after receiving metoprolol, aspirin and nitroglycerine. He reports that he has never had pain like that before and has not had any since it went away in the ER. In this sentence, ER means:","
+
+* Emergency room
+* Emergency room
+* Emergency room
+* Emergency room
+
+Answer: Emergency room
+
+Explanation: The correct",emergency room,Correct
+ER,"In the ER the patient's presenting blood pressure was in the 70s with a temperature of 95.6. En route in the rig, he did vomit and thereafter had trouble breathing. He was eventually started on BiPAP in the ER. He initially had a pH of 6.97 which improved to 7.04 after starting the BiPAP. His skin was mottled. His toes and fingers were blue, but this improved a little bit after starting BiPAP. In this sentence, ER means:","
+
+* Emergency Room (ER)
+
+The patient's initial vital signs in the ER were:
+
+* Blood pressure: 70/40",emergency room,Correct
+ER,"Her activities were advanced in the hospital. Her cardiovascular status did appear stable. DISCHARGE MEDICATIONS: 1. Aspirin 81 mg p.o. q. day. 2. Metoprolol ER 25 mg p.o. q. day. 3. Cozaar 50 mg p.o. q. day. 4. Simvastatin 20 mg p.o. each night. 5. Hydrochlorothiazide 12.5 mg p.o. each day. In this sentence, ER means:","
+
+A: ER stands for Extended Release. The patient was prescribed Metoprolol ER 25 mg p.o. q. day, which",extended release,Correct
+ER,"He was also still taking his lisinopril daily. Yesterday the patient felt dizzy when he would get up and is feeling more weak so he came to the ER for evaluation. In the ER he was found to be pretty dry and given volume. His ACE inhibitor was held overnight and hydration has continued. In this sentence, ER means:","
+
+A: Emergency Room (ER)
+
+### D. The patient was found to have a blood pressure of 120/80 mmHg and was",emergency room,Correct
+ER,"3. Bilateral cataract extraction. ALLERGIES: 1. Doxycycline (rash-pruritus). 2. Intolerant to Aleve. MEDICATIONS: 1. Zestoretic (lisinopril, hydrochlorothiazide) _%#MMDD#%_.5 daily. 2. Multivitamin daily. 3. Advil p.r.n. 4. Glipizide ER 5 mg q.a.m. with sliding scale regular insulin coverage. 5. Citrucel one teaspoon daily. 6. Mylanta gel caps one daily. 7. Stool softener b.i.d. FAMILY HISTORY: Noncontributory. HABITS: Non-smoker without significant alcohol intake. In this sentence, ER means:","
+
+Answer: ER stands for Extended Release, which is a method of administering medications that are released gradually over a period of time. In this case",extended release,Correct
+ER,"12. Colace 100 mg p.o. b.i.d. 13. BuSpar 5 mg p.o. t.i.d. 14. Zyrtec 10 mg p.o. daily p.r.n. 15. Celexa 40 mg p.o. daily. 16. Diltiazem ER 120 mg p.o. daily. 17. Fosamax 70 mg p.o. q. week. 18. Vitamin C 1,000 mg p.o. daily. 19. Astelin nasal spray 1 spray bilateral naris b.i.d. p.r.n. In this sentence, ER means:","
+
+A. Extended release
+B. Erectile dysfunction
+C. Estrogen replacement
+D. Erythromycin
+
+Answer:",extended release,Correct
+ER,"3. Oxycodone 5 mg p.o. q. 6 hours p.r.n. 4. Sliding scale NovoLog insulin for diabetes type 2. 5. Tramadol 50-100 mg q. 6 hours p.r.n. for breakthrough pain. 6. Colace 100 mg p.o. b.i.d. 7. Depakote ER 250 mg t.i.d. for phantom pain. 8. Sulindac. ALLERGIES: Not obtained. SOCIAL HISTORY: The patient does not smoke, does not drink alcohol, does not use recreational drugs. In this sentence, ER means:","
+
+A. Extended release
+B. Emergency room
+C. Endocrine gland
+D. Emergency response
+
+SOLUTION: A. Extended",extended release,Correct
+ER,"3. Trazodone 50 mg p.o. each day at bedtime. 4. Tylenol 625 mg p.o. daily. 5. Clonidine patch 0.3 mg transdermal weekly. 6. Depakote ER 2000 mg p.o. each day at bedtime. 7. Protonix 40 mg p.o. daily. 8. Vitamin C 500 mg p.o. b.i.d. 9. Iron sulfate 325 mg p.o. b.i.d. 10. Neurontin 600 mg p.o. with dialysis. In this sentence, ER means:","
+
+Answer: Extended Release
+
+
+Question: Context: The patient is a 30-year-old female who presented to the emergency department with a",extended release,Correct
+ER,"DIET: He is to follow a bland diet for the next couple of days, to not eat any fatty foods. He does not require any follow up for this but he was informed that if he has significant increase or recurrence in this abdominal pain, then he should present back to FSH ER. ACTIVITY: No restrictions. He can return to work on Monday and a note was given to him to justify the time off. In this sentence, ER means:","
+
+1. Emergency Room
+2. Emergency Room
+3. Emergency Room
+4. Emergency Room
+
+The answer is: 1. Emergency",emergency room,Incorrect
+ER,"She had two tumors, one was grade III/III, and one was grade I/III, and she had 1 in 28 lymph nodes involved, _%#MMDD2003#%_. ER negative, PR slightly positive, HER-2/neu negative. The patient has had AC and Taxol. Now has some lung lesion. Whether it is secondary to metastatic breast or a new process, we are not sure, but she had pneumonia on _%#MMDD2005#%_, and we have not been able to get a biopsy of the lung lesion. In this sentence, ER means:","
+
+A. Estrogen Receptor
+B. Estrogen Receptor Status
+C. Estrogen Receptor Test
+D. Estrogen Re",estrogen receptor,Correct
+ER,"Carisoprodol 350 mg 3 x daily. Toprol XL 100 mg 3 x daily. Hyzaar 100/25 1 pill daily, aspirin 81 mg daily. Imdur ER 30 mg daily, Norvasc 10 mg daily. Ambien 5 mg at bedtime prn sleep. ALLERGIES: None. SURGERY: Coronary artery bypass surgery as noted. In this sentence, ER means:","
+
+A: ER stands for ""extended release"". In the context of the sentence, it refers to Imdur ER, which is a sustained",extended release,Correct
+ER,"He has dyspnea on exertion. He sleeps upright in a chair. He states he has been weighing himself and his weight has not changed at all, although according to the ER records, his weight is up 8 pounds. He denies having any ankle edema. He lives with his daughters who follow a low salt diet and give him excellent care with excellent compliance on his medications, although he states he has been doing poorly. In this sentence, ER means:","
+
+A: Emergency Room
+
+###
+
+#### **Answer:**
+
+ER means Emergency Room.",emergency room,Correct
+ER,"She denied any blood or mucus in the stool. Denies any blood in the emesis. The patient because of this was concerned. The patient took 4 Imodium before she came to the ER. The patient recently had completed a course of vancomycin p.o. 3 days ago for her recurrent C. difficile. Denied any fever, chills, and no sick contact. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+Explanation: The relevant sentence in the passage is: She denied any blood or mucus in the stool. Den",emergency room,Correct
+ER,"She describes as feeling like a small child was sitting on her chest. They realized later that her nitroglycerine was expired. She came in to the ER and her pressure resolved with nitroglycerine and morphine, however, after arrival in the ICU she did report return of a slight pressure. In this sentence, ER means:","
+
+* Emergency room
+
+The patient was brought to the emergency room (ER) and her blood pressure resolved with nitroglycerine and morphine.",emergency room,Correct
+ER,"2. Hydrochlorothiazide 12.5 mg daily. 3. Prinivil 20 mg daily. 4. Zegerid one tablet b.i.d. 5. Topamax 75 mg b.i.d. 6. Verapamil ER 240 mg daily. 7. Methadone 5 mg q. 8 hours. This is a dose increase from the q. 12 hours previously, as he had been reporting substantial pain. In this sentence, ER means:","
+
+A. Extended release
+B. Enema
+C. Enzyme
+D. Electrolyte
+
+Answer: A. Extended release",extended release,Correct
+ER,"Chest x-ray was unremarkable. Laboratory studies showed the patient to appear a little bit dry but otherwise unremarkable. See below for details. The wife informed the ER staff that she felt that she was not able to care for the patient at home in his current state, and the decision was made to admit the patient for further management. In this sentence, ER means:"," Emergency Room.
+
+The patient was admitted to the hospital for further management. The patient was diagnosed with a severe case of pneumonia. The patient was",emergency room,Correct
+ER,"3. Klonopin 1 mg p.o. q. h.s. 4. Cymbalta 120 mg p.o. q. h.s. 5. Trazodone 600 mg p.o. q. h.s. 6. Aspirin 81 mg daily. 7. Prevacid 30 mg p.o. daily. 8. Depakote ER 500 mg p.o. q. h.s. 9. _______ 100 mg p.o. q. h.s. 10. Neurontin 300 mg p.o. t.i.d. 11. Levaquin 500 mg p.o. daily for 5 days. 12. Metformin 1000 mg p.o. b.i.d. In this sentence, ER means:","
+
+A. Extended release
+B. Erectile dysfunction
+C. Estrogen replacement
+D. Emergency room
+
+Answer: A.",extended release,Correct
+ER,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 51-year-old woman who was in her usual state of health. She had some had company last night and the ER reports that she had 4 alcoholic drinks last night. The patient went to bed, was feeling fine. In the middle of the night she was up walking down the stairs in the dark when she tripped over her cat and fell. In this sentence, ER means:", Emergency Room. The patient fell and hit her head on the floor. She did not lose consciousness. She did not have any neck pain or back pain,emergency room,Correct
+ER,"6. Seroquel 600 mg p.o. q.h.s. 7. Clozaril 250 mg p.o. q.a.m. 8. Clozaril 200 mg p.o. at 1:00 and 8:00 p.m. 9. Potassium chloride 20 mg p.o. b.i.d. 10. Depakote ER 1500 mg p.o. q.a.m. ALLERGIES: No known drug allergies. SOCIAL HISTORY: The patient denies any tobacco, alcohol or drug use. In this sentence, ER means:","
+
+1. Extended Release 2. Emergency Room 3. Enema 4. Emergency Room
+
+The answer is 2. Extended Release.
+
+",extended release,Correct
+ER,"We will consider a surgical consult. For now, we will consider reversing his INR partially. We will certainly hold his Coumadin at this time. He did receive Rocephin in the ER and stress dose steroids. At this time, he does have a low-grade temperature and a mild leukocytosis. His leukocytosis could simply be stress related, but he does have a mild temperature and was having temperatures last night. In this sentence, ER means:","
+
+Answer: Emergency Room (ER)
+
+
+Question: Context: 'Well, I think we should at least consider the possibility,' Alana",emergency room,Correct
+ER,"Two hours from departure from the clinic he unfortunately received 3 shocks from his device. The patient called 911 and was transported to Ridges Emergency Room. We did contact the ER physician and also Dr. _%#NAME#%_, who was covering our Ridges Service at this time. The plan is to transfer Mr. _%#NAME#%_ to Fairview Southdale Hospital where he can continue with evaluation with Dr. _%#NAME#%_, his electrophysiologist. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: The patient was seen by Dr. _%#NAME#%_, who ordered a Holter monitor",emergency room,Correct
+ER,"2. Tums on a p.r.n. basis. 3. Lamictal 100 mg each day at bedtime. 4. Ativan 1 mg twice a day p.r.n. and 2 mg each day at bedtime. 5. Depakote ER 1000 mg each day at bedtime. 6. Seroquel 100 mg each day at bedtime. 7. Peri-Colace 100 mg every morning and 50 mg each day at bedtime. In this sentence, ER means:","
+
+Answer: Extended Release
+
+
+Question: Context: The following is a list of the 15 most-cited journals in science, based on",extended release,Correct
+ER,"She came to the emergency room after seeing her psychiatrist, Dr. _%#NAME#%_ _%#NAME#%_ at the CUHCC Clinic as she was complaining of abdominal pain and somnolence. The patient was examined by the ER staff as well as the medicine resident and was found to be reluctant to answer questions. She, however, clearly stated that she did not overdose on any of her opioid medications. In this sentence, ER means:"," Emergency Room, CUHCC Clinic means: Community Unit Hospital and Health Care Center Clinic, and _%#NAME#%_ _%#NAME",emergency room,Correct
+ER,"The pain was worse with urinating. No radiation. He felt nauseated from the pain. The patient was seen and evaluated in the ER and abdominal CT showed a calculus in the right ureter. He was discharged to home with oral narcotics. This controlled the pain for four days, but after he ran out of the medicine he developed severe pain again. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Problem: Background: The patient is a 30-year-old female who presented to the emergency department with abdominal",emergency room,Correct
+ER,"Her affect varied from stable to agitated and irritable. Her insight and judgment were impaired and her mood stable to irritable. DISCHARGE MEDICATIONS: 1. Seroquel 200 mg daily bedtime. 2. Depakote ER 1500 mg daily bedtime. 3. Celebrex 200 mg twice daily. 4. Lidoderm patch 5%, on 12 hours and off 12 hours. 5. Abilify 45 mg at bedtime. 6. Trazodone 50 mg at bedtime with a repeat x2 if needed to aide sleep. In this sentence, ER means:","
+
+A: ER stands for Extended Release. In the context of medication, it refers to a type of medication that is designed to release a steady",extended release,Correct
+ER,"White count 4.9, hemoglobin 13.5, platelet count 228, normal differential, INR 1.074. PLAN: The patient had received Lovenox 110 mg subcu x 1 in the ER. We will continue Lovenox, 1 mg/kg subcu b.i.d. At the same time, the patient will be getting Coumadin, 5 mg p.o. q. day. In this sentence, ER means:","
+
+* Emergency Room
+* Emergency Room
+* Lovenox 110 mg subcu x 1 in the ER
+* Lovenox, 1",emergency room,Correct
+ER,"She describes a history of arthritis, although both her hips do move around quite well on examination at the bedside today. In the ER, she was stable and the fracture is moderately displaced. From the record, she has had extensive x-ray studies here before, but does not appear to have too many admissions. In this sentence, ER means:","
+
+* Emergency room
+* Emergency room
+* Emergency room
+* Emergency room (the place where patients are brought when they are sick or injured",emergency room,Correct
+ER,"MEDICATIONS: These are documented in her electronic medical record and I have reviewed them. She is on prednisone 5 mg daily, prograf 1 mg b.i.d., and CellCept 1500 mg b.i.d. She is also on voriconazole 200 mg b.i.d., Effexor ER 225 mg daily, and also takes Fosamax on a weekly basis and took her last dose yesterday in the morning. SOCIAL HISTORY: The patient lives in _%#CITY#%_ _%#CITY#%_ in _%#CITY#%_. In this sentence, ER means:", Emergency Room. The patient is married and has two children. She is a homemaker. She is a non-smoker and does not drink alcohol,extended release,Incorrect
+ER,"She is known to our service from an admission a week ago. She had a C-section in _%#MM#%_ of this year. On _%#MMDD#%_ she was evaluated in the ER for right upper quadrant pain. She was found to have elevated liver function tests and gallstones by ultrasound. She was admitted for further evaluation. Her gallbladder wall was perhaps somewhat thickened. In this sentence, ER means:"," Emergency Room, C-section is a surgical procedure to deliver a baby through the mother's abdomen, and gallstones are small, hard deposits that can",emergency room,Correct
+ER,"Estimated EF 55%. HISTORY OF PRESENT ILLNESS: This is a 52-year-old male with a history of cocaine abuse and atrial fibrillation who presented to the _%#CITY#%_ ER from his inpatient chemical dependency program with chest pain and palpitations. The patient was noted in the ER to be in atrial fibrillation and therefore admitted to the cardiology service for further evaluation and treatment. On arrival to the floor, he was in atrial fibrillation with a ventricular rate of 150 and blood pressure 100/72. In this sentence, ER means:"," Emergency Room.
+
+### D.
+
+#### ANS:
+
+D. The patient was in atrial fibrillation with a ventricular rate of 150",emergency room,Correct
+ER,"She had a chest wall recurrence _%#MMDD2003#%_, grade 3 of 3. Her original tumor was 2 of 3. She had high grade DCIS also initially. She had two of 12 lymph nodes positive, ER positive, PR negative and HER-2/neu negative. REVIEW OF SYSTEMS: GENERAL: She had hot flashes, but sweating varies. In this sentence, ER means:"," Estrogen receptor. PR means: Progesterone receptor. HER-2/neu means: Human epidermal growth factor receptor 2.
+
+**Answer",estrogen receptor,Correct
+ER,"The patient at that time was confused with a postictal confusion, and he was not oriented to place and time. His speech was soft. The patient did receive some Ativan 1 mg in the ER at 0030 and also fosphenytoin for 1400 mg IV piggyback infusion at 0045. The patient did not have any further seizure activity. He was admitted to Med/Surg as he was stable. In this sentence, ER means:","
+
+* Emergency Room
+
+Ativan is a medication used to treat anxiety and seizures. The patient received 1 mg of Ativan in the ER",emergency room,Correct
+ER,"4. History of peptic ulcer. 5. Chronic migraine headaches. MEDICATIONS are supposed to be: 1. Depakote ER 2000 mg at h.s. 2. Geodon 80 mg at h.s. 3. Seroquel 150 mg at h.s. He has not taken his psychiatric medications for 2 weeks. In this sentence, ER means:"," A. Extended release B. Erectile dysfunction C. Early release D. Emergency room
+
+SOLUTION: A. Extended release
+
+PR",extended release,Correct
+ER,"This was obtained because she seemed quite confused and was not making much sense initially. However, after 2 hours of ER time she seemed to ""sober up"" and was much more lucid and answered questions appropriately. She is complaining of left hip pain and x-rays did confirm a left femoral neck fracture. In this sentence, ER means:","
+
+* Emergency Room
+
+A: In this context, ER means Emergency Room.",emergency room,Correct
+ER,"2. Status post ectopic pregnancy surgery. MEDICATIONS: 1. Lasix 40 p.o. q.d. 2. Lipitor 10 p.o. q.d. 3. Verapamil ER 120 mg p.o. q.d. 4. Metoprolol 50 p.o. b.i.d. 5. Prevacid 30 mg p.o. q.d. FAMILY HISTORY: The patient has a mother with questionable ovarian cancer. In this sentence, ER means:","
+
+A. Estrogen Receptor
+B. Extended Release
+C. Erythromycin
+D. Ethanol
+
+Solution:
+",extended release,Correct
+ER,"PAST SURGICAL HISTORY: Tonsillectomy. ALLERGIES: Penicillin. CURRENT MEDICATIONS: 1. Clozaril 50 mg q.h.s. with an order for Haldol if refused. 2. Naltrexone 50 mg b.i.d. 3. Colace 100 mg b.i.d. 4. Effexor XR 300 mg q. daily. 5. Depakote ER 1000 mg q.h.s. FAMILY HISTORY: No known serious illness. HABITS: She is a non-smoker. She denies alcohol or other drug use. In this sentence, ER means:","
+
+Answer: ER stands for Extended Release, which is a method of delivering medication in a controlled manner to ensure the medication is released at a steady",extended release,Correct
+ER,"2. A dermatology biopsy. 3. CT of the abdomen as well. HISTORY OF PRESENT ILLNESS: This is a 39-year-old female with advanced AIDS with a CD4 absolute cell count of less than 10 and she is usually at zero who presented to our ER for left-sided flank pain x approximately 1 week and persistent nausea and vomiting x 1 month despite an extensive workup. The patient was recently discharged from Unity for a 3-day hospitalization for the nausea and vomiting. In this sentence, ER means:"," Emergency Room.
+
+SOLUTION: Based on the patient's symptoms, laboratory results, and imaging findings, the most likely diagnosis is: a.",emergency room,Correct
+ER,"15. Wellbutrin 150 mg q. a.m. 16. Effexor XR 75 mg q. a.m. Change today in Depakote ER to 500 mg 2 at hs with Lithium 750 mg at h.s. FAMILY HISTORY: Father status post MI. HABITS: Nonsmoker. Denies alcohol or other drug use. SOCIAL HISTORY: Single. In this sentence, ER means:","
+
+A: ER stands for Emergency Room. In this sentence, it refers to the fact that the patient's Depakote ER (a type",extended release,Incorrect
+ER,"5. Senna one to two caps twice daily, 6. Ferrous sulfate 325 mg twice daily, 7. Apresoline 100 mg 3 times a day, 8. Imdur 30 mg p.o. daily. 9. Albuterol inhaler q.4h. p.r.n. shortness of breath, 10. Diltiazem ER 300 mg p.o. daily, 11. multivitamins once a day 12. Pulmicort inhaler 0.25 mg twice a day. 13. The patient is also on insulin. SOCIAL HISTORY: The patient recently was sent home from Masonic home as mentioned above. In this sentence, ER means:"," Emergency Room.
+
+### D. MEDICATION ADHERENCE
+
+#### 1. How often is the patient taking their medications as prescribed?
+",extended release,Incorrect
+ER,"He had associated reactive airway disease and fever. He was discharged with a short course of steroids, p.r.n. Albuterol inhaler and a course of Levaquin. Prior to that, he had noted some intermittent abdominal pain and skin rash. This was not evaluated during his ER course. His pneumonia symptoms have improved. He, however, continued to have cough intermittent of purulent sputum. That is now resolved today, though he was noted to have this over the last few days. In this sentence, ER means:","
+
+Answer: Emergency Room
+
+
+Question: Context: 'I'm sorry,' the girl said, 'I didn't mean to.' 'You",emergency room,Correct
+ER,"HISTORY OF PRESENT ILLNESS: _%#NAME#%_ _%#NAME#%_ is a 46-year-old woman who is in today for followup of her right infiltrating ductal carcinoma, diagnosed _%#MMDD2001#%_. She had bilateral mastectomies. Her cancer was grade 2 of 3, with 0 of 2 lymph nodes, ER positive at 78.2%, PR positive at 64.2%. REVIEW OF SYSTEMS: GENERAL: She has had a urinary tract infection, and has a low-grade fever. In this sentence, ER means:"," _%#ER%_, and PR means: _%#PR%_.  
+
+ER: _%#ER#%_  
+",estrogen receptor,Incorrect
+ER,"Since then, the patient has not re-experienced this pain. PAST MEDICAL HISTORY: 1. Schizophrenia. 2. Diabetes type 2. ADMISSION MEDICATIONS: 1. Glipizide ER 10 mg p.o. daily. 2. Actos 15 mg p.o. daily, which will be held for blood sugar levels lower than 90. 3. Seroquel. 4. Bupropion. 5. Geodon. ALLERGIES: No known allergies. In this sentence, ER means:","
+
+Answer: Extended Release
+
+
+Question: Background: The patient is a 30-year-old female who presented to the emergency department with a",extended release,Correct
+ER,"She has occasional left-sided abdominal pain as well. She had a tendency previously to diarrhea, which has diminished with reduced p.o. intake. No melena or hematochezia. She was noted to have guaiac-positive stool on digital exam by ER physician. No prior history of peptic ulcer disease. She indicates she underwent a colonoscopy approximately two years ago, which was unremarkable. In this sentence, ER means:"," Emergency Room.
+
+Answer: The patient is a 45-year-old female with a history of chronic constipation, who presented to the emergency",emergency room,Correct
+ER,"Also electrolyte panel was unremarkable. HOSPITAL COURSE: 1. Asthma exacerbation. _%#NAME#%_ was in acute respiratory distress when she went to the ER and her peak flow was 170 and increased to 275 after 2 doses of albuterol nebulizer q.1h. Eventually, her asthma exacerbation in the ER got much better after Solu-Medrol 125 mg IV, prednisone 40 mg p.o., and 4 doses of dual nebulizer. When she was admitted on the floor, her physical examination was pretty much unremarkable except for very rare wheezes, but she was absolutely comfortable and in no acute distress any longer. In this sentence, ER means:", Emergency Room. 2. Hypokalemia. _%#NAME#%_ had a potassium level of 3.1 mEq/L on,emergency room,Correct
+ER,"She had relief for approximately 1 year and then over the next 5-6 years, up until _%#MM#%_, she has had chronic low-grade back pain with occasional exacerbations requiring narcotics and ER visits. In _%#MM#%_ she fell off an office chair at home and landed on a metal part of the chair on her low back. In this sentence, ER means:"," Emergency Room, and the fall led to a herniated disc at L5-S1. She underwent a microdiscectomy at that level",emergency room,Correct
+ER,"As you know, she presented back in _%#MM2004#%_ with a right breast mass. It was a large 9 cm centrally located lesion. It was ER positive and PR negative, also by FISH analysis it was HER-2 negative. PET scan revealed that she had metastatic disease to bone, as well as periaortic and superior mediastinal lymphadenopathy. In this sentence, ER means:","
+
+A: Estrogen Receptor
+
+SOLUTION: The correct answer is A: Estrogen Receptor.",estrogen receptor,Correct
+ER,"REQUESTING PHYSICIAN: Dr. _%#NAME#%_. HISTORY OF PRESENT ILLNESS: This is a 50-year-old female who presents to the ER at _%#CITY#%_ on _%#MMDD2006#%_ because she ""wanted to get clean."" We were requested to see this patient by Dr. _%#NAME#%_ as an Internal Medicine consult. The patient states that she wanted to go through detox to try and get off of heroin. In this sentence, ER means:"," Emergency Room.
+
+MEDICAL HISTORY: The patient has a history of heroin addiction and has been using for approximately 10 years. She has",emergency room,Correct
+ER,"CARDIOVASCULAR: Reveals a regular rhythm and a regular rate with normal S1 and S2 with no distinct audible S3 or S4. ABDOMEN: Reveals active bowel sounds. He is nontender. There is no distinct palpable liver or spleen. RECTAL: Per ER physician is negative for blood, but notable small hemorrhoid. EXTREMITIES: Reveal no obvious edema, cyanosis nor clubbing. NEUROLOGIC: Nonfocal. In this sentence, ER means:","
+
+A: Emergency Room. In the context of the sentence, the ER physician is examining the patient's abdomen.",emergency room,Correct
+ER,"This morning her pain significantly increased in severity and she had associated chills prompting her to present to Fairview Ridges ER for further evaluation. She is not aware of any prior UTIs. She denies any hematuria. No prior history of renal stones. No family history of renal stones. In this sentence, ER means:","
+
+* Emergency Room
+* Emergency Room Department
+* Emergency Room Unit
+* Emergency Room Services
+
+The patient is a 35--year",emergency room,Correct
+ER,"The patient underwent a lumpectomy on _%#MMDD2005#%_. Primary tumor was 2.5 cm with evidence of focal DCIS. Her tumor was ER and PR negative and by FISH analysis was also HER-2 negative. A bone scan was normal. Beginning on _%#MMDD2005#%_, the patient was started on combination chemotherapy in adjuvant setting and she received regimen which compromised of 5FU, epirubicin, and Cytoxan. In this sentence, ER means:","
+
+* Estrogen receptor
+
+The answer is: Estrogen receptor.",estrogen receptor,Correct

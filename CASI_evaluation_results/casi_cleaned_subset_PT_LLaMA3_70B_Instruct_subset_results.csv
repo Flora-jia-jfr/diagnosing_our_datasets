@@ -1,0 +1,251 @@
+sf,input_text,generated_output,ground_truth,judgement
+PT,"She also has a dermatitic rash on bilateral elbows. Neurologic: Intact, with nonfocal signs. LABS: CBC has a white count of 4.1, hemoglobin of 13.1, with a normal differential. INR is 0.95, PT is 29, chem 7 is within normal limits, with a BUN of 14, a creatinine of 0.6, and a sodium of 144. Her type and screen is O positive. She is guaiac positive in the ER. In this sentence, PT means:"," A) Prothrombin time
+B) Prothrombin test
+C) Prothrombin time test
+D) Prothrom",prothrombin time,Correct
+PT,"Dr. _%#NAME#%_ was the staff that attended this delivery. Patient also had a complete blood work up for etiology for a second trimester loss. This included a UTOX, CBC with platelets, PT, and PTT, Kleihauer-Betke, serum glucose, hemoglobin A1c, TORCH titer, FANA, lupus anticoagulant, and anticardiolipin antibodies, a CMV titer as well as Parvovirus, and type and screen performed. In this sentence, PT means:", 1. Prothrombin time 2. Prothrombin test 3. Prothrombin time test 4. Proth,prothrombin time,Correct
+PT,"At this time, I am unable to make the recommendation that he be transferred to an acute rehab hospital to address these problems of ambulation and decreased lower extremity strength. We will continue to follow his progress in the hospital. Please continue with PT and OT as currently ordered. Please call with any questions. Thank you for this consultation. Time for consultation was 1 hour with 35% in patient examination and 65% in chart review and case management. In this sentence, PT means:"," A) Physical Therapy B) Physical Trainer C) Physical Treatment D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Gallbladder was judged to be normal. There was a small dilated aorta measured at 2.7 cm, none of these were felt to be related to the patient's pain. Patient was admitted for conservative treatment, including PT, OT, he was given one dose of Toradol. Patient progressed slowly. Chronic pain management team consult was obtained and the patient's medications were adjusted. In this sentence, PT means:"," A) Physical therapy B) Physical treatment C) Physical training D) Physical test
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"At L1, there is a lesion that is consistent with an atypical hemangioma in the vertebral body. L3-5, L4-5, L5-S1 showed disk dehydration, L4-5 herniation, L5-S1 herniation with caudal extension, all unchanged from previous. PT evaluated and treated the patient while in the hospital. Orthopedic spine surgery evaluated the patient and recommended an epidural steroid injection at L5-S1. In this sentence, PT means:"," A) Physical Therapy B) Physical Therapist C) Physical Treatment D) Physical Technician
+## Step 1: Analyze the context of the sentence",physical therapy,Correct
+PT,"DISCHARGE MEDICATIONS: 1. Coumadin 3 mg p.o. q.d. A prescription was given for three days; however, he needs to go to Dr. _%#NAME#%_'s office in two days to have his PT and INR checked, and any modification of the Coumadin disease will be deferred to Dr. _%#NAME#%_'s discretion. 2. Altace 2.5 mg p.o. q.d. 3. Artificial Tears OU q.2-4h. p.r.n. In this sentence, PT means:"," A) Prothrombin time B) Physical therapy C) Prothrombin test D) Physical treatment
+## Step 1: Understand the",prothrombin time,Correct
+PT,"When she is able we will try to transition her to oral did Dilaudid, perhaps ibuprofen and Zofran and Compazine orally as well. We will try Lidoderm in the morning. We will request PT and OT to evaluate and see the patient. Also, will talk with my partner about discussing the CT findings with radiology to see if vertebroplasty may be appropriate. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Trainer D) Physical Technician
+## Step 1: Identify the context of the sentence
+The",physical therapy,Correct
+PT,"Heart: Normal rate and rhythm, no murmur, no gallop. Lungs: Clear to auscultation and percussion on both sides. Abdomen: Soft, nontender, nondistended, normal bowel sounds, no organomegaly. Extremities: No edema, no pain, palpable PT and DP pulses. Neurology: The patient is awake, alert and oriented x 3. She had some problems with serial 7's and backwards spelling. In this sentence, PT means:"," a) Posterior Tibial b) Pedal Tones c) Popliteal Tendon d) Pulse and Temperature
+## Step 1:",posterior tibial,Correct
+PT,"ASSESSMENT: Status post numerous medical problems and recent spinal stenosis with laminectomies C3 to 5 with decreased ADL, increased pain. PT and OT evaluation, and treatment. Estimated length of stay, 2 weeks. PROGNOSIS: Good. Medicine to follow for medical issues. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"Blood cultures pending. Basic metabolic with sodium 144, potassium 4.3, chloride 103, bicarb 33, BUN 30, creatinine 1.23, glucose 166, calcium 8.9. CBC with white count 15.2, hemoglobin 13.2, platelets 310. INR 1, PT 34, BNP elevated at 294, troponin elevated at 1.31, myoglobin normal at 51. EKG demonstrates sinus rhythm at 77 with normal axis and intervals and no change from previous. In this sentence, PT means:"," Prothrombin Time
+The best answer is Prothrombin Time.",prothrombin time,Correct
+PT,"7. Hyperglycemia. She does not carry a diagnosis of diabetes, but blood sugar was 150. We will check some blood sugars and follow as needed. 8. Deconditioning. Will be evaluated by PT and OT. CODE STATUS: Reported as full. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"They felt given the level of osteoporosis that she has if they pinned it, the bone might in fact just crumble rather than heal. Therefore, they have put her in a leg splint and recommended PT. Her first day or so in the hospital she did have significant increase in muscle spasms, but those seemed to resolve down to baseline after about 48 hours. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Treatment
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Given the degree of the pain and the fact that it is making it hard for her to live alone, I do agree that she needs to come in and because she has no neurologic symptoms I do not think she meets criteria for inpatient admission and therefore she will be on observation status. I will have PT and OT evaluate and treat her and have social work involved. For her pain, I will use Tylenol and Aleve sparingly and oxycodone for severe break through pain. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Incorrect
+PT,"Chest x-ray - reveals a right lower lobe pneumonia, questionable cardiomegaly. Electrolytes were within normal limits. BNP 73, myoglobin normal, troponin was normal. White count 10.7 with hemoglobin 14.0. Normal PT and PTT. We will admit the patient to ICU on a nitro drip as chest pressure has been relieved. In this sentence, PT means:"," A) Prothrombin time
+B) Prothrombin time
+C) Prothrombin time
+D) Prothrombin",prothrombin time,Correct
+PT,"All suggested further cares. The patient does not want to go to a nursing home. She does have PCAs at home. We will continue with their help as well as home PT, OT and Speech Path referrals. 7. Hepatitis C. The patient's LFTs were elevated chronically. She did have a slight rise in her total bilirubin, likely related to the acute alcoholic episode. In this sentence, PT means:"," a) Physical Therapy b) Physical Treatment c) Physical Training d) Physical Test
+## Step 1: Analyze the context of the sentence
+",physical therapy,Correct
+PT,"He is using his crutches to increase his distance. Will go outside to work on uneven surfaces today. As noted, has difficulties with stairs, fatigues after 4 stairs. Probable discharge _%#DDMM2006#%_. May suggest one home visit by PT after discharge. Discussed his need for home IV therapies today. The patient will go to the Learning Center to make sure he understands the IV therapies. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Incorrect
+PT,"EXTREMITIES: Her left leg is wrapped. Her right leg has a large deformity on the lateral shin from her prior surgeries. There is no edema. Her radial pulse on the left was Dopplerable. DP and PT pulses on the right were Dopplerable but not palpable. EKG shows a sinus rhythm with T-wave flattening in aVL. In this sentence, PT means:"," a) Posterior Tibial b) Popliteal Truncal c) Pulmonary Tricuspid d) Posterior Tibial pulse
+The",posterior tibial,Incorrect
+PT,"3. Carotid ultrasound study which showed less than 50% stenosis bilaterally. 4. Heparin drip with initiation of Coumadin. 5. ICU admission with telemetry monitoring. 6. PT and OT consultations. 7. Speech and swallow evaluation. The patient was placed on a dysphagia type II diet. REASON FOR ADMISSION: Please see dictated history and physical. In this sentence, PT means:", 1. Physical therapy 2. Prothrombin time 3. Pulmonary therapy 4. Physical treatment Answer: 1. Physical,physical therapy,Correct
+PT,"There was a small hematoma at the right groin of less than 1 cm, and no bruit was appreciated. His distal pulses of both the right TP and PT site were +4/4. The laboratories showed a white count of 7900, hematocrit 42.6, platelet count of 253,000. His potassium was 3.9. BUN and creatinine were 10 and 0.8, respectively, and his troponin-I was slightly elevated at 0.47. His electrocardiogram was completely normal. In this sentence, PT means:"," a) Posterior tibial b) Popliteal artery c) Peroneal artery d) Posterior tibial artery
+The best",posterior tibial,Correct
+PT,"Follow-up chest x-ray showed no pneumothorax. There was still some residual left-sided pleural effusion, which was small in size on the chest x-ray. This was stable on follow-up films. Mr. _%#NAME#%_ was able to ambulate with the assistance of PT. He was able to tolerate a soft diet without any difficulty. He was able to void independently. Mr. _%#NAME#%_ had adequate pain control without the use of any oral pain medications by request. In this sentence, PT means:"," A) Physical Therapy B) Physical Therapist C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"LUNGS: Clear to auscultation. ABDOMEN: Soft. No hepatosplenomegaly, normal bowel sounds. EXTREMITIES: No pedal edema in bilateral lower extremities, decreased pulses, +1 in bilateral lower extremities DP and PT. NEUROLOGIC: The patient has decreased mental status and is confused, however, he has no focal symptoms moving his 4 extremities. He has no facial asymmetry on skin exam. No rash or ulcer. In this sentence, PT means:"," A) Posterior tibial
+B) Popliteal
+C) Pulmonary thrombosis
+D) Pulse therapy
+E) Ped",posterior tibial,Correct
+PT,"LUNGS: Clear. HEART: Sinus rhythm; no murmur. ABDOMEN: Midline scar; no masses or tenderness. Bowel sounds are active. EXTREMITIES: No peripheral edema. Cannot feel DP or PT pulses. NEUROLOGIC: No obvious focal signs. RECTAL not done; the patient has been incontinent of dark brown stool. LABORATORY DATA: Hematocrit 55 percent. Hemoglobin 18.9 grams on _%#DDMM2003#%_. In this sentence, PT means:"," 1. Physical Therapy 2. Posterior Tibial 3. Pulmonary Therapy 4. Pulmonary Treatment
+## Step 1:",posterior tibial,Correct
+PT,"Mr. _%#NAME#%_'s sutures were still in place. There was no drainage or bleeding noted on the dressing. Mr. _%#NAME#%_ was neurovascularly intact distal to the site of his operation with 2+ PT pulse and 5/5 strength, and plantar and dorsiflexion on the left foot. ASSESSMENT AND PLAN: Mr. _%#NAME#%_ is 2 weeks out from his revision of left patellar open reduction and internal fixation. In this sentence, PT means:"," A) Pulse
+B) Posterior tibial
+C) Pedal tone
+D) Pulse tone
+The best answer is B.",posterior tibial,Correct
+PT,"HOSPITAL COURSE: The patient was admitted for thrombolysis. On hospital day 1, the patient did admit to feeling better. Upon admission the patient's DP and PT were nonpalpable but the PT was dopplerable. Post thrombolysis the patient's DP and PT on the right foot was dopplerable and the right foot was warm. In this sentence, PT means:"," 
+## Step 1: Understand the context of the sentence
+The sentence is describing a patient's hospital course, specifically focusing on the treatment and outcomes",posterior tibial,Incorrect
+PT,"Femoral, DP and PT pulses are normal. Stool guaiacs in the emergency room were checked and were negative. Gastrostomy tube was negative for blood. EXTREMITIES: Warm, pink and dry; no edema. Patellar reflexes 2+. DP and PT pulses reduced. ORTHOPEDICS: Normal. SKIN: Without lesions. ASSESSMENT: 1. Anemia, probably chronic. 2. High INR due to stopping his vitamins. In this sentence, PT means:"," a) Pulse and Temperature b) Posterior Tibial c) Popliteal and Tibial d) Pulse and Tension
+## Step 1",posterior tibial,Correct
+PT,"Transfer form filled out. No discharge instructions. CONDITION ON DISCHARGE: Patient stable. ACTIVITY: As tolerated. PT, OT to evaluate and treat. MEDICATIONS: 1. Continue Lasix 20 mg one tablet twice a day. In this sentence, PT means:"," a) Physical Therapy b) Physical Treatment c) Physical Training d) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"REHABILITATION COURSE: In short, _%#NAME#%_ _%#NAME#%_ came to us on _%#DDMM2007#%_ for rehabilitation as he was quite deconditioned and weak after his extensive hospitalization, which I previously stated. He quickly met the goals of PT and OT. His cognition has continued to improve and they believe he is at baseline with a CPT of 5.5. He has been medically stable. In this sentence, PT means:"," a) Physical Therapy b) Physical Training c) Physical Treatment d) Physiotherapy
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"Gait is stable without assist. Coordination is good in both lower extremities on toe tap and the left upper extremity rapid alternating fingers. ASSESSMENT: As above. PLAN: PT, OT, Speech treatment for strength, coordination, ADLs, endurance, equipment needs, cognition, safety, communication skills. ESTIMATED LENGTH OF STAY: 2 weeks. PROGNOSIS: Good. Will follow and set up team conference as soon as possible. In this sentence, PT means:"," A) Physical Therapy B) Physical Trainer C) Physical Treatment D) Physical Therapist
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"A CAT scan was performed. A renal cyst was identified but there is no other abnormal lesions in the abdomen. Other lab tests were ordered including comprehensive metabolic panel, CBC with diff, PT, INR, amylase, lipase, C-reactive protein. Iron, TIBC, ferritin, alpha 1 antitrypsin, serum alpha 1 antitrypsin phenotype ceruloplasmin, antimitochondrial antibody, immunoglobulins, smooth muscle antibody, antinuclear antibodies and celiac sprue panel. In this sentence, PT means:", A) Prothrombin time B) Prothrombin time and partial thromboplastin time C) Prothrombin time and international,prothrombin time,Correct
+PT,"The patient will be transferred to Fairview Southdale Hospital under the care of Quello Clinic who is his primary care physician. We will continue to follow him there. I will keep him n.p.o. for consideration of pacemaker later today. PT, INR and PTT will be sent. 2. Coronary artery disease. Remote history of coronary artery disease and is having no chest pain. In this sentence, PT means:", A) Physical therapy B) Prothrombin time C) Prothrombin time and partial thromboplastin time D) Partial thromb,prothrombin time,Correct
+PT,"She also required inpatient rehab 5 years ago after a brain tumor resection. PT, OT, and Speech Therapy have been consulted. PAST MEDICAL HISTORY: 1. History of multiple cardiovascular accidents with residual left facial droop. In this sentence, PT means:", A) Physical Therapist. B) Physical Therapy. C) Physical Therapist. D) Physical Therapy. The best answer is B. 2,physical therapy,Correct
+PT,"21. Glucerna one can p.o. t.i.d. DISPOSITION: 1. Follow up with TCU MD upon transfer to rehabilitation. 2. Hold Coumadin today, _%#DDMM2004#%_ and _%#DDMM2004#%_. Recheck PT INR on Sunday, call results to TCU MD for Coumadin dosing. 3. Follow up with ID per Dr. _%#NAME#%_'s recommendations. In this sentence, PT means:"," A) Physical therapy B) Prothrombin time C) Proton therapy D) Pulmonary therapy
+## Step 1: Analyze the",prothrombin time,Correct
+PT,"Will get his home medications and continue those. Will ask neurology to review his antiepileptic regimen and have spoken with Dr. _%#NAME#%_. We will have OT and PT evaluate the patient. Suspect that he may need a TCU versus home with additional services. LABORATORY DATA: That was performed here includes the following laboratory tests. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Test
+## Step 1: Identify the context of the sentence
+The",physical therapy,Correct
+PT,"15. Tylox 1 to 2 tablets q.4-6h. as needed orally for pain. 16. Coumadin 1 mg q.o.d. to start on _%#MM#%_ _%#DD#%_, 2002 and the dosage needs to be adjusted based on INR and PT values. 17. Prednisone 25 mg q.d. until _%#MM#%_ _%#DD#%_, 2002; then reduce to 15 mg q.d. from _%#MM#%_ _%#DD#%_, 2002 to _%#MM#%_ _%#DD#%_, 2002; then further reduced to 10 mg q.d. from _%#MM#%_ _%#DD#%_, 2002 to _%#MM#%_ _%#DD#%_, 2002; then maintain at 5 mg q.d. after that. In this sentence, PT means:"," A) Physical Therapy B) Prothrombin Time C) Physical Treatment D) Pulmonary Therapy
+## Step 1: Understand the context of",prothrombin time,Correct
+PT,"The transplant team was also comfortable with stopping the subcu heparin prior to discharge. Otherwise, this patient has met the goals of PT and OT. His goal now is to be home with his wife who is dying. He has a family member picking him up today. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"BREASTS, PELVIC, RECTAL: Not done. EXTREMITIES: There is some slight calf tenderness bilaterally. I do not see any pitting edema. There is a strong right DP pulse and a 2+ left PT pulse. Skin is intact. No rashes. LABORATORY DATA: Hemoglobin and white count are normal. In this sentence, PT means:"," a) Pulse b) Pulse test c) Posterior tibial d) Pulse therapy
+## Step 1: Analyze the context of the",posterior tibial,Correct
+PT,"ABDOMEN: Liver 10 cm height by percussion. Scaphoid. No LKKS, mass or tenderness. Normal bowel sounds. No bruit. LEGS: Excellent nutrition. No pretibial edema. DP, PT, popliteal and femoral pulses 4/4+. RECTOPELVIC: Deferred. IMPRESSIONS: 1. Severe acute onset of headache, left greater than right, occipital, neck up to crown, onset _%#DDMM2003#%_. In this sentence, PT means:"," A) Pulse and temperature B) Posterior tibial C) Popliteal D) Pulse and tension
+The best answer is B.",posterior tibial,Correct
+PT,"No guarding, rigidity or organomegaly. Soft. GENITAL/RECTAL: Pelvic and rectal deferred. EXTREMITIES: No cervical, axillary or femoral nodes. Femoral pulses are present, DP bilaterally, but no PT present. Extremities have trace edema of the left calf but legs are very cool to touch on the left from the mid-calf to the foot, slight darker, both had marked varicosities. In this sentence, PT means:"," A) Pulse
+B) Pedal temperature
+C) Posterior tibial
+D) Popliteal temperature
+The best answer is C",posterior tibial,Correct
+PT,"She underwent a total knee arthroplasty with Dr. _%#NAME#%_. Her postoperative course was uncomplicated. She was transferred to FUDS for rehabilitation. HOSPITAL COURSE: Patient received routine PT in FUDS. She had no complications during her FUDS stay. She was discharged home in the care of her parents for follow up with Dr. _%#NAME#%_ and her primary care physician. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Treatment
+The best answer is A.",physical therapy,Correct
+PT,"RECOMMENDATIONS: 1. Await Neurology consultation. 2. Cognitive deficits. Await OT assessment. Will consult Speech for you to complete cognitive assessment. 3. Mobility and activities of daily living. Continue PT and OT as you are. DISPOSITION: Depending upon the results of the rehab assessments, I anticipate that Mr. _%#NAME#%_ could be discharged home under his wife's supervision. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"No carotid bruit. COR: S1, S2, irregular. ABDOMEN: Soft, nontender. LUNGS clear to auscultation. LABS: Sodium 138, potassium 3.2. PT, PTT normal. Glucose, 109, creatinine 0.83, white count 9.6. CT head scan done on admission revealed no acute changes of mass effect or hemorrhage. In this sentence, PT means:"," A) Prothrombin time
+B) Prothrombin time
+C) Prothrombin time
+D) Prothrombin",prothrombin time,Correct
+PT,"Patient did have normal return of his bowel function. On discharge he was tolerating a regular diet, normal bowel function, and ambulating several times a day. PT and OT was involved with the patient and it was decided that he should go to rehab for further rehabilitation. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Incorrect
+PT,"REHAB COURSE: The patient was quite weak and a little slower with responses cognitively when he arrived at rehab. He has cleared, though, at times, is a little forgetful. He is safe with transfers, and has met the goals of PT and OT. He does have nausea, at times, especially in the morning, intermittently, prior to radiation, for which we are giving Zofran, and it is effective. In this sentence, PT means:"," a. Physical Therapy b. Physical Treatment c. Physical Training d. Physical Technician
+## Step 1: Identify the context of the sentence
+The",physical therapy,Correct
+PT,"It is also moderately diffusely tender. No rebound is present. A few bowel sounds are present. EXTREMITIES: No peripheral edema. Normal DP and PT pulses. NEUROLOGIC: Intact. INITIAL LABORATORY DATA: Chest x-ray is clear. The hemoglobin 10.7, white count 6100, platelets 237,000. Sodium 136, K 3.8, chloride 111, CO2 11, glucose 83, BUN 111, creatinine 3.3 mg/dl. In this sentence, PT means:"," a) Pulse and Temperature b) Posterior tibial c) Popliteal and Tibial d) Peripheral and Tibial
+## Step ",posterior tibial,Correct
+PT,"8. Keflex 500 mg q six hours for 14 days. Orders for physical therapy and occupational therapy were given. He will be following up with his hematologist within a week for his factor X labs and coag studies, PT, PTT, INR and factor X chromogenic studies. This would be under the care of Dr. _%#NAME#%_ _%#NAME#%_. DISCHARGE CONDITION: Satisfactory. In this sentence, PT means:"," A) Physical therapy B) Prothrombin time C) Prothrombin time D) Prothrombin time
+Answer: B The",prothrombin time,Correct
+PT,"We will consider discontinuation of Glucophage with the risk of lactic acidosis, and the patient is elderly. We will obtain psychiatric consultation for medication adjustment. The patient may need inpatient treatment. Also, the patient needs PT, OT and a swallowing evaluation during her stay here. The patient is clinically stable at this time. We will continue other home medications. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Test
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Overall reduction in degree of dyspnea. As of _%#MM#%_ _%#DD#%_, 2005, with continued prompting by the patient, it was felt reasonable to discharge the patient home with home health care and close followup with RN visits. Home PT and OT avail as well as home health aid. BiPAP was discontinued as the patient was not using. Significant reduction of lower extremity edema for which Lasix was discontinued. In this sentence, PT means:"," A) Physical Therapy B) Physical Trainer C) Physical Treatment D) Physical Technician
+## Step 1: Identify the context of the sentence
+The",physical therapy,Correct
+PT,"ABDOMEN: Nontender. Bowel sounds are present. EXTREMITIES: The right leg is wrapped in a dressing. Previous exam has shown no extension of the erythema or infection since surgery. Good DP and PT pulses. NEUROLOGIC: No focal motor signs. LABORATORY DATA: Hemoglobin 13.3, white count 8800, platelets 37,000. Sodium 128, K 4.2, chloride 104, CO2 19, BUN 56, creatinine 4.19. Calcium is 6.0. The ALT and AST both slightly elevated (175 and 162), alkaline phosphatase 89, albumin 2.3. Bilirubin total 1.6 mg/dl. In this sentence, PT means:"," a) Pulse and Temperature b) Pedal and Tibial c) Prothrombin Time d) Pulse and Tension
+## Step 1",posterior tibial,Incorrect
+PT,"Lungs - He did have expiratory wheezing. Heart regular rate without S3, S4, or murmur. There is no peripheral edema. DP is 4/4, PT is 4/4. Ankle jerks were normal. LABORATORY: From _%#DDMM2002#%_ at 1300 hours sodium 136, potassium 4.6, chloride 101, bicarb 26, anion gap 9, creatinine 1.3, calcium 9.1. Alk phos normal. In this sentence, PT means:"," a) Pulse and temperature b) Pulse and tension c) Pedal temperature d) Pedal tone
+## Step 1: Analyze the context",posterior tibial,Incorrect
+PT,"DIET: Regular diet as requested by the patient even though dysphagia diet was recommended by speech and language therapy. ACTIVITY: As tolerated. OT and PT as tolerated, but may be discontinued if the patient declines. First step mattress. Notify physician if significant amount of bleeding is noted, the patient should be brought back to the hospital for possible blood transfusion or radiation treatment to the bladder. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Dr. _%#NAME#%_ of Orthopedic Surgery was kind enough to see the patient and recommended nonoperative management. The patient responded well to therapy. She was able to ambulate with assistance in the hallways with PT and OT. Pain was controlled well with Vicodin alone. She appears stable for discharge to transitional care unit today. 2. Urinary tract infection: The patient was diagnosed with UTI on admission. In this sentence, PT means:"," 1. Physical therapy 2. Physical therapist 3. Physical treatment 4. Physical training Answer: a) Physical therapy
+* 2",physical therapy,Correct
+PT,"He underwent manipulation at bedside today with flexion from approximately 5-95. He continues to complain of pain. He has initiated PT and a CPM machine will be used for passive range of motion. As he is below his functional baseline, a Physical Medicine and Rehabilitation consult was requested. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Trainer D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"_%#NAME#%_ _%#NAME#%_ presented confused. She was very hot. She was not using her air conditioning. She appeared dehydrated. She got some IV fluids and with this her mental status improved, the patient was seen by PT and OT and they both recommended short-term nursing home stay and she was agreeable to this and therefore we helped facilitate this and she is discharged. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Understand the context of the sentence
+",physical therapy,Incorrect
+PT,"Her MCV was 89. The differential on WBC was 91% neutrophils with an absolute neutrophil count of 14.6. Her chem panel revealed a sodium of 135, potassium of 4.1, BUN of 30 and creatinine of 1.38. Her blood glucose was 144. INR and PT were within normal limits. Her LFTs were otherwise normal. Troponin I was less than 0.07. A chest x-ray revealed clear lungs with a large hiatal hernia. In this sentence, PT means:"," a) Prothrombin Time b) Prothrombin Test c) Prothrombin Trial d) Prothrombin Treatment
+##",prothrombin time,Correct
+PT,"He has social worker involved in his case. A social worker consult was obtained. PT and OT evaluations are pending. PAST MEDICAL HISTORY: Atypical Parkinson's disease, possible mood disorder. In this sentence, PT means:"," a) Physical Therapy b) Physical Treatment c) Physical Training d) Physical Test
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"ABDOMEN: Soft, nontender with no hepatosplenomegaly. EXTREMITIES: He has only trace lower extremity edema at this moment and his pulses are 2/2 on PT and DP. He has mild osteoarthritis of the hand joints and his radial artery pulses are full and symmetrical. There are no evident skin changes or musculoskeletal issues or definite neurologic deficits except for Parkinsonian tremor and hypokinesis described above. In this sentence, PT means:"," a) Posterior tibial b) Popliteal tendon c) Pedal tendon d) Pulmonary thrombosis
+## Step 1",posterior tibial,Correct
+PT,"Able to recognize himself and his date of birth. SKIN: No significant bruises noted. LABORATORY DATA: CBC is normal. Electrolytes are normal as well. Creatinine of 1.21, BUN 22. INR, PT INR was normal. CT with contrast is appropriate, without contrast is appropriate for age, no acute changes. EKG shows old MI changes, old Q-waves. ASSESSMENT AND PLAN: A 90-year-old Caucasian male who is being admitted for bilateral lower extremity weakness. In this sentence, PT means:"," A. Prothrombin Time B. Prothrombin Test C. Prothrombin Trial D. Prothrombin Treatment
+##",prothrombin time,Correct
+PT,"Mechanism is most likely related to atherosclerosis. RECOMMENDATIONS: 1. Plavix. 2. Check fasting cholesterol and lipid panel. 3. Check sedimentation rate. 4. Check echocardiogram. 5. Check PT and PTT. 6. Occupational, physical and speech therapy will address what deficit she has related to the pelvic fracture and her recent stroke. In this sentence, PT means:"," A) Physical therapy B) Prothrombin time C) Speech therapy D) Pelvic therapy
+## Step 1: Identify the context of",prothrombin time,Incorrect
+PT,"She received PT and OT and at the time of discharge was seizure-free and clinically doing fairly well, up ambulating with assistance. She was eager to go home. The patient was discharged, to continue with outpatient PT and OT and continue with outpatient radiotherapy. DISCHARGE MEDICATIONS: 1. Decadron, 4 mg 3 times daily. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Treatment
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"He is also on Coumadin for atrial fibrillation and reports that he was seen by a cardiologist about 6 weeks ago and at that time was in sinus rhythm for which he has been in sinus rhythm for a long time but was advocated to continue with the Coumadin at that time. He has been seen by PT and OT and speech. Speech has him on a regular diet. Physical therapy has found him to have needing modified independence for his sit to supine and sit to stand and requiring contact guard to standby assist for his chair to bed and mat transfers. In this sentence, PT means:"," A) Physical Therapist B) Physical Therapy C) Physical Treatment D) Physical Trainer
+## Step 1: Analyze the context of the sentence",physical therapy,Correct
+PT,"She will need weekly hepatic function panel testing and prealbumin. Her Mycophenolic acid level will be checked q. Monday and Thursday. She will need continued PT and OT until cleared to go home. She will need finger sticks q.i.d. for being on tube feedings. DISCHARGE MEDICATIONS: 1. Aspirin enteric-coated 81 mg p.o./J-tube daily. In this sentence, PT means:"," A) Physical therapy B) Physical treatment C) Physical training D) Physical treatment
+## Step 1: Identify the context of the abbreviation ""PT",physical therapy,Correct
+PT,"X-rays of the knee did not reveal anything specific. The patient was seen by Dr. _%#NAME#%_ and we agreed on continued conservative treatment. The patient was seen by OT and PT and made slow progress. The patient was fitted with a knee brace and seen regularly by Dr. _%#NAME#%_. The patient showed slow but definite improvement from day to day and she was finally able to be discharged on the _%#DD#%_ of _%#MM#%_, to continue treatment as an outpatient. In this sentence, PT means:"," 1. Physical Therapy 2. Physical Therapist 3. Physical Treatment 4. Physical Technician
+## Step 1: Understand the context",physical therapy,Correct
+PT,"He has a gastrostomy tube present. No inflammation. GENITORECTAL: None indicated. EXTREMITIES: No cervical, axillary or femoral nodes. Femoral, DP and PT pulses normal. Warm, pink, dry, no edema. Ortho normal. Patellar reflexes unable to obtain. SKIN: No lesions. ASSESSMENT: 1. Squamous cell carcinoma metastatic to cervical lymph nodes with primary possibly involving nasopharynx but not documented. In this sentence, PT means:"," a) Pulse Therapy b) Posterior Tibial c) Pedal Temperature d) Posterior Tendon
+## Step 1: Analyze the",prothrombin time,Incorrect
+PT,"This will be restarted. Her INR will need to be rechecked on Monday. If the INR is low, her Coumadin will need to be restarted on Monday. The results of PT, PTT, INR and CBC and platelets will be faxed to Dr. ...........on _%#DDMM2003#%_ and _%#DDMM2003#%_. The patient will follow up with Dr. _%#NAME#%_ _%#NAME#%_. In this sentence, PT means:","_
+A) Prothrombin time
+B) Prothrombin test
+C) Prothrombin time test
+D) Prol",prothrombin time,Correct
+PT,"There is considerable fatigue and debility with patient requiring assist to some degree with most activities and mobility. The patient is receiving PT and OT services. Gyn/Onc has previously recommended Megace for a trial of appetite stimulation, and the patient is agreeable to trying this. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Hemoglobin is 11.6, white count 13,700, with no differential. Platelets 505,000. Sodium 128, potassium 3.3, chloride 95, bicarbonate 28, BUN is 7, creatinine 0.6, glucose is 190, calcium 8.1, INR 1.10, PT 26. IMPRESSION: 1. Dehydration secondary to decreased PO intake, vomiting and diarrhea. In this sentence, PT means:"," A) Prothrombin time
+B) Prothrombin test
+C) Prothrombin time test
+D) Prothrom",prothrombin time,Correct
+PT,"2. Coumadin. 3. Lisinopril. 4. Prilosec. 5. Metoprolol. 6. Diltiazem. The patient was on chronic Coumadin therapy and had an INR of 2.4 on admission, with a PT of 52 seconds. There was no thrombin time, so I am not sure whether the PTT which is longer than expected for this INR, was simply due to heparin contamination, or might e due to an alternative cause such as lupus inhibitor. In this sentence, PT means:"," A) Prothrombin time
+B) Partial thromboplastin time
+C) Activated partial thromboplastin time
+D)",prothrombin time,Correct
+PT,"3. Neurology consultation for further workup of his syncopal episodes. 4. CT scan of brain without contrast and EEG in a.m. 5. Continue outpatient medications. 6. PT and OT evaluations once the etiology for syncope is noted or neuro/cardiovascular causes are ruled out. 7. The patient will be seen in the a.m. by Dr. _%#NAME#%_ _%#NAME#%_ as well as the consultants as noted above. In this sentence, PT means:"," 1. Physical therapy 2. Prothrombin time 3. Pulmonary therapy 4. Physical therapist
+Answer: 1
+",physical therapy,Correct
+PT,"2. _%#MM#%_ _%#DD#%_, 2006, chest x-ray: Stable interstitial disease of the lungs. 3. Mixing study. Results: PT 1:2 INR was 1.30, PT patient INR equals 4.99. PT normal INR equals 1.01. That mixing study was done on _%#MM#%_ _%#DD#%_, 2006. 4. Histone antibody study result, 1.2 (interpretation is inconclusive) In this sentence, PT means:"," A) Prothrombin time B) Physical therapy C) Physical therapist D) Physical treatment
+## Step 1: Analyze the context of",prothrombin time,Correct
+PT,"Wound is healing nicely. Acute blood loss anemia, but most likely will not need a transfusion. Today's hemoglobin is pending. Otherwise doing well. In PT is doing well. Please refer to the chart for PT, OT notes. All other care plans will be continued as same postoperatively. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Treatment
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"Total bilirubin 0.6, direct 0.1. Alkaline phosphorus 58, total protein 7.8, albumin 5.1. Uric acid is 4.6, LDH is 138. Chemistry: Sodium 146, potassium 3.8, chloride 109, bicarb 23, BUN 7.5, creatinine .8, glucose 97, calcium 9.9, Coag's PT 13.6, INR .97, PTT 26.8, fibrinogen 388, immunoglobulins, immunophenotyping are pending. ASSESSMENT: Hodgkin's disease. DISCUSSION: Thirty-nine-year-old female with a recent diagnosis of Hodgkin's disease, non-sclerosing, Stage 2B. In this sentence, PT means:"," a) Prothrombin time
+b) Physical therapy
+c) Prothrombin test
+d) Physical test
+e) Proth",prothrombin time,Correct
+PT,"11. Iron 160 mg p.o. b.i.d. 12. Fish oil 2000 mg p.o. daily. FOLLOW-UP INSTRUCTIONS: 1. The patient is to be transferred to the Fairview Acute Rehabilitation to be seen by PT, OT, and Cardiac Rehabilitation. Continue medications as written in this discharge summary. 2. Primary care physician: Should be seen by primary care physician in 2-3 weeks. In this sentence, PT means:"," 1. Physical Therapy 2. Physical Therapist 3. Physical Treatment 4. Prothrombin Time
+## Step 2:",physical therapy,Correct
+PT,"His ABDOMEN is soft, nontender, with no hepatosplenomegaly. There is no lower extremity edema, and his pulses are 3/3 on PT and DP. There is a status post traumatic amputation of his fourth finger on the left side. His electrocardiogram shows full ventricular pacing, in the setting of atrial fibrillation. In this sentence, PT means:"," A) Posterior tibial B) Popliteal C) Pulmonary trunk D) Pulmonary tissue
+## Step 1: Analyze",posterior tibial,Correct
+PT,"HISTORY OF PRESENT ILLNESS: Mr. _%#NAME#%_ is a 72-year-old gentleman who underwent an elective left total knee arthroplasty on _%#MM#%_ _%#DD#%_, 2005. Postoperatively, his course was without significant complications, yet with participation in OT and PT, he was unable to transfer and ambulate, and was dependent with ADLs, so he was admitted to the acute inpatient rehab unit on _%#MM#%_ _%#DD#%_, 2005. In this sentence, PT means:"," a) Physical Therapy b) Physical Therapist c) Physical Treatment d) Physical Training
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"This is to be done daily with .........., fluffs, and normal saline with dry change b.i.d. 2. PT and OT. The patient participated in PT and OT scheduling here, and so far she is going fine. 3. We will continue ..........closely monitor the patient. In this sentence, PT means:"," 
+## Step 1: Identify the context of the sentence
+The sentence appears to be from a medical context, discussing a patient's treatment plan.
+
+",physical therapy,Incorrect
+PT,"BREASTS: No nodules or discharge. ABDOMEN: Soft and nontender. No organomegaly, rigidity, masses or tenderness. Normal bowel sounds. PELVIC/RECTAL: Deferred. EXTREMITIES: No cervical or axillary or femoral nodes. Femoral pulses present. PT pulses on right, none on left. Extremities warm, pink, dry, no edema. ORTHO: Joints, no inflammation. NEURAL: Cranial nerves II-XII normal. Reflexes, biceps, patella 2+. Babinski downgoing. In this sentence, PT means:"," a) Pulmonary Tuberculosis b) Posterior Tibial c) Pedal Tones d) Pulmonary Thrombosis
+## Step ",posterior tibial,Correct
+PT,"7. GERD: This is controlled. We will monitor. For further in depth information, please refer to the copies of several consultants that did see the patient up in _%#CITY#%_ prior to transfer here. Further follow-up plans will be PT and OT here as she tolerates in the bed. Also, she will follow-up when she does go home with her primary care physician who is Dr. _%#NAME#%_ _%#NAME#%_ at _%#COUNTY#%_ Clinic in _%#CITY#%_ _%#CITY#%_ _%#CITY#%_. In this sentence, PT means:"," A) Physical Therapy B) Physical Treatment C) Physical Training D) Physical Technician
+## Step 1: Understand the context of the sentence
+The",physical therapy,Correct
+PT,"5. He will have Fairview Home Care to do an RN evaluation in regards to his medications and oxygen and overall independent functioning. He will also have a PT and OT evaluation. 6. He needs to have a basic metabolic panel drawn _%#DDMM2006#%_ at home and called to Dr _%#NAME#%_ _%#NAME#%_ _%#NAME#%_ nurse _%#NAME#%_ _%#NAME#%_ at _%#TEL#%_ tomorrow. In this sentence, PT means:"," 1. Physical Therapy 2. Prothrombin Time 3. Pulmonary Therapy 4. Physical Training
+## Step 1:",physical therapy,Correct
+PT,"He was discharged to Rehab with instructions to follow up with Dr. _%#NAME#%_ in clinic after discharge from rehab. At rehab we will follow his labs including CBC, chem-10, liver function panel, PT, PTT, INR and prograf level every Monday, Wednesday and Friday, and NPA levels every Monday. He is weight-bearing as tolerated, but should not lift more than 10 pounds for the following 6 weeks. In this sentence, PT means:", A) Prothrombin time B) Physical therapy C) Prothrombin time and Physical therapy D) Prothrombin time and Partial,prothrombin time,Correct
+PT,"MEDICATIONS: Oxycodone, Colace, Percocet and probably on the Coumadin for 10-14 days. Home care will be set up for home PT INR checks and wound management. I will see him back in the office three to four weeks postop. He understands the body mechanics what not to do particularly. In this sentence, PT means:"," a) Physical Therapy b) Prothrombin Time c) Patient Treatment d) Physical Treatment
+## Step 1: Analyze the context of",physical therapy,Incorrect
+PT,"He has no streaking erythema up his leg. He has no edema in his right lower leg at this time. There is a trace amount of edema over this dorsal foot. He has sensation intact in his toes throughout and his PT pulse is 2+ and symmetric bilaterally. Erythema and edema much improved from several days ago. RECENT LABS/STUDIES: 1. On _%#DDMM2004#%_: CBC 7.7, hemoglobin 8.9, platelets 434, 81 neutrophils. In this sentence, PT means:"," A) Pulse Therapy B) Pulse Therapy C) Pulse Therapy D) Pedal Tones
+The best answer is D.",posterior tibial,Incorrect
+PT,"6. Zonegrem 300 mg PO b.i.d. 7. Tylenol 325 mg 1-2 tabs PO q 4 hours p.r.n. FOLLOW-UP: The patient is to follow-up with Dr. _%#NAME#%_ _%#NAME#%_ in one to two weeks and should have drawn CBC with platelets and differential. I and R, PT and chem 10 prior to his appointment. In this sentence, PT means:"," A) Physical therapy B) Prothrombin time C) Proton therapy D) Prognostic test
+## Step 1: Understand",prothrombin time,Correct
+PT,"We will continue the patient on a Decadron tapering dose, to be tapered over a week. The stop date is _%#DDMM2003#%_. The patient will participate in PT and OT per neurosurgical recommendations. The patient had a temperature of 101.4 early this a.m. per her vital signs, but the patient does not recall having that kind of temperature or feeling febrile. In this sentence, PT means:"," 1. Physical Therapy 2. Physical Treatment 3. Physical Training 4. Physiotherapy
+Answer: 1. Physical Therapy
+",physical therapy,Correct
+PT,"8. PT/OT/Rehab Service: The patient was initially evaluated on _%#DDMM2006#%_ and postoperatively received therapy with neck range of motion and mobility for her stiffness; Rehab Service was provided to assist in therapy for grooming, hygiene. The patient was followed by PT 5-7 times a week to work with transferring and ambulating. Upon readmission, PT OT may be consulted if necessary. In this sentence, PT means:"," A) Physical Therapy B) Physical Therapist C) Physical Treatment D) Physical Training
+Answer: A) Physical Therapy
+Explanation: The sentence is",physical therapy,Correct
+PT,"DISCHARGE INSTRUCTIONS: 1. The patient should follow up with primary care physician, Dr. _%#NAME#%_, in one to two weeks. 2. He should have home PT and OT if he goes home. In this sentence, PT means:"," A) Physical Therapy B) Physical Trainer C) Physical Treatment D) Physical Therapist
+## Step 1: Understand the context of the sentence
+",physical therapy,Correct
+PT,"He will have a TSH with free T4 checked in 2 weeks for followup of his abnormal TSH during his hospital stay. He also should have a PT INR checked in 1 week with a goal PT INR between 2 and 3. The patient should have also have an outpatient formal sleep study as he does have nocturnal hypoxia and concern for underlying obstructive sleep apnea. In this sentence, PT means:"," A) Prothrombin Time B) Physical Therapy C) Prothrombin Test D) Prothrombin Therapy
+## Step 1",physical therapy,Incorrect
+PT,"1. Pain control with scheduled Tylenol. Also add Flexeril. Will have opioids available for breakthrough pain. 2. Hold Lasix for now. 3. Hydrate with IV fluids. 4. Check FENA level. 5. PT and OT consult. 6. Social work consult. 7. MRI of the back and hip to evaluate for any fractures, compression fractures. In this sentence, PT means:"," A) Physical therapy
+B) Physical therapist
+C) Physical treatment
+D) Physical trainer
+The best answer is A.",physical therapy,Correct
+PT,"Apical impulse does not appear to be enlarged. ABDOMEN: Soft, nontender with no hepatosplenomegaly. EXTREMITIES: He does not have any lower extremity edema. His PT and DP pulses are 2/4. He has symmetrical and full radial artery pulses. SKIN: No obvious lesions. MUSUCLOSKELETAL: No findings. NEUROLOGIC: His cranial nerves are negative on brief exam, no neurologic deficits. In this sentence, PT means:"," A) Popliteal and Tibial B) Posterior Tibial C) Pedal and Tibial D) Popliteal and Tibial
+",posterior tibial,Correct
+PT,"PROBLEM #1. Status post fall with resulting weakness, resolving. The patient is doing well with physical therapy/occupational therapy. Fur recommendations for outpatient PT and OT will be discussed with his primary care physician in the future. PROBLEM #2. Cardiovascular: The patient has a history of hypertension and will continue on the above medications for this condition, and will follow up with his primary care physician for further management. In this sentence, PT means:"," A) Physical therapy B) Physical treatment C) Physical training D) Physical treatment
+## Step 1: Analyze the context of the sentence
+",physical therapy,Correct
+PT,"2. Dementia. The patient has a history of dementia. The patient was tentatively scheduled to enter VA nursing home in one month. 3. Deconditioning. Patient will continue OT and PT at the rehab. 4. History of zoster. Patient's zoster showed evidence of healing at the time of discharge. 5. Hypothyroidism. The patient will continue his Synthroid. 6. History of seizure disorder. In this sentence, PT means:"," A) Physical therapy B) Physical therapist C) Physical treatment D) Physical training
+## Step 1: Analyze the context of the sentence
+",physical therapy,Correct
+PT,"No tenderness. GENITAL/RECTAL: Deferred. EXTREMITIES: Legs reveal severe 4+ or more pre-tib pitting, all the way up to below the knee. Otherwise, DP, PT and popliteal pulses are 3/4+. He has the site medial right calf of the graft from his coronary artery bypass graft. In this sentence, PT means:"," A) Pulse B) Pulse and temperature C) Pedal temperature D) Popliteal temperature
+## Step 1: Analyze the context of",posterior tibial,Incorrect
+PT,"Will continue her on her DuoNebs but will start her on Spiriva 1 puff q. day, Advair Diskus 250/50 one puff b.i.d. Will check daily INRs. Will obtain PT and TO evaluations. I did discuss code status with the patient and her son. In this sentence, PT means:"," A) Physical Therapy B) Pulmonary Therapy C) Pulmonary Treatment D) Physical Treatment
+## Step 1: Analyze the context of the",physical therapy,Incorrect
+PT,"Inguinal creases have slight erythema under the fat folds. No cervical, axillary or femoral nodes. Femoral pulses present. No DP, PT palpable EXTREMITIES: Warm, pink dry. Has an IV in the right ankle. ORTHO: No inflammation. NEURO: Reflexes intact. SKIN: No other lesions other than rash. In this sentence, PT means:"," A) Pulse
+B) Pedal temperature
+C) Pedal tone
+D) Pedal tendon
+The best answer is B.",posterior tibial,Incorrect

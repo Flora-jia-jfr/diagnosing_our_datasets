@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+transformers
+sentencepiece
+peft
+bitsandbytes
+openai
+protobuf
+openpyxl
+matplotlib
+seaborn

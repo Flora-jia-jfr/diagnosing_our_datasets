@@ -1,0 +1,267 @@
+sf,input_text,generated_output,ground_truth,judgement
+PE,"Also, see his note, as well. The patient is also in the process of workup to determine the etiology of her panuveitis, as well. She will be seeing a rheumatologist on _%#DDMM2003#%_. PAST MEDICAL HISTORY: 1. PE tube placement in 1991. 2. Tendon laceration and repair as a child to her right foot. 3. Mononucleosis age 7. 4. History of right strabismus, but at this point with it being more uveitis, I really felt that she probably does not have any further strabismus. In this sentence, PE means:",1. Percutaneous endoscopic gastrostomy 2. Percutaneous endoscopic gastrojejunost,pressure equalization,Incorrect
+PE,"Her creatinine has been relatively stable but she has had significant third spacing and edema. She developed a complaint of dyspnea over the past weekend and a CT scan was done to rule out PE. The PE was negative but was notable for bilateral pleural effusions secondary to her ascites. CARDIOVASCULAR: She has had some tachycardia, an echo on _%#DDMM2006#%_ noted an ejection fraction of 75% and was otherwise normal. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolism
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"She was subsequently transferred to Fairview Ridges. In the emergency room, she underwent a VQ scan which was highly suggestive of a PE, a CT scan which showed a left pulmonary artery emboli. She was subsequently started on heparin and admitted to the hospital. In this sentence, PE means:","pulmonary embolism.
+The patient was admitted to the hospital for a pulmonary embolism.
+The patient was admitted to",pulmonary embolus,Correct
+PE,"There are regions of calcification in the left lung base and to a lesser degree in the left apex, which could represent postobstructive pneumonia. This mass extends into the aortic-pulmonary window and subcarinal region. Exam was suboptimal for PE, although no definite PE was noted. 2. Bronchoscopy dated _%#DDMM2005#%_ with findings: Bronchial washings positive for malignancy and consistent with small cell lung carcinoma. In this sentence, PE means:","pulmonary embolism.
+The patient has a history of a pulmonary embolism.
+The patient has a history of a",pulmonary embolus,Correct
+PE,"RECURRENT MEDICAL PROBLEMS: 1. Term baby who had a clavicle fracture at delivery. 2. DiGeorge syndrome. 3. Ventriculoseptal defect. 4. Cleft palate. 5. GE Reflux. 6. Status post PE tube placement. 7. Status post GJ tube placement. 8. He has had a number of hospital stays. REVIEW OF SYSTEMS: Unremarkable except for the ""History of Present Illness."" PHYSICAL EXAMINATION ON ADMISSION: VITAL SIGNS: Temperature 101.9. His respiratory rate and other vital signs are within normal limits. In this sentence, PE means:","
+PE is an abbreviation for physical examination. It is used in medical records to indicate that the patient has been examined by a doctor.",pressure equalization,Incorrect
+PE,"PROBLEM #3: COPD exacerbation. The patient received high-dose steroids, to which he responded well. Also nebulizers were used. PROBLEM #4: PE. No evidence of PE. PROBLEM #5: Atrial fibrillation, which is paroxysmal. This needs to be followed up at the primary clinic ASAP. In this sentence, PE means:","pulmonary embolism.
+PROBLEM #3: COPD exacerbation. The patient received high-dose",pulmonary embolus,Correct
+PE,"She knows how to get a hold of me. She will resume all prehospital care plans, diet and medications. POSTOP DIAGNOSIS: 1. Severe osteoarthrosis of the right knee. 2. Diabetes. 3. History of PE. 4. Acute blood loss anemia. 5. Urinary tract infection. See admitting notes for all other problems. We will see her back in the office 2 weeks postop. In this sentence, PE means:","pulmonary embolism.
+I have a question about the word ""prehospital"".
+I think it means ""before hospital"".
+",pulmonary embolus,Correct
+PE,"She has had progressive increase in conducted hearing loss along with perforation of the left eardrum. She also has retained PE tube on the right. We discussed the risks, benefits and alternatives to exploration of the left ear and possible tympanomastoidectomy with a possible cartilage graft and possible ossicular reconstruction. In this sentence, PE means:","
+A. Perforation of the eardrum
+B. Pressure equalization
+C. Posterior ear
+D. Poster",pressure equalization,Correct
+PE,"Her goal INR would be 2 to 2.5, and she should continue on Coumadin for 6 months and her IVC filter should be kept up to 6 months. The patient was seen by the hematology team that thought the most likely cause of her PE is because of her bed immobilization secondary to her pneumonia. There is no evidence of coagulation abnormality in her and in her family, and no further work up is necessary. In this sentence, PE means:","
+A. Pulmonary embolism
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"PAST MEDICAL HISTORY: 1. Asthma. 2. Chronic ear pain. PAST SURGICAL HISTORY: 1. PE tubes. 2. Tonsillectomy and adenoidectomy. 3. Cesarean section. 4. Elective abortion. 5. Tubal ligation. 6. Teeth extraction secondary to a motor vehicle accident. In this sentence, PE means:",1. Pulmonary embolism. 2. Percutaneous endoscopic gastrostomy. 3. Percut,pressure equalization,Incorrect
+PE,"The patient has a past history of pulmonary emboli and was started on Lovenox 40 mg once a day for prophylaxis for PE. The day after surgery, his hemoglobin is 8.4 after hydration and then two days after was 7.4. The patient probably has had some chronic anemia and she was asymptomatic. In this sentence, PE means:","
+A. Pulmonary emboli
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"The remainder of her labs were unremarkable aside from an INR of 3.42. She was on Coumadin for history of PE in the past. She was admitted and given IV fluids. Her diagnosis was gastroenteritis. Overnight, her symptoms did improve somewhat. Her hydrochlorothiazide was held secondary to dehydration, and she was rehydrated with IV fluids. In this sentence, PE means:","pulmonary embolism.
+The next morning, she was feeling better and was able to tolerate oral intake. She was dis",pulmonary embolus,Correct
+PE,"DISCHARGE DIAGNOSIS: Fever in light of a prior cochlear implant. PROCEDURE PERFORMED: Bilateral PE tubes. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 1-year-old child who has received cochlear implant in the past. In this sentence, PE means:",A. Percutaneous endoscopic gastrostomy. B. Percutaneous endoscopic jejunostomy. C.,pressure equalization,Incorrect
+PE,"Given epinephrine and Albuterol nebs in the ED. Responded well to Nebs but requiring additional doses 1-2 hours later. Negative for epiglotittis. Contacted Children's Care Center for admission. PAST SURGICAL HISTORY: PE tubes. PAST MEDICAL HISTORY: First croup episode at 6 months of age. In this sentence, PE means:","past medical history.
+PE tubes. PAST MEDICAL HISTORY: First croup episode at 6 months of age.",pressure equalization,Incorrect
+PE,"ADMISSION HISTORY OF PRESENT ILLNESS: A 55-year-old nursing home patient sent to the ED for psych issues, noted to be hypoxic. CT chest for PE done, negative for PE _____ bilateral posterior lower lobe consolidation. The patient progressively hypoxic, arrived in ICU with SpO2 of 60s, rapidly intubated, thick secretions noted because of hypotension, became hypotensive and responded to fluid flushes. In this sentence, PE means:","
+A. Pulmonary embolism
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"b. Renal failure secondary to chronic renal insufficiency compounded by acute GI bleed. c. Right heart failure/cor pulmonale/chronic obstructive pulmonary disease/chronic PE. d. Hypotension with anemia and GI bleed. e. Morbid obesity. PLAN: 1. Continue vent. We will adjust pending arterial blood gases. In this sentence, PE means:",a. Pulmonary embolism. b. Pulmonary edema. c. Pulmonary emphysema. d. Pulmon,pulmonary embolus,Incorrect
+PE,"Certainly, symptoms are atypical for pneumonia, but he does have some chest pain without a cough or fever and I think it is prudent to treat for this. I doubt this represents a PE or tumor. 3. Hydronephrosis due to stone. 4. Hypertension, on therapy. RECOMMENDATIONS: 1. I will add Levaquin for treatment of the infiltrate to be safe. In this sentence, PE means:","pulmonary embolism.
+I have been on Levaquin for 10 days and I am still having pain in my left side",pulmonary embolus,Correct
+PE,"He was exposed to rotavirus at a daycare setting, and he has otherwise been a healthy boy. PAST HISTORY: No hospitalizations. He had PE tubes in _%#MM#%_ 2000. No current medications. No allergies. FAMILY HISTORY: The family history is remarkable for diabetes in great-grandparents. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic gastroscopy
+C",pressure equalization,Incorrect
+PE,"3. Benadryl 25 mg q.6h. p.r.n. pruritus. 4. Tylenol 650 p.o. q.4-6h. p.r.n. pain or fever. 5. Oxygen supplementation by nasal cannula, to keep saturations greater than 92%, secondary to bilateral PE. 6. Atenolol 50 mg p.o. q. day for hypertension. 7. Synthroid 100 mcg p.o. q. day for hypothyroidism. 8. Lansoprazole 30 mg p.o. q. day for ulcer. In this sentence, PE means:",A. Pulmonary edema. B. Pulmonary embolism. C. Pulmonary emphysema. D. Pulmon,pulmonary embolus,Incorrect
+PE,"CURRENT MEDICATIONS: Paxil and birth control pills. CHRONIC DISEASE/MAJOR ILLNESSES: 1. Recurrent depression. 2. Exercise-induced asthma. 3. Ovarian cyst. PRIOR SURGERIES: None, except for PE tubes. REVIEW OF SYSTEMS: She has had some hearing loss she believes related to the PE tubes. In this sentence, PE means:",1. Physical education. 2. Physical examination. 3. Pulmonary embolism. 4. Perfor,pressure equalization,Incorrect
+PE,"He travels to Florida to see his family fairly frequently. He has three children all alive and well. FAMILY HISTORY: Positive in that his brother had PE for which he is now on anticoagulation. His father passed away from complications of DVT. His mother passed away from cancer. In this sentence, PE means:","pulmonary embolism.
+He has no history of any other medical problems. He has no history of any surgeries. He has",pulmonary embolus,Correct
+PE,"3. Anorexia. 4. Pulmonary embolism. 5. Metastatic nonsmall lung cancer with old right pneumonectomy. PROCEDURES DONE DURING HOSPITALIZATION: CT angiogram with PE protocol. Impression: 1. Small pulmonary embolus in the left lower lobe, medial basilar segment. 2. Stable mass posterior to the distal esophagus. 3. Unchanged lingular opacity possibly representing metastatic disease. In this sentence, PE means:",1. Pulmonary embolus. 2. Pulmonary embolism. 3. Pulmonary emboli.,pulmonary embolus,Correct
+PE,"2. History of mysterious leg injury in _%#MM#%_ 2003. Apparently at that time, he was refusing to move his leg. I do not have details regarding the evaluation although in general no problem was detected. 3. History of PE tube placement. 4. History of rotavirus at 9 months of age. MEDICATIONS: Clonidine 0.1 mg p.o. q. h.s. ALLERGIES: No known drug allergies. In this sentence, PE means:",A. Percutaneous endoscopic gastrostomy. B. Percutaneous endoscopic gastroscopy. C.,pressure equalization,Incorrect
+PE,"HEAD - atraumatic. EYES - sclerae anicteric, normal conjunctivae, lids and pupils. Right TM and canal appear normal. Left TM has a PE tube in place with somewhat distorted TM architecture but no erythema and no purulence. OROPHARYNX - shows normal oral mucosa and no erythema or exudate. In this sentence, PE means:","perforated eardrum.
+The patient is a 2-year-old male who presents with a 2-day history of fe",pressure equalization,Incorrect
+PE,"The patient describes her pain as being most intense now in the right lower quadrant and it is not improved overnight at all. PAST MEDICAL HISTORY: Significant for tonsillectomy and adenoidectomy at about six years of age. PE tubes at less than two years of age. Asthma, mild and intermittent. The patient is unimmunized. MEDICATIONS: Include only albuterol. SOCIAL HISTORY: There is a smoker in the house, but mom states that she smokes only outside of the home and not in the car. In this sentence, PE means:","
+A. Physical examination
+B. Past medical history
+C. Past environmental history
+D. Past emotional history
+E. Past",pressure equalization,Incorrect
+PE,"PAST MEDICAL HISTORY: 1. History of hospitalization for RSV at 2 months of age. 2. History of recurrent otitis media, status post PE tube placement. 3. Hurler syndrome diagnosed during the workup for a heart murmur. 4. Status post unrelated cord blood transplantation on _%#MM#%_ _%#DD#%_, 2005. In this sentence, PE means:","
+A. Percutaneous endoscopic
+B. Percutaneous endoscopy
+C. Percutaneous endoscopy
+D",pressure equalization,Incorrect
+PE,"The CT showed moderate fluid in the pelvis but was otherwise unremarkable. She is unable to tolerate oral pain medicine and, in fact, was feeling itchy on Tylenol No. 3 so was admitted for pain control and further evaluation. PAST MEDICAL HISTORY: 1. Mild intermittent asthma. 2. She has had PE tubes as a 16 month old, otherwise largely unremarkable. MEDICATIONS: Albuterol p.r.n. Apparently used some Zovirax Cream for cold sores. In this sentence, PE means:",1. Pulmonary embolism 2. Physical education 3. Physical examination 4. Pneumonia 5,pressure equalization,Incorrect
+PE,"Prominent interstitium with approximately 1.8 cm mass or conglomerate of lymph nodes in the superior mediastinum. Additional enlarged lymph nodes noted in the right tracheal brachial region measuring 1.5 cm. No evidence of a PE. Influenza swab is negative. Her pro-BNP is 11,100. Electrolytes demonstrates a creatinine of 0.75. Nonspecific LFTs with a AST of 79, ALT 68. In this sentence, PE means:","
+A. Pulmonary embolism
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"5. Bronchoscopy on _%#DDMM2007#%_. HISTORY OF PRESENT ILLNESS: Please refer to initial H&P for details. Briefly, Mr. _%#NAME#%_ is a 78-year-old gentleman with refractory CLL as well as recent diagnosis of PE on anticoagulation. He also has a recent diagnosis of Coombs-positive hemolytic anemia. He presents with productive cough and fever up to 101 degrees on the morning of admission. In this sentence, PE means:","pulmonary embolism.
+6. Bronchoscopy on _%#DDMM2007#%_. HISTORY OF",pulmonary embolus,Correct
+PE,"He is said to be allergic to penicillin. Immunizations are said to be current, and otherwise past history unremarkable. His only hospitalization was for PE tubes, dad said, as a toddler. _%#NAME#%_ now states he feels much better in regard to his breathing and coughing than when he was admitted while on the floor. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolism
+C. Pneumonia
+D. Pneumothor",pressure equalization,Incorrect
+PE,"Admitting diagnosis is acute gastroenteritis with dehydration. She is being admitted for IV fluids and will defer her PE tube surgery until a later date. We will check a CBC and electrolytes, and Dr. _%#NAME#%_ will assess her in the morning. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"The patient went home and developed chest pressure which was radiating to the back and the cardiology clinic called her and advised her to discontinue the Toprol and restart the Coreg at 3.125 mg b.i.d. As her symptoms increased, the patient went to the ER for evaluation. PAST MEDICAL HISTORY: History of ASCVD, large MI in _%#DDMM2006#%_ with ejection fraction of 25%, history of CHF, osteoarthritis, hyperlipidemia, history of PE, history of anemia, ischemic cardiomyopathy. PAST SURGICAL HISTORY: Bilateral knee replacements, total abdominal hysterectomy, appendectomy, gallbladder removal. In this sentence, PE means:","pulmonary embolism.
+The patient went home and developed chest pressure which was radiating to the back and the cardiology clin",pulmonary embolus,Correct
+PE,"3. Fluid, electrolytes, nutrition. The patient was on IV fluids and IV medication and was taking a regular diet throughout her stay. 4. Pulmonary. See infectious disease. A V-Q scan was done and showed low probability of PE. CT scan was not performed secondary to patient's allergy to IV contrast. DISCHARGE INSTRUCTIONS: Regular diet and activity as tolerated. Call if temperature greater than 100.4, increased pain or increased swelling or any nausea or vomiting. In this sentence, PE means:",1. Pulmonary embolism 2. Pulmonary edema 3. Pneumonia 4. Pneumothor,pulmonary embolus,Correct
+PE,"She is a nonsmoker. She rarely drinks alcohol. REVIEW OF SYSTEMS: Please see HPI for details. No fevers or chills. No DVT or PE history. No cardiac history. No chest pain or shortness of breath. No dysuria symptoms or hematuria. Review of systems is otherwise negative for cardiovascular, respiratory, GI, renal, urinary, hematologic, integument, endocrine, musculoskeletal, neurologic, and cognitive complaints. In this sentence, PE means:","pulmonary embolism.
+She is a nonsmoker. She rarely drinks alcohol. REVIEW OF SYST",pulmonary embolus,Correct
+PE,"CT scan of chest, abdomen and pelvis shows a left pulmonary embolus at the left pulmonary artery bifurcation with extension at the left lower lobe and left upper lobe. No right-sided PE noted. Also, noted is left pleural effusion. Postoperative changes in the mid pelvis with prominence of the right gonadal vein. In this sentence, PE means:","pulmonary embolus.
+CT scan of chest, abdomen and pelvis shows a left pulmonary embolus at",pulmonary embolus,Correct
+PE,"1. Recent hospitalization _%#DDMM#%_ to _%#DDMM#%_ with MRSA, tracheal bronchitis, mildly acute rejection. CMV positive on bronch, anemia, and with an intubated ICU stay. 2. History of PE in 2002 in her right transplanted lung. 3. Status post-right lung transplant 2001 for COPD and emphysema. 4. Hypertension. 5. Hypercholesterolemia. 6. Diabetes. 7. GERD. 8. Paroxysmal atrial fibrillation. In this sentence, PE means:",1. Pulmonary embolism. 2. Pulmonary edema. 3. Pulmonary emphysema. ,pulmonary embolus,Correct
+PE,"PRINCIPAL PROCEDURES: 1. Orthopedics consultation for operative repair of hip fracture. 2. Chest CT scan with contrast to rule out pulmonary embolism, no evidence for PE, atelectasis noted. Also noted was a 1.5 cm thyroid nodule with recommendation for ultrasound workup. REASON FOR ADMISSION: Please see dictated history and physical. In this sentence, PE means:","pulmonary embolism.
+PRINCIPAL PROCEDURES: 1. Orthopedics consultation for operative",pulmonary embolus,Correct
+PE,"Eyes: Pupils are equal, round, and reactive to light. Extraocular muscles are intact with no conjunctivitis. He did have puffy eyelids. Ears: His TMs had scarring, and PE tubes were in place bilaterally. Nose: Showed crusted, clear drainage. Mouth and throat: There was no erythema or lesions. Neck: Soft with palpable lymphadenopathy on the left, greater than on the right. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"IMPRESSION/PLAN: 1. Mrs. _%#NAME#%_ is a 27-year-old Mexican woman who presents with a small pulmonary embolism and bilateral pulmonary infiltrates five months after her C-section. The patient has been symptomatic for two months. She could have had a larger PE in her postpartum setting from which she has been asymptomatic and now presents with a small pulmonary embolism, she could also have developed an infectious process in her lungs and has an underlying hypercoagulable state that has lead to a pulmonary embolism. In this sentence, PE means:","pulmonary embolism.
+2. Mrs. _%#NAME#%_ is a 27-year-old Mexican woman",pulmonary embolus,Correct
+PE,"RECOMMENDATIONS: My recommendations for follow-up of her hemoglobin would be for her to have hemoglobin check on _%#DDMM2007#%_ at the Oxboro Clinic. Her primary physician, Dr. _%#NAME#%_, will follow up on the results. With regards to recent PE and IVC filter placement, the patient does not have any signs of cardiopulmonary compromise at this time. Given her current status, will continue to hold anticoagulation for now and this can be reinstituted on an outpatient basis under the supervision of her primary care physician. In this sentence, PE means:","pulmonary embolism. IVC means: inferior vena cava.
+RECOMMENDATIONS: My recommendations for follow",pulmonary embolus,Correct
+PE,"She describes shortness of breath that had sudden onset, that woke her from sleep and is worse when she does not prop herself up with pillows. She denies chest pain. She denies fevers, chills or night sweats. The patient had a history of PE and had a history of pneumonia. The patient also has a history of left shoulder pain and of right femur fracture that was managed medically, per her and her caregiver's report. In this sentence, PE means:","pulmonary embolism.
+The patient is a 75-year-old female who presents to the emergency department with complaints",pulmonary embolus,Correct
+PE,"5. ADHA with a trial of Ritalin. FAMILY HISTORY: Family history is also known for father who has frequent otitis and PE tubes until he was nine years of age. He also has a 1-year-old sister who has frequent otitis media and PE tube placed. There is no other significant family history. SOCIAL HISTORY: Please see the History of Present Illness. In this sentence, PE means:","perforated eardrum.
+6. ADHD with a trial of Ritalin. FAMILY HISTORY: Family history",pressure equalization,Incorrect
+PE,"She was diverted to the _%#CITY#%_ _%#CITY#%_. Workup in our emergency room revealed that she had had a pulmonary embolus. The patient was placed on PE protocol and was doing well, however, on _%#DDMM2004#%_, she had a syncopal episode in her room which was noted on telemetry to be significant bradycardia down to 28. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolus
+C. Pulmonary embolism
+D. Pul",pulmonary embolus,Correct
+PE,"HEART: S1 and S2, rate 80. ABDOMEN: Nontender. EXTREMITIES: Showed a paralyzed left side. LABORATORY DATA: Her CT scan of the chest is as above. There is no PE. Hemoglobin 14.3, white count 8600, BNP markedly elevated at 1,140 with normal being up to 450, INR 1.98 on Coumadin and blood gasses reveal a pH of 734, pCO2 44, pO2 207. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolism
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Incorrect
+PE,"11. Epilepsy. 12. Pseudoseizures. 13. Suicide attempts. 14. Bipolar disorder. 15. Borderline personality disorder. 16. Schizoaffective disorder. 17. Hysterectomy. 18. Cyst surgery on tailbone. 19. PE tubes as a child. This is a past medical history per the patient. No old charts available to verify. ADMISSION MEDICATIONS: 1. Bactrim 20/40 mg oral suspension 2 tsp. In this sentence, PE means:",1. Physical examination. 2. Pulmonary embolism. 3. Percutaneous endoscopic gast,pressure equalization,Incorrect
+PE,"PAST MEDICAL HISTORY: 1. Papillary thyroid carcinoma as above. 2. Status post tubal ligation. 3. Status post tonsillectomy. 4. History of PE tube. ADMISSION MEDICATIONS: 1. Cytomel 30 mcg q.d. stopped _%#MM#%_ _%#DD#%_, 2002. In this sentence, PE means:",1. Physical education. 2. Physical examination. 3. Pulmonary embolism. 4. Percut,pressure equalization,Incorrect
+PE,"He also had an MRI _%#DDMM2004#%_ which showed possible metastases of right L-4 vertebral body and left lateral disc protrusions at L2-3 and L3-4 with associated foraminal stenosis. The patient also had question of PE at that time, but it was deemed to be low probability. He was admitted at that time with left back and hip, right flank and right abdominal pain. In this sentence, PE means:","pulmonary embolism.
+The patient was admitted to the hospital for evaluation of right flank pain and hematuria. He had a",pulmonary embolus,Correct
+PE,"MEDICATIONS: Lisinopril 10 mg a day. MAJOR DIAGNOSES: Hypertension, history of sleep apnea, thyroid ductal cyst, mild obesity. HOSPITALIZATIONS: None. SURGERIES: He is status post a thyroglossal cyst removal, hernia repair, uvulectomy, T&A, PE tube placement. FAMILY HISTORY: His father had colon cancer but at age 68. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic colostomy
+C.",pressure equalization,Incorrect
+PE,"It is not clear at this time what diagnostic evaluations she has had in the past. She has been seen at the Mayo Pain Clinic .................. approximately 1 year ago. 2. History of PE 2 years ago. 3. History of TIAs. 4. Sleep apnea 5. Obesity. 6. History of bilateral mastectomies for breast CA. 7. Irritable bowel syndrome. In this sentence, PE means:",1. Pulmonary embolism 2. Physical examination 3. Posterior encephalopathy 4,pulmonary embolus,Correct
+PE,"The patient has no coronary disease history. She denies any chest pain or shortness of breath. She has no DVT or PE history. Blood pressure is well controlled with the use of atenolol. The patient was seen postoperatively on arrival to the medical/surgical floor. In this sentence, PE means:","
+A. Pulmonary embolism
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"He has no history of seizures. There has been no history of head trauma noted. He has a past personal history of having PE tubes placed at age 9 months, and having a tonsillectomy/adenoidectomy at age 4. PHYSICAL EXAMINATION: The patient's examination shows him to be an obese ruddy-complexioned active, in fact hyperactive young man, who is difficult to focus. In this sentence, PE means:","
+A. Physical Examination
+B. Physical Education
+C. Physical Education
+D. Physical Examination
+This",pressure equalization,Incorrect
+PE,"If she cannot reach her predicted heart rate at that time, dobutamine will be used instead. She did undergo a chest CT which did not show any PE or vascular abnormality. For completeness, we ordered some PFTs given her complaints of dyspnea on exertion. There was no evidence to suggest a restrictive or obstructive defect. In this sentence, PE means:","pulmonary embolism.
+The patient was admitted to the hospital for observation and treatment. She was started on a heparin drip",pulmonary embolus,Correct
+PE,"GENERAL: _%#NAME#%_ was alert, active and talkative. HEENT: Head was normocephalic with alopecia. Eyes had no injection. TMs were normal with PE tubes in place bilaterally. Oropharynx was clear with no lesions or erythema. NECK: Supple. HEART: Regular rate and rhythm without murmur. LUNGS: Clear. ABDOMEN: Soft, nontender, nondistended with normal bowel sounds and a well-healed surgical scar. In this sentence, PE means:","
+PE: Percutaneous endoscopic gastrostomy
+PE: Percutaneous endoscopic jejunostomy
+PE",pressure equalization,Incorrect
+PE,"He had recurrent acute otitis media in infancy. He has a history of asthma, for which he last received medications at age 4-5 years. He had PE tubes placed at age 11 months. Immunizations are up to date. DRUG ALLERGIES: Erythromycin, penicillin, Zithromax, sulfa, Augmentin, Cefzil, Septra and Biaxin, all of which are stated to cause a rash. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"HEENT: Atraumatic, normocephalic. The TMs had PE tubes bilaterally. TMs were erythematous. Dad could not remember when this set of PE tubes was placed. PERRLA. Extraocular movements intact. Both upper lids and lower lids on the left side were involved. She did have a positive bilaterally red reflex. No photophobia. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"PAST MEDICAL HISTORY: 1. The patient was born at 36 plus 6 weeks gestational age via normal spontaneous vaginal delivery, no pregnancy complications. 2. Nasolacrimal obstruction. 3. Recurrent ear infection, status PE tubes in _%#DDMM2006#%_. 4. Hyperbilirubinemia requiring bili lights, likely secondary to hematoma related to birth trauma. 5. Croup x2 requiring steroids, but no prior hospitalizations. PHYSICAL EXAMINATION ON ADMISSION: VITAL SIGNS: Temperature 36.8, pulse of 140, blood pressure 124/68, respirations were 24, oxygen saturation 99% on room air, weight was 11.99 kg. In this sentence, PE means:","
+A. Physical examination
+B. Past medical history
+C. Present medical history
+D. Past medical history and physical examination",pressure equalization,Incorrect
+PE,"_%#NAME#%_ _%#NAME#%_ is a 14-year-old girl who has a history of cleft palate, palate repair, and multiple ear tube surgeries, up to 7, as well as tympanic membrane surgery x 2 and mastoidectomy x 2. She has a right PE tube in place and is scheduled to have a left PE tube inserted. Other health concerns include attention-deficit hyperactivity disorder and history of asthma and allergies, which are quiet at this time. In this sentence, PE means:","
+A. Percutaneous endoscopic
+B. Percutaneous endoscopy
+C. Percutaneous endoscopy
+D",pressure equalization,Incorrect
+PE,"PAST MEDICAL HISTORY: No major medical problems other than some mild seasonal allergies for which he takes Benadryl. CURRENT MEDICATIONS: None. PAST SURGICAL HISTORY: He has had PE tubes placed x2 for recurrent otitis media when he was younger and he has not had an ear infection in a long time. ALLERGIES: He has no known drug allergies. SOCIAL HISTORY: He is doing well in school. In this sentence, PE means:","
+A. Physical education
+B. Physical examination
+C. Pulmonary embolism
+D. Percutaneous endos",pressure equalization,Incorrect
+PE,"He feels well, he is tolerating the chemotherapy well. PAST MEDICAL HISTORY: 1 High grade, partial small bowel obstruction in _%#DDMM2005#%_, which was treated conservatively. 2 PE tubes placed for chronic otitis media when he was age 2 and 5. 3 Tonsillectomy in _%#DDMM2006#%_. 4 Influenza A. MEDICATIONS: 1 Bactrim. In this sentence, PE means:","1. 2. 3. 4.
+A. Percutaneous endoscopic gastrostomy B. Percut",pressure equalization,Incorrect
+PE,"PAST MEDICAL HISTORY: 1. Multiple sclerosis diagnosed at the age of 17. 2. Schizoaffective disorder. 3. History of seizure disorder. 4. History of PE tube placement. MEDICATIONS: 1. Tegretol 200 mg twice a day. 2. Baclofen 10 mg t.i.d. In this sentence, PE means:",1. Percutaneous endoscopic gastrostomy. 2. Percutaneous endoscopic jejunostomy.,pressure equalization,Incorrect
+PE,"ADMISSION DIAGNOSES: Recurrent otitis media, reflux disease, and obstructive sleep apnea. DISCHARGE DIAGNOSES: Same including MRSA isolation precautions. PROCEDURES PERFORMED DURING THIS HOSPITALIZATION: Tonsillectomy, adenoidectomy, esophagoscopy with biopsy, and bilateral myringotomies with PE tube placement. HISTORY OF PRESENT ILLNESS: _%#NAME#%_ is a 2-year-old female with a history of reflux disease refractory to medical therapy and has also developed significant obstructive symptoms and otitis media. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"The studies from her lumbar punctures as well as other labs have been unremarkable and nonhelpful for her diagnosis. Of note, she also had a PE that was diagnosed during a prior admission. Today, she came into the clinic again for a stealth-guided biopsy for this lesion and tissue was needed in order to obtain a diagnosis. In this sentence, PE means:","pulmonary embolism.
+The patient is a 55-year-old female who has been in the hospital for the past ",pulmonary embolus,Correct
+PE,"We did discuss the possible interaction of beta blockers and depressive-type symptoms, and I recommended that he follow up with his primary care doctor for advice in this regard. 2. Status post tonsillectomy and adenoidectomy. 3. Recent PE tube placement in the right ear for correction of chronic otitis with hearing loss. 4. History of concussion with brief loss of consciousness one year ago. In this sentence, PE means:","1. 2. 3. 4.
+Posterior ear. Perforated ear. Perforated eardrum.",pressure equalization,Incorrect
+PE,"The patient was admitted yesterday evening with a pulmonary embolism in the left lower lobe diagnosed by CT. Of note, there is noted to be an area of infiltration or infarction in the left lower lobe associated with the PE. The patient was started on Lovenox and Coumadin. Lower extremity ultrasound was performed which did not show any DVTs. The patient also has a history of DVT when she was 15 years old and she also carries a diagnosis of MTH FR enzyme mutation (methylene tetrahydrofolate reductase). In this sentence, PE means:","pulmonary embolism.
+The patient was admitted yesterday evening with a pulmonary embolism in the left lower lobe diagnosed",pulmonary embolus,Correct
+PE,"He denies fevers, chills, nausea, vomiting or other complaints. PAST MEDICAL HISTORY: 1. Psychiatric history. This is per Dr. _%#NAME#%_. 2. History of enuresis. 3. Status post PE tube placement. 4. History of occasional headaches. 5. Asperger's. This was diagnosed last Wednesday. ALLERGIES: The patient has no known drug allergies. In this sentence, PE means:",1. Pulmonary embolism 2. Percutaneous endoscopic 3. Percutaneous endoscopy 4,pressure equalization,Incorrect
+PE,"He had some dyspnea with wheezing as well. He saw his physician at Park Nicollet Clinic and was sent to Fairview Southdale Emergency Room. There chest x-ray and CT scan of the chest showed no PE. It showed chronic right upper lobe changes along with probable acute left-sided infiltrate. After admission and blood cultures were done, he was started on Rocephin and Zithromax. In this sentence, PE means:","pulmonary embolism.
+He was admitted to the hospital for further evaluation. He was started on IV antibiotics. He was",pulmonary embolus,Correct
+PE,"HISTORY : _%#NAME#%_ _%#NAME#%_ is a 37-year-old white female with onset of back pain yesterday that caused moderately severe pain, hurt to move, hurt to breathe. She vomited at one occasion, came to the ER. Scan for PE was positive in the lung. She was admitted. At the moment she is being examined, she denies any significant pain. In this sentence, PE means:","
+PE is a 37-year-old white female with onset of back pain yesterday that caused moderately severe pain, hurt to move",pulmonary embolus,Incorrect
+PE,"PAST MEDICAL HISTORY: 1. Synovial cell sarcoma, diagnosed in _%#DDMM2001#%_. He is status post multiple cycles of CAV-IMV, and he is also status post x-ray therapy. 2. History of PE and DVT in _%#DDMM2001#%_. He remains on warfarin. ALLERGIES: No known drug allergies. SOCIAL HISTORY: He lives in _%#CITY#%_ with his family. In this sentence, PE means:",pulmonary embolism. DVT means: deep vein thrombosis. CAV-IMV means: cycloph,pulmonary embolus,Correct
+PE,"GENERAL: He complained of a frontal headache which he rated as a 6 on a 0 to 10 scale. His physical examination was remarkable for periorbital edema, a PE tube in the left ear, and the right tympanic membrane was scarred. He had a well-healed large incision on his abdomen and his cheeks were very flushed. In this sentence, PE means:","
+A. Percutaneous endoscopic
+B. Percutaneous endoscopy
+C. Percutaneous endoscopy tube",pressure equalization,Incorrect
+PE,"At discharge, there was no evidence that there was any cardiac dysfunctions. CONSULTATIONS: Cardiology. PROCEDURES: Echocardiogram. Chest CT which was negative for PE or acute process. On telemetry, she had no significant arrhythmias. DISCHARGE INSTRUCTIONS: The patient is discharged to home. In this sentence, PE means:","pulmonary embolism.
+The patient was discharged home in stable condition. DISCHARGE INSTRUCTIONS: The patient",pulmonary embolus,Correct
+PE,"HOSPITAL COURSE: On _%#DDMM2007#%_, Ms. _%#NAME#%_ _%#NAME#%_ was admitted to the hospital and taken to the operating room. There she had her repair of the left temporal bone encephalocele along with a fat myringoplasty, removal of PE tube and placement of lumbar drain. Postoperatively, she was stable and taken to 6-A PC. On postoperative day #1, however, she started to have slight CSF clear drainage out of her left ear. In this sentence, PE means:","
+A. Percutaneous endoscopic
+B. Percutaneous endoscopy
+C. Percutaneous endoscopy
+D",pressure equalization,Incorrect
+PE,"He presents to our clinic today at the request of Dr. _%#NAME#%_ _%#NAME#%_ for evaluation of a transplant and to discuss the possibility of radiation condition. PAST MEDICAL/ SURGICAL HISTORY: 1. Multiple otitis media treated with the placement of PE tubes. Developed chronic perforated tympanic membranes, has had multiple surgical attempts to repair. 2. Mitral valve prolapse. ALLERGIES: No known drug allergies. In this sentence, PE means:",1. Physical Education 2. Private Equity 3. Physician Extender 4. Positron Emission 5.,pressure equalization,Incorrect
+PE,"Respiratory rate 20. Blood pressure 100/70. Weight 16.9 kg. Height 103.5 cm. GENERAL: He was awake and talkative. HEAD: Normocephalic/atraumatic. EYES: PERRL. EOMI. No conjunctival inflammation. No scleral icterus. EARS: PE tubes bilaterally. NOSE: No discharge. MOUTH/THROAT: Clear. NECK: Supple. No lymphadenopathy. LUNGS: Clear to auscultation bilaterally. CARDIOVASCULAR: Regular rate and rhythm, with a 3/6 systolic murmur. In this sentence, PE means:","Physical Examination.
+The patient is a 10-year-old male who presents with a chief complaint of a sore",pressure equalization,Incorrect
+PE,"We will notify the covering oncologist of the patient's admission, and we will ask for any additional input in the meantime. The patient's symptoms could be PE or sepsis and respiratory alkalosis. Because of the patient's prior history of PE, he is at high risk that he may have recurrence at this point. This differential diagnosis was discussed with the patient's family members. In this sentence, PE means:","pulmonary embolism.
+The patient's family members were informed of the patient's condition and the differential diagnosis. The patient",pulmonary embolus,Correct
+PE,"This should be 75 mg subcu b.i.d. of Lovenox. We need to get baseline laboratory studies including a basal metabolic panel, CBC, troponin, BNP, and a portable chest x-ray. If her creatinine is normal will then send her down for CT scan of her chest to rule out PE. The patient clinically does not have significant volume overload based on her examination. I would expect her to have significantly more crackles on her pulmonary examination. In this sentence, PE means:","pulmonary embolism.
+The patient is a 65 year old female with a history of hypertension, hyperlipidem",pulmonary embolus,Correct
+PE,"On _%#DDMM2005#%_, it was noted the patient had an episode of weakness and decreased O2 saturations. He underwent a CT, which did not show evidence of PE, but did show basilar pleural effusion and infiltrates. The patient was transferred to the ICU for further observation and monitored during this time on telemetry. In this sentence, PE means:","
+A. Pulmonary embolism
+B. Pulmonary edema
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"He had a renal/bladder ultrasound and KUB. He was started on Ditropan XL which has improved his urinary symptoms but he periodically has encopresis. 3. Asthma, mild, persistent. 4. Seasonal allergies. 5. PE tube placement. 6. Tonsillectomy and adenoidectomy. ADMISSION MEDICATIONS 1. Singulair 5 mg p.o. q. h.s. 2. Advair 100/50 inhaled b.i.d. 3. Allegra 30 mg p.o. b.i.d. In this sentence, PE means:","1. 2. 3. 4.
+A. Percutaneous endoscopic gastrostomy B. Percut",pressure equalization,Incorrect
+PE,"I believe she has been treated with a number of medications in the past, although apparently none recently. ALLERGIES: No known drug allergies. PAST MEDICAL HISTORY: 1. Bipolar disorder. 2. History of PE tube placement remotely. CURRENT MEDICATIONS: None. SOCIAL HISTORY: The patient lives at home in the care of her mother and stepfather. In this sentence, PE means:",1. Pulmonary embolism. 2. Percutaneous endoscopic gastrostomy. 3. Percut,pressure equalization,Incorrect
+PE,"Of note she did receive cefotetan 2 gm IV at 12 and 24 hours postoperatively for a total of three doses, the first given at the time of surgery. 2. The patient had ear surgery in childhood related to PE tubes. MEDICATION: Prenatal vitamins. ALLERGIES: No known drug allergies. FAMILY HISTORY: Unremarkable. In this sentence, PE means:","post-exposure.
+PE tubes are used to treat chronic ear infections. They are placed in the eardrum to",pressure equalization,Incorrect
+PE,"EXTREMITIES: No digital clubbing or peripheral cyanosis or edema. RELEVANT LABORATORY DATA: A CT scan of the chest done without a PE protocol was negative on _%#DDMM2003#%_. The patient's INR is 0.99. Electrolytes were all within normal limits. CBC is normal. Platelet count is 213,000. IMPRESSION/RECOMMENDATIONS: See above. In this sentence, PE means:","pulmonary embolism.
+The patient is a 65-year-old female who presents with a history of a pulmonary",pulmonary embolus,Correct
+PE,"The operating room microscope was brought in after the patient had undergone mask anesthesia. INDUCTION: The right ear was examined, culture of the otorrhea was done. The PE tube was in place. This was removed and a Goode PE tube was placed in the same hole. The left ear was then examined, culture was taken of the otorrhea. In this sentence, PE means:","pressure equalization.
+The patient was then placed in the supine position. The right ear was examined, culture of the otorrhea",pressure equalization,Correct
+PE,"17) Status post open reduction and internal fixation right ankle with resultant ulcer lateral malleolus. 18) Insomnia for many years. 19) Gastritis. 20) Gastroesophageal reflux disease. 21) 1998 PE while in hospital. PLAN: 1) Pulmonary consult; will try to control her diabetes. In this sentence, PE means:",1) Pulmonary embolism. 2) Pulmonary edema. 3) Pulmonary emphysema. ,pulmonary embolus,Incorrect
+PE,"DOB: _%#DDMM1994#%_ The patient is a 6-year-old referred by Dr. _%#NAME#%_ _%#NAME#%_ with a persistent PE tube in the left eardrum. We discussed the risks, benefits, and alternatives to removal of the left PE tube and Gelfoam patching, including the risk of a general anesthetic, risk of bleeding, the risk of continued perforation, the risk of otorrhea, the risk of hearing. In this sentence, PE means:","
+A. Perforation
+B. Perforation and Effusion
+C. Perforation and Eustachian
+D.",pressure equalization,Incorrect
+PE,"2. Probable underlying chronic obstructive pulmonary disease. BRIEF HISTORY AND HOSPITAL COURSE: A 59-year-old male who presents with progressive dyspnea and cough after returning from a trip from Arizona. He had a chest CT on admission which was negative for PE. He had no other PE risk factors. His x-ray was clear of infiltrates. He likely had acute bronchitis with likely underlying COPD with his extensive smoking history. In this sentence, PE means:","pulmonary embolism.
+3. Probable underlying chronic obstructive pulmonary disease. BRIEF HISTORY",pulmonary embolus,Correct
+PE,"3. Congenital ataxia. 4. Asthma. 5. Migraine headaches. PAST SURGERIES: 1. Ankle reconstruction. 2. LEEP procedure. 3. PE tubes and T&A. MEDICATIONS: 1. Lamictal 100 mg every morning. 2. Seroquel 50 mg every morning. In this sentence, PE means:","1. 2. 3. 4.
+1. 2. 3. 4. 5. 6.",pressure equalization,Incorrect
+PE,"His EKG reviewed by me is normal except for right bundle branch block. His labs otherwise are unremarkable, including his initial enzymes. CT of the chest was done for PE, and that is unremarkable. He had a mildly elevated D-Dimer. ASSESSMENT AND PLAN: Shortness of breath. I doubt cardiac, but feel it would be appropriate to rule him out for that. In this sentence, PE means:","pulmonary embolism.
+The patient is a 65-year-old male who presents with shortness of breath. He has",pulmonary embolus,Correct
+PE,"The patient improved and had decreased nausea and vomiting with increased p.o. intake, and her diarrhea also resolved. The patient was than discharged on _%#DDMM2002#%_. PAST MEDICAL HISTORY: 1. Status post appendectomy. 2. Recurrent PE tubes. 3. Status post mandibular osteotomy and distraction in 1997. 4. Status post Nissen and G tube in 1997. 5. Status post soft palate repair in 1998. 6. Status post tonsillectomy in 1999. In this sentence, PE means:",1. Pulmonary embolism. 2. Percutaneous endoscopic gastrostomy. 3. Percut,pressure equalization,Incorrect
+PE,"The patient does have positive ill contacts via daycare, siblings, and mother (works as a teacher). PAST SURGERIES: 1. PE tubes in _%#DDMM2006#%_. 2. Circumcised as a newborn. PAST MEDICAL ILLNESSES: 1. Prematurity of 34 weeks gestation, twin, 20-day hospital stay, birth weight 5 pounds 3 ounces, born via cesarean section due to maternal preeclampsia. In this sentence, PE means:",1. Premature Evaluation 2. Premature Eruption 3. Premature Ejaculation 4. Premature Ecl,pressure equalization,Incorrect
+PE,"EXTREMITIES: No edema. LABORATORY DATA: Sodium 137, potassium 3.2, chloride 102, bicarbonate 17, glucose 170, BUN 13, creatinine 0.9, albumin 5.0, D- dimer 0.6, INR 0.91, PTT 24, myoglobin 167, troponin less than 0.07, alcohol less than 0.01. Head CT as outlined above. Tox screen negative. Glucose this morning is 114. Chest CT shows no evidence of PE or other abnormalities. EKG shows sinus tachycardia at a rate of 123. Unremarkable ST segments. In this sentence, PE means:","pulmonary embolism.
+The patient is a 25-year-old female who presents with a chief complaint of chest",pulmonary embolus,Correct
+PE,"He recently underwent coronary angiography _%#MM#%_ _%#DD#%_, 2006 which showed no left main disease, a circumflex with 10-20% mild disease, an LAD that shows 2 stents; 1 in the mid-LAD and 1 going from the LAD into the first diagonal as well as some 30% disease in the mid-RCA, an EF of 60% with no evidence for any wall motion abnormality. He also had a CT scan done at that hospital stay that showed no evidence of PE or any intrinsic lung disease. The patient was admitted with medical therapy and scheduled to follow up with Dr. _%#NAME#%_ _%#NAME#%_. He now presents this evening that occurs at rest, he describes this pain as starting underneath his breast and radiating down his left arm as well up into his neck. In this sentence, PE means:","pulmonary embolism.
+He has no history of any cardiac surgery, no history of any cardiac catheterization,",pulmonary embolus,Correct
+PE,"He apparently has had a feeling that people are out to get him, possibly kill him, and he acknowledges receiving special messages from the TV or the radio telling him to kill himself or hurt himself in some way. PAST MEDICAL HISTORY: Essentially negative other than for PE tube placement remotely. I am not aware of chronic medical ailments. CURRENT MEDICATIONS: None. ALLERGY: Neomycin. SOCIAL HISTORY: The patient has been using marijuana heavily on a daily basis for 2 or more years. In this sentence, PE means:","percutaneous endoscopic gastrostomy.
+The patient is a 22-year-old male who was brought to the",pressure equalization,Incorrect
+PE,"2. Lower extremity deep venous thrombosis. OPERATIONS/PROCEDURES PERFORMED: 1) Chest CT dated _%#DDMM2004#%_. Findings - right main pulmonary artery PE which does extend to the right lower lobe, and somewhat into the right upper and middle lobe. There is also some distal left-sided pulmonary embolus appreciated. 2) Lower extremity ultrasound bilaterally demonstrates a left lower extremity DVT measuring approximately 2 cm in the left popliteal vein which is non-occlusive. In this sentence, PE means:","pulmonary embolism.
+3. Pulmonary embolism. OPERATIONS/PROCEDURES PERFOR",pulmonary embolus,Correct
+PE,"3. History of fracture of his left hand. 4. Chemical-dependency with marijuana. SURGICAL HISTORY: 1. Tonsillectomy. 2. PE tubes placed. ADMISSION MEDICATIONS: Concerta 54 mg p.o. q. day. ALLERGIES: No known drug allergies. Environmental allergy to dust. In this sentence, PE means:",A. Percutaneous endoscopic gastrostomy. B. Percutaneous endoscopic gastroscopy. C.,pressure equalization,Incorrect
+PE,"His discharge hemoglobin is 10.9. While in the emergency room, the emergency room physician considered pulmonary embolism, obtained a CT scan of the chest to rule out PE. There was no PE, however, there was incidental findings of new mediastinal and hilar adenopathy. This was felt to be new compared to 2004. Oncology was called in for consultation and will continue to pursue workup in the outpatient setting. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolism
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"However, last night he began to develop slowly progressive dyspnea, came back to the Emergency Room and has been readmitted to the hospital. In the Emergency Room the patient had another CT scan of the chest performed to rule out PE, which is negative. In addition, he has had a little bit of questionable double vision and because of this a head CT scan was done without contrast that is also negative aside for an old lacunar infarct. In this sentence, PE means:","pulmonary embolism.
+The patient is currently in the ICU and is being treated with oxygen and IV heparin. He",pulmonary embolus,Correct
+PE,"She and Mom have both helped recount the story over the past few days. PAST SURGICAL HISTORY: She had surgery, a hymenectomy 1 1/2 years ago. She had PE tubes as a child. One of those times, she also had her adenoids removed. She had no complications with any of those surgeries. PAST MEDICAL ILLNESSES: She has not previously been hospitalized PERTINENT FAMILY HISTORY: No history of severe allergic reactions DRUG ALLERGIES: She is allergic to sulfa drugs and now has the dystonic reaction to Compazine. In this sentence, PE means:","past medical history.
+The patient is a 20-year-old female who is a junior at the University of Texas at Austin. She",pressure equalization,Incorrect
+PE,"She was alert, well hydrated, and in moderate respiratory distress. Her O2 sat was 85 percent. HEENT: Atraumatic, normocephalic. The TMs were clear. The PE tube was in the canal. The right PE tube was in place. PERRLA. Extraocular movements intact. Nasal mucosa was clear. Posterior oropharynx was clear. In this sentence, PE means:","
+A. Percutaneous endoscopic gastrostomy
+B. Percutaneous endoscopic jejunostomy
+C",pressure equalization,Incorrect
+PE,"2. Pulmonary embolism. The patient was noted to have increasing shortness of breath, and a V/Q scan was then done which was suggestive of a high probability for PE. She was then started on IV heparin without any complications. She was then started on Coumadin; however, it did take an increased amount of time for anticoagulation. In this sentence, PE means:","
+A. Pulmonary edema
+B. Pulmonary embolism
+C. Pulmonary emphysema
+D. Pul",pulmonary embolus,Correct
+PE,"2. He also will follow up with Dr. _%#NAME#%_ in1 week following discharge to address tolerance of his feeds and further G-tube drip rate alterations. 3. ENT Clinic will have an appointment established in 2 weeks' time for follow up of PE tubes and adenoidectomy. It was a pleasure being involved in _%#NAME#%_'s medical care. In this sentence, PE means:","1. 2. 3. 4.
+1. 2. 3. 4. 5. 6.",pressure equalization,Incorrect
+PE,"In general she was alert, no acute distress. HEENT: normocephalic, atraumatic, pupils equal, round and reactive to light without scleral injection or icterus. Tympanic membranes were significant for a PE tube on the left without erythema and a PE tube in the canal of the right tympanic membrane. Oropharynx/oral cavity: moist mucus membranes, no erythema, no nasal discharge. In this sentence, PE means:","perforated eardrum.
+The patient was alert and oriented to person, place and time. She was in no acute distress",pressure equalization,Incorrect
